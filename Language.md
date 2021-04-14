@@ -1,0 +1,24 @@
+The MF language is a functional programming language based on [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)). It derives some of its syntax elements like its operators however from the [C family](https://en.wikipedia.org/wiki/List_of_C-family_programming_languages). Knowing both languages and perhaps the paradigms of functional programming gives you a huge advantage in learning to find your way around the MF language.
+
+Please pick one of the pages below to learn more about the language:
+* [Operators](Operators)
+* [Commands](Commands)
+* [Statements](Statements)
+* [Values and data types](Values and data types)
+* [Identifiers](Identifiers)
+* Objects
+** [Constants](Constants)
+** [Variables](Variables)
+** [Functions](Functions)
+** [Types](Types)
+* [Aliases](Aliases)
+* [Comments](Comments)
+* Packages
+** [Built-in packages](Built-in packages)
+** [Memory package](Memory package) (outdated)
+** [Custom packages](Package files)
+
+The following tutorials on the language are available:
+* [Hello World](Tutorial: Hello World)
+* [Quicksort](Tutorial: Quicksort)
+* [Fibonacci](Tutorial: Fibonacci)
