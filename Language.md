@@ -4,7 +4,7 @@ Please pick one of the pages below to learn more about the language:
 * [Operators](Operators)
 * [Commands](Commands)
 * [Statements](Statements)
-* [Values and data types](Values and data types)
+* [Values and data types](<Values and data types>)
 * [Identifiers](Identifiers)
 * Objects
   * [Constants](Constants)
@@ -14,9 +14,9 @@ Please pick one of the pages below to learn more about the language:
 * [Aliases](Aliases)
 * [Comments](Comments)
 * Packages
-  * [Built-in packages](Built-in_packages)
-  * [Memory package](Memory package) (outdated)
-  * [Custom packages](Package files)
+  * [Built-in packages](<Built-in packages>)
+  * [Memory package](<Memory package>) (outdated)
+  * [Custom packages](<Package files>)
 
 The following tutorials on the language are available:
 * [Hello World](Tutorial:%20Hello%20World)
