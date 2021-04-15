@@ -19,6 +19,6 @@ Please pick one of the pages below to learn more about the language:
   * [Custom packages](<Package files>)
 
 The following tutorials on the language are available:
-* [Hello World](<Tutorial: Hello World>)
-* [Quicksort](<Tutorial: Quicksort>)
-* [Fibonacci](<Tutorial: Fibonacci>)
+* [Hello World](<Tutorial%3A Hello World>)
+* [Quicksort](<Tutorial%3A Quicksort>)
+* [Fibonacci](<Tutorial%3A Fibonacci>)
