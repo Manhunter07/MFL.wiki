@@ -18,8 +18,8 @@ We then need to use that constant instead of our direct value to be returned:
 ## Using concatenation
 Strings can be concatenated by using the addition operator (plus, `+`). Subtraction and other common operations not possible for strings. If we now declare two different constants for the words _Hello_ and _World_, we can build a new, combined string out of them:
 
-`const Hello = "Hello"
-const World = "World"`
+`const Hello = "Hello"`\
+`const World = "World"`
 
 We can now simply build our own _Hello World_ using these named constants and a space in between:
 
