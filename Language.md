@@ -7,18 +7,18 @@ Please pick one of the pages below to learn more about the language:
 * [Values and data types](Values and data types)
 * [Identifiers](Identifiers)
 * Objects
-** [Constants](Constants)
-** [Variables](Variables)
-** [Functions](Functions)
-** [Types](Types)
+  * [Constants](Constants)
+  * [Variables](Variables)
+  * [Functions](Functions)
+  * [Types](Types)
 * [Aliases](Aliases)
 * [Comments](Comments)
 * Packages
-** [Built-in packages](Built-in packages)
-** [Memory package](Memory package) (outdated)
-** [Custom packages](Package files)
+  * [Built-in packages](Built-in_packages)
+  * [Memory package](Memory package) (outdated)
+  * [Custom packages](Package files)
 
 The following tutorials on the language are available:
-* [Hello World](Tutorial: Hello World)
-* [Quicksort](Tutorial: Quicksort)
-* [Fibonacci](Tutorial: Fibonacci)
+* [Hello World](Tutorial:%20Hello%20World)
+* [Quicksort](Tutorial:%20Quicksort)
+* [Fibonacci](Tutorial:%20Fibonacci)
