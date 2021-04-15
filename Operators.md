@@ -1,0 +1,52 @@
+There are a bunch of operators available which you might know from the [C](https://en.wikipedia.org/wiki/C_(programming_language)), [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) or many other languages. While most of them work on numbers, strings and other types might only support a subset. There are unary (one operand) and binary (two operands) operators available. Unary operators are put in front of the value, while binary operators are put between values. The meaning of an operator might vary dependent on their operand count, and while some operators support both unary and binary use, some will only allow either.
+
+Below, you find a table of all operators that are counted as such (thus, are not causing any special behaviour by the compiler and would therefore fall under some kind of _language constructs_). Please note, that parenthesis, commas and dots, absolute bars and thinks like `@` and `#` are not counted as operators and therefore are not listed here.
+
+## Numbers
+Operator | Unary operation | Binary operation
+---      | ---             | ---
+`+`      | Value           | Addition
+`-`      | Negation        | Subtraction
+`*`      |                 | Multiplication
+`/`      |                 | Division
+`%`      |                 | Modulo
+`^`      |                 | Exponentiation
+`~`      | Rounding        | 
+`?`      | Signus          | Comparison
+
+## Strings
+Operator | Unary operation | Binary operation
+---      | ---             | ---
+`+`      | Value           | Concatenation
+`-`      | Case inversion  | 
+`?`      |                 | Comparison
+
+## Arrays and records
+Operator | Unary operation | Binary operation
+---      | ---             | ---
+`+`      | Value           | Member addition
+`-`      | Member negation | Member subtraction
+`*`      |                 | Member multiplication
+`/`      |                 | Member division
+`%`      |                 | Member modulo
+`^`      |                 | Member exponentiation
+`~`      | Member rounding | 
+`?`      |                 | Member comparison
+
+Member operations are operations which are invoked on each member. In binary operations, they are invoked with the corresponding counterpart of the other operand. This is either the element with the same index for arrays or the field with the name of same for records.
+
+If a member is only found in the first operand, no operation is performed and the result will simply contain that value. If a member is only found in the second operand, the operation will be invoked unarily, and will fail if unsupported.
+
+## Precedences
+Different operators may vary in their precedence, too. This is the kind of _importance_ an operator has for the evaluation of an expression. The higher its precedence, the earlier it is invoked. If a chain of operands all shares the same operator or different operators with the same precedence, the expression is evaluated _from left to right_ meaning that it starts with the first operand and uses that result as first operand for the next operation, and so on.
+
+Precedences do not change dependent on the amount of operators. An operator will therefore always have the same precedence, independently from whether you use it unarily or binarily.
+
+Below, you find a list of all precedences and the operators that have them. _Ultra_ means that it is the first to be evaluated inside an expression, _low_ means it is the last.
+
+Precedence | Operators
+---        | ---
+Ultra      | `~` `?`
+High       | `^`
+Medium     | `*` `/` `%`
+Low        | `+` `-`
