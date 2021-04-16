@@ -1,0 +1,46 @@
+Like most other (higher) programming languages, MFL supports a small set of statements to make coding easier and faster, while still sticking with the conventions of functional coding. These include branching capabilities, anonymous in-line functions and others.
+
+It is important to note here that some statements can often not be nested and always run to the end of the expression unless terminated by a terminating token like `)`, `]`, `}` or `)`. In order to avoid problems like these and also to improve readability, it is recommended to put them all in round parenthesis. This will not affect their functionality, but will for sure avoid problems with nesting. It also allows the insertion of additional code afterwards.
+
+## Conditional branching
+Like in most languages, conditional branching is done with the keyword `if`, followed by an expression that's evaluated to (non-)emptyness. If the value here is not empty, it is treated as _true_. Otherwise, it is treated as _false_. Note that the value does not need to be exactly that of the [`True`](System.True) constant here, but can be anything that's not `0`, `""`, `[]` or `{}`.
+
+The condition is terminated by the keyword `then` which introduces the value that's evaluated if the condition returns a true-like value. Otherwise, the value here is not evaluated and possible exceptions are not thrown.
+The keyword `then` terminates the _true_ value and introduces the _false_ value. That goes to the end of the term, that can either be the end of the whole expression or a terminating token like a parenthesis, bracket, brace or a comma. If the condition returns a false-like value on evaluation, the false value is returned. It is however only evaluated itself if the condition is evaluated to false.
+
+Because only one of the two return values is evaluated (either the true or the false value), this statement can and should be used for recursive function calls. This is especially important since MFL does not allow function overloading.
+`if`-`then`-`else` statements can be used anywhere in your code where direct values or function calls are possible.
+
+### Examples
+Here we prevent a zero division by ensuring the divisor does not equal zero:
+
+`1 / if V then V else 0.01`
+
+In this example we want to return a string with either `"Empty"` or `"Not empty"`, depending on whether or not the `Value` parameter is an empty value:
+
+`function CheckEmpty(Value) = if Value then "Not empty" else "Empty"`
+
+In the case of a recursive function call we want to prevent an endless stack call by ensuring we have reached the end of an input array:
+
+`function AddAll(Values: Array, StartIndex: PosInt = 0, Offset = 0) = Get(Values, StartIndex) + if Asc(StartIndex, Length(Values) - 1) then AddAll(Values, StartIndex + 1, Offset) else Offset`
+
+## Exceptional branching
+There is a way to bypass runtime errors and introduce a basic way of _exception handling_ using the keyword `try`. It is followed by some error-prone code of which you expect to potentially throw an exception. This can be either a built-in exception like a call to undeclared identifier or a user error thrown by your own functions or third-party libraries using functions like [Error](`System.Error`).
+
+After we defined the default expression we use the `except` keyword to introduce the exceptional code. This is the part of the statement that is evaluated (only) if the default branch failed. In the case of no exception, only the `try` part is evaluated. If an error ocurs there, evaluation stops
+ and the `except` part is evaluated as well. Errors there are however not caught and will be thrown when encountered. The (partial) original return value will be dismissed in the case the exceptional part is used.
+
+`try`-`except` statements can be used anywhere in your code where direct values or function calls are possible.
+
+### Examples
+If the identifier `V` has not been declared, we simply return `0`:
+
+`try V except 0`
+
+If we cannot ensure a value supports an operation we can show our own error message:
+
+`function Sqr(X) = try X ^ 2 except Error("Argument must support exponentiation")`
+
+## Argument spreading
+
+## Anonymous functions
