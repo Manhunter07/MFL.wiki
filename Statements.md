@@ -55,7 +55,7 @@ Argument spreading also works for function reference calls:
 
 Additionally, we can concatenate arrays or use functions on them, as we would in other ocasions:
 
-`Avg(Spread Map(V, func X ret X / 2) + [4, 2.156, 49.9])`
+`Avg(spread Map(V, func X ret X / 2) + [4, 2.156, 49.9])`
 
 We can still add other spreaded or non-spreaded arguments to the function call that are delimeted by comma:
 
@@ -66,3 +66,17 @@ The last example would be equal to:
 `Max(spread [0.016] + Values1 + Values2 + [Pi, 4.5])`
 
 ## Anonymous functions
+Anonymous functions are in-line [functions](Functions) that do not have a name and therefore are disposed when not used anymore. They are not pre-declared and therefore cannot be used afterwards unless stored in a constant or variable, or returned by a function. They are created using `func` followed by its parameters and `ret` afterwards, followed by its return value expression.
+
+`func`-`ret` statements can be used anywhere in your code where direct values or function calls are possible. They return a reference to an unnamed (_anonymous_) function object and supports the same set of features as a normal function. Anonymous and named functions are fully compatible with each other, there is no difference in read or write compatibility.
+
+You can read more about functions and their parameters in the designated article about [functions](Functions).
+
+### Examples
+If an anonymous function is stored in a var or constant, it can later be used and called:
+
+`const MyFunc = func X, Y ret X + Y`
+
+Anonymous functions support parameter constraints and default values, just like normal functions do:
+
+`func A & B: Integer, C: Integer = 4.5 ret A + B / C`
