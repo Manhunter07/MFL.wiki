@@ -79,4 +79,4 @@ If an anonymous function is stored in a var or constant, it can later be used an
 
 Anonymous functions support parameter constraints and default values, just like normal functions do:
 
-`func A & B: Integer, C: Integer = 4.5 ret A + B / C`
+`func A & B: Number, C: Number = 0 ret A + B / C`
