@@ -25,7 +25,7 @@ In the case of a recursive function call we want to prevent an endless stack cal
 `function AddAll(Values: Array, StartIndex: PosInt = 0, Offset = 0) = Get(Values, StartIndex) + if Asc(StartIndex, Length(Values) - 1) then AddAll(Values, StartIndex + 1, Offset) else Offset`
 
 ## Exceptional branching
-There is a way to bypass runtime errors and introduce a basic way of _exception handling_ using the keyword `try`. It is followed by some error-prone code of which you expect to potentially throw an exception. This can be either a built-in exception like a call to undeclared identifier or a user error thrown by your own functions or third-party libraries using functions like [Error](`System.Error`).
+There is a way to bypass runtime errors and introduce a basic way of _exception handling_ using the keyword `try`. It is followed by some error-prone code of which you expect to potentially throw an exception. This can be either a built-in exception like a call to undeclared identifier or a user error thrown by your own functions or third-party libraries using functions like [`Error`](System.Error).
 
 After we defined the default expression we use the `except` keyword to introduce the exceptional code. This is the part of the statement that is evaluated (only) if the default branch failed. In the case of no exception, only the `try` part is evaluated. If an error ocurs there, evaluation stops
  and the `except` part is evaluated as well. Errors there are however not caught and will be thrown when encountered. The (partial) original return value will be dismissed in the case the exceptional part is used.
@@ -42,5 +42,27 @@ If we cannot ensure a value supports an operation we can show our own error mess
 `function Sqr(X) = try X ^ 2 except Error("Argument must support exponentiation")`
 
 ## Argument spreading
+You can spread an array of values uppon function parameters and use them as arguments. Use the `spread` keyword for that, followed by a value. The spreaded value must be an array. Only one array can be spread per argument, but you can either concat arrays or spread arrays for different arguments. This is especially useful for (built-in) vararg functions, but can be used in any function available.
+
+### Examples
+We can call a function with an array of arguments:
+
+`Min(spread Values)`
+
+Argument spreading also works for function reference calls:
+
+`function Call(F: Ref, Args: Array) = #F(spread Args)`
+
+Additionally, we can concatenate arrays or use functions on them, as we would in other ocasions:
+
+`Avg(Spread Map(V, func X ret X / 2) + [4, 2.156, 49.9])`
+
+We can still add other spreaded or non-spreaded arguments to the function call that are delimeted by comma:
+
+`Max(0.016, spread Values1, spread Values2, Pi, 4.5)`
+
+The last example would be equal to:
+
+`Max(spread [0.016] + Values1 + Values2 + [Pi, 4.5])`
 
 ## Anonymous functions
