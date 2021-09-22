@@ -7,7 +7,7 @@ Constants are declared with a `const` keyword in the beginning of the expression
 
 Since constants cannot be overwritten, they require an initial value that they keep for their life time. This is divided from the identifier by an equals sign and can be any expression to be evaluated right away. With that in mind, we could also write the above code like this, and would not change the program at all:
 
-`const DayPerYear = 4 * 30 + 7 * 31 + 28`
+`const DaysPerYear = 4 * 30 + 7 * 31 + 28`
 
 Of course, constants  may be of any data-type, including numbers, records, references, strings and arrays. They may also use other contants (not themselves, obviously), variables or functions in their definitions.
 
