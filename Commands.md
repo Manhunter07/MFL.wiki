@@ -12,7 +12,7 @@ Assert
 
 ## `Link`
 Once fully functional, `link` will import a package into the current namespace whose objects can later be used inside the current program or package. The syntax will be the following:
-
-`link Package[, NextPackage[, ...]]`
-
+```
+link Package[, NextPackage[, ...]]
+```
 Multiple packages can be linked in the same command if they are delimeted by a comma.
