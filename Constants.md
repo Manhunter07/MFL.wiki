@@ -2,9 +2,9 @@ Constants may be declared with an own name rather than just used as direct value
 
 ## Declaration
 Constants are declared with a `const` keyword in the beginning of the expression. After that comes the name of the constant as we want to later call it by. This name follows the general and overall-valid restrictions for [identifiers](Identifiers), such as variable and function names.
-
-`const DaysPerYear = 365`
-
+```
+const DaysPerYear = 365
+```
 Since constants cannot be overwritten, they require an initial value that they keep for their life time. This is divided from the identifier by an equals sign and can be any expression to be evaluated right away. With that in mind, we could also write the above code like this, and would not change the program at all:
 ```
 const DaysPerYear = 4 * 30 + 7 * 31 + 28
