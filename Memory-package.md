@@ -7,31 +7,29 @@ Although still functional, this package has not been worked on nor optimized to 
 ## Members
 The memory package is a stateful package containing the following objects:
 
-`const Nil`
+### `const Nil`
 : Represents an empty offset (namely, `0`) for empty, invalid or unassigned addresses.
 
-`type Address`
+### `type Address`
 : Supports any integer value that can be a valid memory address. This ranges from `Memory.Nil` (see above) to `System.Inf`.
 
-`type Size`
+### `type Size`
 : Supports any integer value that can represent a valid range size. This can be anything between `0` and `System.Inf`.
 
-`function Clear`
+### `function Clear`
 : Returns the allocated size (see `Memory.Size` below) of the memory and frees all blocks afterwards.
 
-`function Alloc(Size: Memory.Size)`
+### `function Alloc(Size: Memory.Size)`
 : Allocates a new memory block with a specified size and returns its address.
 
-`function Realloc(Address: Memory.Address, Size: Memory.Size)`
+### `function Realloc(Address: Memory.Address, Size: Memory.Size)`
 : Reallocates the specified memory block with a new size. Previous data stored in that block will be reset to `0`. The function always returns `0`.
 
-`function Free(Address: Memory.Address)`
+### `function Free(Address: Memory.Address)`
 : Frees the specified memory block by deleting it and returns its previous size.
 
-`function Read(Address: Memory.Address, Index: Memory.Address)`
+### `function Read(Address: Memory.Address, Index: Memory.Address)`
 : Returns the value stored at the speficied address and the specified index.
 
-`function Write(Address: Memory.Address, Index: Memory.Address, Value [& Value [& ...]]: Number)`
-
-ddddd
+### `function Write(Address: Memory.Address, Index: Memory.Address, Value [& Value [& ...]]: Number)`
 : Stores the value in the specified block at the specified index. The function always returns `0`.
