@@ -1,4 +1,4 @@
-Identifiers in the sense of programming are names that declared entities from within the current scope can be reached by. The represent the declared names of objects such as packages, constants, variables, functions or similar entities.
+Identifiers in the sense of programming are names that declared entities from within the current scope can be reached by. The represent the declared names of objects such as packages, [constants](Constants), [variables](Variables), [functions](Functions) or similar entities.
 
 ## Restrictions
 ### Explaination
