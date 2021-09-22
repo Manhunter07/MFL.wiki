@@ -8,23 +8,25 @@ Since our program should return a value, we should enter a the string as a simpl
 
 ## Using a named constant
 Instead of using an unnamed constant (direct value) of a string, we can also declare a (named) string constant and return it later. We could then use the same value twice or more without having to type it again each time. Declaring a constant with the name _HelloWorld_ is done with an additional command before the final output that starts with the `const` keyword, followed by an equal sign and the value (in this case, `"Hello World"`):
-
-`const HelloWorld = "Hello World"`
-
+```
+const HelloWorld = "Hello World"
+```
 We then need to use that constant instead of our direct value to be returned:
 
-`HelloWorld`
+```
+HelloWorld
+```
 
 ## Using concatenation
 Strings can be concatenated by using the addition operator (plus, `+`). Subtraction and other common operations not possible for strings. If we now declare two different constants for the words _Hello_ and _World_, we can build a new, combined string out of them:
-
-`const Hello = "Hello"`\
-`const World = "World"`
-
+```
+const Hello = "Hello"
+const World = "World"
+```
 We can now simply build our own _Hello World_ using these named constants and a space in between:
-
-`Hello + " " + World`
-
+```
+Hello + " " + World
+```
 This will return `"Hello World"` as well.
 
 ## Using the built-in function `Join`
@@ -32,5 +34,6 @@ Instead of concatenating three strings together, we may also just _join_ them us
 In this case, we need an array with `Hello` and `World` as elements for the first argument and a string containing a space for the second argument. Just like a string, an array can also be created in-line using the array notation (surrounded by brackets, separated by comma): `[Hello, World]`. For the second argument, we use a string with a space as its only character: `" "`.
 
 Combining these things with the `Join` function will give us this expression, that will, just like the previous ones, also return us _Hello World_:
-
-`Join([Hello, World], " ")`
+```
+Join([Hello, World], " ")
+```
