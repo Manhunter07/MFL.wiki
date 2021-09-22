@@ -6,15 +6,16 @@ Constants are declared with a `const` keyword in the beginning of the expression
 `const DaysPerYear = 365`
 
 Since constants cannot be overwritten, they require an initial value that they keep for their life time. This is divided from the identifier by an equals sign and can be any expression to be evaluated right away. With that in mind, we could also write the above code like this, and would not change the program at all:
-
-`const DaysPerYear = 4 * 30 + 7 * 31 + 28`
-
+```
+const DaysPerYear = 4 * 30 + 7 * 31 + 28
+```
 Of course, constants  may be of any data-type, including numbers, records, references, strings and arrays. They may also use other contants (not themselves, obviously), variables or functions in their definitions.
 
 ## Usability
 Constants can be used anywhere within their scope using their unique identifier. In contrast to functions, constants' values are evaluated once at the time of declaration and stay the same. This applies even when their value is built from [variables](Variables) or functions that may have different values already at the time the constant is used for the first time. In the following code, the constant will therefore always return `"Initial"`, even though it had been declared using a variable that changed its value later on:
-
-`var MyVar = "Initial"`\
-`const MyConst = MyVar`\
-`var MyVar = "New"`\
-`MyConst \still returns "Initial"\`
+```
+var MyVar = "Initial"
+const MyConst = MyVar
+var MyVar = "New"
+MyConst \still returns "Initial"\
+```
