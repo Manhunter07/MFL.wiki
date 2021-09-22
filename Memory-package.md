@@ -32,4 +32,6 @@ The memory package is a stateful package containing the following objects:
 : Returns the value stored at the speficied address and the specified index.
 
 `function Write(Address: Memory.Address, Index: Memory.Address, Value [& Value [& ...]]: Number)`
+
+ddddd
 : Stores the value in the specified block at the specified index. The function always returns `0`.
