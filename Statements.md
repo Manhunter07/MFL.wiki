@@ -13,16 +13,17 @@ Because only one of the two return values is evaluated (either the true or the f
 
 ### Examples
 Here we prevent a zero division by ensuring the divisor does not equal zero:
-
-`1 / if V then V else 0.01`
-
+```
+1 / if V then V else 0.01
+```
 In this example we want to return a string with either `"Empty"` or `"Not empty"`, depending on whether or not the `Value` parameter is an empty value:
-
-`function CheckEmpty(Value) = if Value then "Not empty" else "Empty"`
-
+```
+function CheckEmpty(Value) = if Value then "Not empty" else "Empty"
+```
 In the case of a recursive function call we want to prevent an endless stack call by ensuring we have reached the end of an input array:
-
-`function AddAll(Values: Array, StartIndex: PosInt = 0, Offset = 0) = Get(Values, StartIndex) + if Asc(StartIndex, Length(Values) - 1) then AddAll(Values, StartIndex + 1, Offset) else Offset`
+```
+function AddAll(Values: Array, StartIndex: PosInt = 0, Offset = 0) = Get(Values, StartIndex) + if Asc(StartIndex, Length(Values) - 1) then AddAll(Values, StartIndex + 1, Offset) else Offset
+```
 
 ## Exceptional branching
 There is a way to bypass runtime errors and introduce a basic way of _exception handling_ using the keyword `try`. It is followed by some error-prone code of which you expect to potentially throw an exception. This can be either a built-in exception like a call to undeclared identifier or a user error thrown by your own functions or third-party libraries using functions like [`Error`](System.Error).
@@ -34,36 +35,38 @@ After we defined the default expression we use the `except` keyword to introduce
 
 ### Examples
 If the identifier `V` has not been declared, we simply return `0`:
-
-`try V except 0`
-
+```
+try V except 0
+```
 If we cannot ensure a value supports an operation we can show our own error message:
-
-`function Sqr(X) = try X ^ 2 except Error("Argument must support exponentiation")`
+```
+function Sqr(X) = try X ^ 2 except Error("Argument must support exponentiation")
+```
 
 ## Argument spreading
 You can spread an array of values uppon function parameters and use them as arguments. Use the `spread` keyword for that, followed by a value. The spreaded value must be an array. Only one array can be spread per argument, but you can either concat arrays or spread arrays for different arguments. This is especially useful for (built-in) vararg functions, but can be used in any function available.
 
 ### Examples
 We can call a function with an array of arguments:
-
-`Min(spread Values)`
-
+```
+Min(spread Values)
+```
 Argument spreading also works for function reference calls:
-
-`function Call(F: Ref, Args: Array) = #F(spread Args)`
-
+```
+function Call(F: Ref, Args: Array) = #F(spread Args)
+```
 Additionally, we can concatenate arrays or use functions on them, as we would in other ocasions:
-
-`Avg(spread Map(V, func X ret X / 2) + [4, 2.156, 49.9])`
-
+```
+Avg(spread Map(V, func X ret X / 2) + [4, 2.156, 49.9])
+```
 We can still add other spreaded or non-spreaded arguments to the function call that are delimeted by comma:
-
-`Max(0.016, spread Values1, spread Values2, Pi, 4.5)`
-
+```
+Max(0.016, spread Values1, spread Values2, Pi, 4.5)
+```
 The last example would be equal to:
-
-`Max(spread [0.016] + Values1 + Values2 + [Pi, 4.5])`
+```
+Max(spread [0.016] + Values1 + Values2 + [Pi, 4.5])
+```
 
 ## Anonymous functions
 Anonymous functions are in-line [functions](Functions) that do not have a name and therefore are disposed when not used anymore. They are not pre-declared and therefore cannot be used afterwards unless stored in a constant or variable, or returned by a function. They are created using `func` followed by its parameters and `ret` afterwards, followed by its return value expression.
@@ -74,9 +77,10 @@ You can read more about functions and their parameters in the designated article
 
 ### Examples
 If an anonymous function is stored in a var or constant, it can later be used and called:
-
-`const MyFunc = func X, Y ret X + Y`
-
+```
+const MyFunc = func X, Y ret X + Y
+```
 Anonymous functions support parameter constraints and default values, just like normal functions do:
-
-`func A & B: Number, C: Number = 0 ret A + B / C`
+```
+func A & B: Number, C: Number = 0 ret A + B / C
+```
