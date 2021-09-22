@@ -14,7 +14,7 @@ Of course, constants  may be of any data-type, including numbers, records, refer
 ## Usability
 Constants can be used anywhere within their scope using their unique identifier. In contrast to functions, constants' values are evaluated once at the time of declaration and stay the same. This applies even when their value is built from variables or functions that may have different values already at the time the constant is used for the first time. In the following code, the constant will therefore always return `"Initial"`, even though it had been declared using a variable that changed its value later on:
 
-`var MyVar = "Initial"
-const MyConst = MyVar
-var MyVar = "New"
-MyConst \still returns "Initial"\`
+`var MyVar = "Initial"`
+`const MyConst = MyVar`
+`var MyVar = "New"`
+`MyConst \still returns "Initial"\`
