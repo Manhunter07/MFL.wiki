@@ -3,6 +3,7 @@ The MF language is a functional programming language based on [Pascal](https://e
 Please pick one of the pages below to learn more about the language:
 * [Operators](Operators)
 * [Commands](Commands)
+* [Options](<Options>)
 * [Statements](Statements)
 * [Values and data types](<Values and data types>)
 * [Identifiers](Identifiers)
