@@ -11,16 +11,11 @@ Spaces, operators, comments or any other special characters, including language-
 ### Examples
 Some valid identifiers in MFL could be: `sample`, `SamPle`, `SAMPLE`, `Sample_0`, `_sam_ple` or `_0_Sample`.
 
-Invalid identifiers are for example: `0_Sample`, `Sam ple`, `Sam-ple`, `Sämple`, `?(Sample)`[^test] or `Sam|ple`.
+Invalid identifiers are for example: `0_Sample`, `Sam ple`, `Sam-ple`, `Sämple`, `?(Sample)`* or `Sam|ple`.
 
-[^test]: Although `?(Sample)` would be a valid expression and could be evaluated, it is not a possible identifier for itself.
+*) Although `?(Sample)` would be a valid expression and could be evaluated, it is not a possible identifier for itself.
 
 ## Qualified identifiers
 Qualified identifiers are identifiers that include the whole scope path they are declared in. This usually includes the package name and the object name for global identifiers. Function parameters and function-local pseudo objects do not have a qualified identifier and can therefore not be explicitely addressed if re-declared.
 
 Qualified identifiers including the package and object name contain both, separated by a single dot (`.`). Examples for qualified identifiers are: `System.Sin`, `Info.Get`, `Thread.ID` or `MyPackage.MyObject`. For most packages, a qualified identifier is required to get access to an object. An exception to this is the System package, for example. This means, that in the case of `System`, you can simply write `Sin` which will evaluate to `System.Sin` if there has not been declared an object with that name in any nearer scope.
-
-
-Here is a simple footnote[^1].
-
-[^1]: My reference.
