@@ -21,6 +21,6 @@ Qualified identifiers are identifiers that include the whole scope path they are
 Qualified identifiers including the package and object name contain both, separated by a single dot (`.`). Examples for qualified identifiers are: `System.Sin`, `Info.Get`, `Thread.ID` or `MyPackage.MyObject`. For most packages, a qualified identifier is required to get access to an object. An exception to this is the System package, for example. This means, that in the case of `System`, you can simply write `Sin` which will evaluate to `System.Sin` if there has not been declared an object with that name in any nearer scope.
 
 
-Here is a simple footnote[^1]. With some additional text after it.
+Here is a simple footnote[^1].
 
 [^1]: My reference.
