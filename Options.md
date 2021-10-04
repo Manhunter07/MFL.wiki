@@ -14,13 +14,13 @@ The option name must be one of these pre-defined compiler option names:
 
 Custom option names are not supported and any other names will cause an exception. Each option supports a strictly-defined set of values or value types it can have. Unsupported values can cause exceptions.
 
-Name               | Type            | Supported values                                                          | Default
----                | ---             | ---                                                                       | ---
-`Warnings`         | `Boolean`       | `True` or `False`                                                         | `True`
-`Optimization`     | `Boolean`       | `True` or `False`                                                         | `True`
-`Allowed`          | `Integer` array | Array with integers from `0` to `15`                                      | `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]`
-`InitialType`      | `Integer`       | `ReferenceType`, `NumberType`, `StringType`, `ArrayType` or `RecordType`  | `NumberType`
-`PackagePaths`     | `String` array  | Array with strings of any length                                          | `[]`
-`ExceptionManager` | Reference       | Type with constructor or function, with zero or one argument, or variable | `Nil`
+Name               | Type            | Supported values                                                                      | Default
+---                | ---             | ---                                                                                   | ---
+`Warnings`         | `Boolean`       | `True` or `False`                                                                     | `True`
+`Optimization`     | `Boolean`       | `True` or `False`                                                                     | `True`
+`Allowed`          | `Integer` array | Array with integers from `0` to `15`                                                  | `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]`
+`InitialType`      | `Integer`       | `NullType`, `ReferenceType`, `NumberType`, `StringType`, `ArrayType` or `RecordType`  | `NumberType`
+`PackagePaths`     | `String` array  | Array with strings of any length                                                      | `[]`
+`ExceptionManager` | Reference       | Type with constructor or function, with zero or one argument, or variable             | `Nil`
 
 Remember to only override these options when really needed. It is often enough to simply alter a function or existing code. Use `opt` statements with caution!
