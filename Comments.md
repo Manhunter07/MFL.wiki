@@ -11,6 +11,6 @@ In that case, we may close it at the end of the expression, which will not make 
 Similarly, comments work after, before or between code:
 ```
 Sin(4.5) \Let us calculate something\
-\And again...\ Length(Obj)`
+\And again...\ Length(Obj)
 const B = \first letter\ A * \random number\ 2.95141
 ```
