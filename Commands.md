@@ -1,4 +1,4 @@
-There are a selection of statements available that give you access to features functions cannot solve by now or could not by the time they were introduced. Commands like `delete` could theoretically be solved by normal functions now and might be deleted in the future.
+There are a selection of statements available that give you access to features functions cannot solve by now or could not by the time they were introduced. Commands like [`delete`](#delete) could theoretically be solved by normal functions now and might be deleted in the future.
 Each command begins with a designated keyword, just like [statements](Statements). The difference between a command and a statement is that a statement is part of an evaluable expression and returns a value. Commands do not return any values and therefore must not be used inside evaluable expressions (_terms_).
 
 ## `Resolve`
