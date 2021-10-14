@@ -15,6 +15,7 @@ The `resolve` command resolves an identifier and prints the qualified name into 
 > **See also:** [Aliases](Aliases)
 
 ## `Assert`
+> **See also:** [Boolean evaluation](<Boolean evaluation>)
 
 ## `Link`
 > **See also:** [Packages](Packages)
