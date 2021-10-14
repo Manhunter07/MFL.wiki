@@ -3,6 +3,8 @@ Like most other (higher) programming languages, MFL supports a small set of stat
 It is important to note here that some statements can often not be nested and always run to the end of the expression unless terminated by a terminating token like `)`, `]`, `}` or `)`. In order to avoid problems like these and also to improve readability, it is recommended to put them all in round parenthesis. This will not affect their functionality, but will for sure avoid problems with nesting. It also allows the insertion of additional code afterwards.
 
 ## Conditional branching
+> **See also:** [Boolean evaluation](<Boolean evaluation>)
+
 Like in most languages, conditional branching is done with the keyword `if`, followed by an expression that's evaluated to (non-)emptyness. If the value here is not empty, it is treated as _true_. Otherwise, it is treated as _false_. Note that the value does not need to be exactly that of the [`True`](System.True) constant here, but can be anything that's not `0`, `""`, `[]` or `{}`.
 
 The condition is terminated by the keyword `then` which introduces the value that's evaluated if the condition returns a true-like value. Otherwise, the value here is not evaluated and possible exceptions are not thrown.
