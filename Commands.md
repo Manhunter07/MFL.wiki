@@ -3,6 +3,7 @@ Each command begins with a designated keyword, just like [statements](Statements
 
 ## `Resolve`
 > **See also:** [Identifiers#Qualified identifiers](<Identifiers#Qualified identifiers>)
+
 The `resolve` command resolves an identifier and prints the qualified name into the application output stream. Note, that this is not the same as returning a [string](<Values and data types#String>) and or using [`Console.Write`](Console.Write).
 
 ## `Show`
@@ -17,6 +18,7 @@ The `resolve` command resolves an identifier and prints the qualified name into 
 
 ## `Link`
 > **See also:** [Packages](Packages)
+
 Once fully functional, `link` will import a package into the current namespace whose objects can later be used inside the current program or package. The syntax will be the following:
 ```
 link Package[, NextPackage[, ...]]
