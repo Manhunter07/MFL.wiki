@@ -13,6 +13,7 @@ Operator | Unary operation | Binary operation
 `^`      |                 | Exponentiation
 `~`      | Rounding        | 
 `?`      | Signus          | Comparison
+`?=`     |                 | Equality
 
 ## Strings
 Operator | Unary operation | Binary operation
@@ -20,6 +21,7 @@ Operator | Unary operation | Binary operation
 `+`      | Value           | Concatenation
 `-`      | Case inversion  | 
 `?`      |                 | Comparison
+`^=`     |                 | Equality
 
 ## Arrays and records
 Operator | Unary operation | Binary operation
@@ -31,7 +33,9 @@ Operator | Unary operation | Binary operation
 `%`      |                 | Member modulo
 `^`      |                 | Member exponentiation
 `~`      | Member rounding | 
-`?`      |                 | Member comparison
+`?`      | Member signus   | Member comparison
+`?=`     |                 | Equality
+`^=`     |                 | Member equality
 
 Member operations are operations which are invoked on each member. In binary operations, they are invoked with the corresponding counterpart of the other operand. This is either the element with the same index for arrays or the field with the name of same for records.
 
@@ -46,10 +50,11 @@ Below, you find a list of all precedences and the operators that have them. _Ult
 
 Precedence | Operators
 ---        | ---
-Ultra      | `~` `?`
+Top        | `~` `?`
 High       | `^`
 Medium     | `*` `/` `%`
 Low        | `+` `-`
+Bottom     | `?=` `^=`
 
 ## Null values
 The `Null` constant (and all objects that have `Null` as their value) are not compatible with any operators (unary or binary). Using an operator uppon them will cause an exception, since they do not represent any data type from MFL, but are placeholders for empty values. It is therefore important that functions should not return `Null` unless they are intended to stand alone.
