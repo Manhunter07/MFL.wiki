@@ -13,7 +13,7 @@ Operator | Unary operation | Binary operation
 `^`      |                 | Exponentiation
 `~`      | Rounding        | 
 `?`      | Signus          | Comparison
-`?=`     |                 | Equality
+`^=`     |                 | Equality
 
 ## Strings
 Operator | Unary operation | Binary operation
