@@ -12,6 +12,7 @@ Please pick one of the pages below to learn more about the language:
   * [Variables](Variables)
   * [Functions](Functions)
   * [Types](Types)
+* [Attributes](Attributes)
 * [Aliases](Aliases)
 * [Comments](Comments)
 * Packages
