@@ -14,7 +14,8 @@ Operator | Unary operation | Binary operation
 `~`      | Rounding        | 
 `?`      | Signus          | Comparison
 `~=`     |                 | Rounded equality
-`^=`     |                 | Equality
+`?=`     |                 | Binary equality
+`^=`     |                 | Arithmetic equality
 
 ## Strings
 Operator | Unary operation | Binary operation
@@ -23,7 +24,7 @@ Operator | Unary operation | Binary operation
 `-`      | Case inversion  | 
 `?`      |                 | Comparison
 `~=`     |                 | Text case-insensitive equality
-`?=`     |                 | Object Equality
+`?=`     |                 | Object equality
 `^=`     |                 | Text equality
 
 ## Arrays and records
