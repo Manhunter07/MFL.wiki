@@ -13,7 +13,7 @@ Operator | Unary operation | Binary operation
 `^`      |                 | Exponentiation
 `~`      | Rounding        | 
 `?`      | Signus          | Comparison
-`~`      |                 | Rounded equality
+`~=`     |                 | Rounded equality
 `^=`     |                 | Equality
 
 ## Strings
@@ -22,9 +22,9 @@ Operator | Unary operation | Binary operation
 `+`      | Value           | Concatenation
 `-`      | Case inversion  | 
 `?`      |                 | Comparison
-`~=`     |                 | Text equality (case-insensitive)
+`~=`     |                 | Text case-insensitive equality
 `?=`     |                 | Object Equality
-`^=`     |                 | Text equality (case-sensitive)
+`^=`     |                 | Text equality
 
 ## Arrays and records
 Operator | Unary operation | Binary operation
@@ -37,7 +37,7 @@ Operator | Unary operation | Binary operation
 `^`      |                 | Member exponentiation
 `~`      | Member rounding | 
 `?`      | Member signus   | Member comparison
-`~=`     |                 | Member rounded comparison
+`~=`     |                 | Member rounded/case-insensitive equality
 `?=`     |                 | Object Equality
 `^=`     |                 | Member equality
 
