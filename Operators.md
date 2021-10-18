@@ -13,6 +13,7 @@ Operator | Unary operation | Binary operation
 `^`      |                 | Exponentiation
 `~`      | Rounding        | 
 `?`      | Signus          | Comparison
+`~`      |                 | Rounded equality
 `^=`     |                 | Equality
 
 ## Strings
@@ -21,7 +22,9 @@ Operator | Unary operation | Binary operation
 `+`      | Value           | Concatenation
 `-`      | Case inversion  | 
 `?`      |                 | Comparison
-`^=`     |                 | Equality
+`~=`     |                 | Text equality (case-insensitive)
+`?=`     |                 | Object Equality
+`^=`     |                 | Text equality (case-sensitive)
 
 ## Arrays and records
 Operator | Unary operation | Binary operation
@@ -34,7 +37,8 @@ Operator | Unary operation | Binary operation
 `^`      |                 | Member exponentiation
 `~`      | Member rounding | 
 `?`      | Member signus   | Member comparison
-`?=`     |                 | Equality
+`~=`     |                 | Member rounded comparison
+`?=`     |                 | Object Equality
 `^=`     |                 | Member equality
 
 Member operations are operations which are invoked on each member. In binary operations, they are invoked with the corresponding counterpart of the other operand. This is either the element with the same index for arrays or the field with the name of same for records.
