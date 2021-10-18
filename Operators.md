@@ -38,8 +38,8 @@ Operator | Unary operation | Binary operation
 `^`      |                 | Member exponentiation
 `~`      | Member rounding | 
 `?`      | Member signus   | Member comparison
-`~=`     |                 | Member rounded/case-insensitive equality
-`?=`     |                 | Object Equality
+`~=`     |                 | Member equality
+`?=`     |                 | Object equality
 `^=`     |                 | Member equality
 
 Member operations are operations which are invoked on each member. In binary operations, they are invoked with the corresponding counterpart of the other operand. This is either the element with the same index for arrays or the field with the name of same for records.
