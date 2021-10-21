@@ -38,7 +38,7 @@ Operator | Unary operation | Binary operation
 `^`      |                 | Member exponentiation
 `~`      | Member rounding | 
 `?`      | Member signus   | Member comparison
-`~=`     |                 | Member equality
+`~=`     |                 | Member rounded/case-insensitive equality
 `?=`     |                 | Object equality
 `^=`     |                 | Member equality
 
