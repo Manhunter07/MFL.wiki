@@ -34,7 +34,7 @@ a
 ```
 
 ## Problems
-In many (actually, most) situations, the use of aliases is not very senseful, since there are many problems that can arise from the use. This includes program crashes due to circular references between different aliases, but also other issues like the fact that once they are defined, they are permanent and cannot be undeclared or re-declared anymore.
+In many (actually, most) situations, the use of aliases is not very senseful, since there are many problems that can arise from the it. This includes program crashes due to circular references between different aliases, but also other issues like the fact that once they are defined, they are permanent and cannot be undeclared or re-declared anymore.
 Aliases are package-dependent and cannot be imported, because they are no actual _objects_ but rather additional identifiers for one object.
 
 Because an alias is not a real _macro_ as known from for example [C](https://en.wikipedia.org/wiki/C_(programming_language)), only identifiers are allowed as meanings. This includes both qualified and unqualified ones, but no direct values, operators or statements for example.
