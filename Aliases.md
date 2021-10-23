@@ -52,4 +52,5 @@ Inlines are like functions, but have their syntax directly inserted into the ter
 
 ### Imports
 > **See also:** _[Commands#import](Commands#import)_
+
 Instead of declaring an alias for an identifier in an external package, it is often better to just _import_ the object to the current package or program. You can thereby avoid name conflicts without having to declare an alias for the qualified name of the target object.
