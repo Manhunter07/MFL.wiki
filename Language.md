@@ -7,7 +7,12 @@ Please pick one of the pages below to learn more about the language:
 * [Commands](Commands)
 * [Options](<Options>)
 * [Statements](Statements)
-* [Values and data types](<Values and data types>)
+* Values and data types
+  * [References](References)
+  * [Numbers](Numbers)
+  * [Strings](Strings)
+  * [Arrays](Arrays)
+  * [Records](Records)
 * [Identifiers](Identifiers)
 * Objects
   * [Constants](Constants)
