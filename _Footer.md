@@ -1,1 +1,1 @@
-Texts, images and code samples on this page are available under [MPL 2.0](https://www.mozilla.org/en-US/MPL/2.0/)
+Texts, images and code samples on this page are available under [MPL 2.0](https://www.mozilla.org/en-US/MPL/2.0/) license
