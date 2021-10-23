@@ -15,11 +15,11 @@ Aliases can be given any meaning that is not their name. They can, however, reso
 ## Declaration
 Aliases are declared using the `alias` keyword, followed by a name list (which may as well consist of just one identifier), an equal sign and a so-called _meaning_. This _meaning_ can be any qualified or unqualified identifier. It could be an object that does not exist as well as another alias (the latter being an extremely risky operation, though). Operators, value (number, string, ...) notations and statements cannot be part of either a name or its meaning.
 
-The following expression declares an alias named `Sine` for the `Sin` function:
+The following expression declares an alias named `Sine` for the [`Sin`](System.Sin) function:
 ```
 alias Sine = Sin
 ```
-If an explicite package name is needed to specify which object is meant, qualified identifiers are supported as well. Here, we define two aliases, `Cos` and `Cosine` that both explicitly point to `System.Cos`:
+If an explicite package name is needed to specify which object is meant, qualified identifiers are supported as well. Here, we define two aliases, `Cos` and `Cosine` that both explicitly point to [`System.Cos`](System.Cos):
 ```
 alias Cos, Cosine = System.Cos
 ```
