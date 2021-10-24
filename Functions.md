@@ -3,6 +3,6 @@ Functions are callable entities that allow code to be stored and re-used with an
 ## Declaration
 
 ### Parameters
-> **Main article:** [Function parameters](<Function parameters>)
+> **Main article:** [_Function parameters_](<Function parameters>)
 
 ## Call
