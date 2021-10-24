@@ -11,9 +11,9 @@ Spaces, operators, comments or any other special characters, including language-
 ### Examples
 Some valid identifiers in MFL could be: `sample`, `SamPle`, `SAMPLE`, `Sample_0`, `_sam_ple` or `_0_Sample`.
 
-Invalid identifiers are for example: `0_Sample`, `Sam ple`, `Sam-ple`, `Sämple`, `?(Sample)`* or `Sam|ple`.
+Invalid identifiers are for example: `0_Sample`, `Sam ple`, `Sam-ple`*, `Sämple`, `?(Sample)`* or `Sam|ple`.
 
-*) Although `?(Sample)` would be a valid expression and could be evaluated, it is not a possible identifier for itself.
+*) Although these would be valid expressions and could be evaluated, they are not a possible identifiers for themselves.
 
 ## Qualified identifiers
 Qualified identifiers are identifiers that include the whole scope path they are declared in. This usually includes the package name and the object name for global identifiers. Function parameters and function-local pseudo objects do not have a qualified identifier and can therefore not be explicitely addressed if re-declared.
