@@ -62,7 +62,7 @@ Low        | `+` `-`
 Bottom     | `~=` `?=` `^=`
 
 ## Null values
-The `Null` constant (and all objects that have `Null` as their value) are not compatible with any operators (unary or binary). Using an operator uppon them will cause an exception, since they do not represent any data type from MFL, but are placeholders for empty values. It is therefore important that functions should not return `Null` unless they are intended to stand alone.
+The [`Null`](System.Null) constant (and all objects that have `Null` as value) are not compatible with any operators (unary or binary). Using an operator uppon them will cause an exception, since they do not represent any data type from MFL, but are placeholders for empty values. It is therefore important that functions should not return `Null` unless they are intended to stand alone.
 
 ## Considerations
 These operators are not implemented, yet, but are considered for future implementation.
