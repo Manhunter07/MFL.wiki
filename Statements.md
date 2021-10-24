@@ -71,11 +71,11 @@ Max(spread [0.016] + Values1 + Values2 + [Pi, 4.5])
 ```
 
 ## Anonymous functions
+> **See also:** [_Function parameters_](Function parameters)
+
 Anonymous functions are in-line [functions](Functions) that do not have a name and therefore are disposed when not used anymore. They are not pre-declared and therefore cannot be used afterwards unless stored in a constant or variable, or returned by a function. They are created using `func` followed by its parameters and `ret` afterwards, followed by its return value expression.
 
 `func`-`ret` statements can be used anywhere in your code where direct values or function calls are possible. They return a reference to an unnamed (_anonymous_) function object and support the same set of features as a normal function. Anonymous and named functions are fully compatible with each other, there is no difference in read or write compatibility.
-
-You can read more about functions and their parameters in the designated article about [functions](Functions).
 
 ### Examples
 If an anonymous function is stored in a var or constant, it can later be used and called:
