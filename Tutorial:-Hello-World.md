@@ -32,10 +32,10 @@ Hello + " " + World
 This will return `"Hello World"` as well.
 
 ## Using the built-in function `Join`
-Instead of concatenating three strings together, we may also just _join_ them using the (built-in) [`Join`](System.Join) function from the [`System`](System) package. Since it is in the `System` package and we have no own identifier declared with this name, we do not need to use its qualified name `System.Join`, but simply its (unqualified) identifier `Join`. As arguments, this function takes an [array](Arrays) of strings plus a single string which is _stuffed_ between the elements of the first argument. If the second argument is omitted, the elements are concatenated without anything in between.
+Instead of concatenating three strings together, we may also just _join_ them using the (built-in) [`Join`](System.Join) [function](Functions) from the [`System`](System) package. Since it is in the `System` package and we have no own identifier declared with this name, we do not need to use its qualified name `System.Join`, but simply its (unqualified) identifier `Join`. As arguments, this function takes an [array](Arrays) of strings plus a single string which is _stuffed_ between the elements of the first argument. If the second argument is omitted, the elements are concatenated without anything in between.
 In this case, we need an array with `Hello` and `World` as elements for the first argument and a string containing a space for the second argument. Just like a string, an array can also be created in-line using the array notation (surrounded by brackets, separated by comma): `[Hello, World]`. For the second argument, we use a string with a space as its only character: `" "`.
 
-Combining these things with the [`Join`](System.Join) function will give us this expression, that will, just like the previous ones, also return us _Hello World_:
+Combining these things with the `Join` function will give us this expression, that will, just like the previous ones, also return us _Hello World_:
 ```
 Join([Hello, World], " ")
 ```
