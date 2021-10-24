@@ -11,7 +11,7 @@ Spaces, operators, comments or any other special characters, including language-
 ### Examples
 Some valid identifiers in MFL could be: `sample`, `SamPle`, `SAMPLE`, `Sample_0`, `_sam_ple` or `_0_Sample`.
 
-Invalid identifiers are for example: `0_Sample`, `Sam ple`, `Sam-ple`*, `Sämple`, `?(Sample)`* or `Sam|ple`.
+Invalid identifiers are for example: `0_Sample`, `Sam ple`, `Sam-ple`\*, `Sämple`, `?(Sample)`\* or `Sam|ple`.
 
 *) Although these would be valid expressions and could be evaluated, they are not a possible identifiers for themselves.
 
