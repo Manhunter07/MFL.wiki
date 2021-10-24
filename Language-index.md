@@ -4,6 +4,7 @@ Click [here](Language) for more information on its language characteristics.
 
 Please pick one of the pages below to learn more about the language:
 * [Operators](Operators)
+* [Absolute bars](<Absolute bars>)
 * [Commands](Commands)
 * [Options](<Options>)
 * [Statements](Statements)
