@@ -16,7 +16,7 @@ Custom option names are not supported and any other names will cause an exceptio
 
 Name               | Type                                        | Supported values                                                                      | Default
 ---                | ---                                         | ---                                                                                   | ---
-`Warnings`         | [`Boolean`](System.Boolean)                 | `True` or `False`                                                                     | `True`
+`Warnings`         | [`Boolean`](System.Boolean)                 | [`True`](System.True) or `False`                                                                     | `True`
 `Optimization`     | `Boolean`                                   | `True` or `False`                                                                     | `True`
 `Allowed`          | [`Integer`](System.Integer) [array](Arrays) | Array with integers from `0` to `15`                                                  | `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]`
 `InitialType`      | `Integer`                                   | [`NullType`](System.NullType), [`ReferenceType`](System.ReferenceType), [`NumberType`](System.NumberType), [`StringType`](System.StringType), [`ArrayType`](System.ArrayType) or [`RecordType`](System.RecordType) | `NumberType`
