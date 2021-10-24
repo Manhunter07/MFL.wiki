@@ -7,7 +7,9 @@ In order to print out written text, we should use the [string](Strings) data typ
 Since our program should return a value, we should enter a the string as a simple expression for the compiler. In that case we would not use any keyword in the beginning, but only the string notation. Doing that returns the string value `"Hello World"` for the application.
 
 ## Using a named constant
-Instead of using an unnamed [constant](Constants) (direct value) of a string, we can also declare a (named) string constant and return it later. We could then use the same value twice or more without having to type it again each time. Declaring a constant with the name _HelloWorld_ is done with an additional command before the final output that starts with the `const` keyword, followed by an equal sign and the value (in this case, `"Hello World"`):
+> **See also:** [_Constants_](Constants)
+
+Instead of using an unnamed constant (direct value) of a string, we can also declare a (named) string constant and return it later. We could then use the same value twice or more without having to type it again each time. Declaring a constant with the name _HelloWorld_ is done with an additional command before the final output that starts with the `const` keyword, followed by an equal sign and the value (in this case, `"Hello World"`):
 ```
 const HelloWorld = "Hello World"
 ```
@@ -18,7 +20,7 @@ HelloWorld
 ```
 
 ## Using concatenation
-> **See also:** [Operators#Strings](Operators#Strings)
+> **See also:** [_Operators#Strings_](Operators#Strings)
 
 Strings can be concatenated by using the addition [operator](Operators) (plus, `+`). Subtraction and other common operations not possible for strings. If we now declare two different constants for the words _Hello_ and _World_, we can build a new, combined string out of them:
 ```
