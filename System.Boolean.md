@@ -1,0 +1,29 @@
+## Declaration
+```
+type Boolean = enum(System.False, System.True)
+constructor Boolean(Value) = \built-in\
+```
+
+## Description
+The `Boolean` type in the [`System`](System) package represents the a constraint for boolean values. Allowed values are either [`False`](System.False) (represented by `0`) or [`True`](System.True) (represented by `1`). Booleans are used as for binary decision making and to display the correctness of a term.
+
+### Operator compatibility
+Boolean [operators](Operators) like `~=`, `?=` or `^=` return boolean values. They are identical to 
+
+### Constructor
+The `Boolean` type has an intrinsic [constructor](Constructors) defined in the same package. It returns `True` if the value for non-empty values, or `False` for empty values. A possible declaration of this constructor could be:
+```
+constructor Boolean(Value) = if Value then True else False
+```
+The constructor could also be described as:
+```
+constructor Boolean(Value) = Value ?= True
+```
+Another possible way to write this would be:
+```
+constructor Boolean(Value) = |?Value|
+```
+
+## See also
+* [System.LogicalNot](System.LogicalNot)
+* [Boolean evaluation](<Boolean evaluation>)
