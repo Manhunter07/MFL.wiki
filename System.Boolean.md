@@ -8,7 +8,7 @@ constructor Boolean(Value) = \built-in\
 The `Boolean` type in the [`System`](System) package represents the a constraint for boolean values. Allowed values are either [`False`](System.False) (represented by `0`) or [`True`](System.True) (represented by `1`). Booleans are used as for binary decision making and to display the correctness of a term.
 
 ### Operator compatibility
-Boolean [operators](Operators) like `~=`, `?=` or `^=` return boolean values. Anything returned by them is considered a value supported by this type. The `?` operator might return `-1` in some cases and can therefore not be used as an argument for a `Boolean`-typed parameter.
+Boolean [operators](Operators) like `~=`, `?=` or `^=` return boolean values. Anything returned by them is considered a value supported by this type. The `?` operator might return `-1` in some cases and can therefore not be used to construct the argument for a `Boolean`-typed parameter.
 
 ### Constructor
 The `Boolean` type has an intrinsic [constructor](Constructors) defined in the same package. It returns `True` if the value for non-empty values, or `False` for empty values. A possible declaration of this constructor could be:
