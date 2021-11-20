@@ -1,5 +1,7 @@
 As one of only a very few languages, MFL supports the use of many mathematical structures, including so-called _absolute bars_. They are used for obtaining the absolute value of a value they surround. Absolute bars act like parenthesis, but are incapable of being used to define function arguments. Absolute values are any terms inside expressions that are located between two vertical line characters (`|`). The result data-type of an absolute expression results from the value data-type of the input expression and is always identical. For structured value types the absolute operation is performed uppon each member and a new entity is returned.
 
+Absolute bars can be nested. Because the opening and the closing sequence looks identical, the compiler will automatically detect if a specific bar character represents an opening or a closing tag. For readabilitty reasons it is however recommended to nest such sub-terms in seperate parenthesis. Like parenthesis, brackets or braces, absolute bars must be closed once they are opened. Leaving an unterminated (unclosed) absolute expression will result in a compiler error.
+
 ## Operations
 Data-type         | Result
 ---               | ---
@@ -29,3 +31,10 @@ Arrays and records keep their structure, but change their member values by invok
 |[-1.2, 5] + [["Foo", "BAR"]]| \returns [1.2, 5, ["FOO", "BAR"]]\
 |{Name = "MyEntity", ID = {Context = "MAIN", Index = 0}}| \returns {Name = "MYENTITY", ID = {Context = "MAIN", Index = 0}}\
 ```
+Absolute bars may be used as sub-terms inside absolute bars as well:
+```
+|2 - |-4|| \returns 2\
+```
+
+## Use of absolute bars as function reference
+Like all [operators](Operators), language constructs like the absolute bars can be passed as a [function](Functions) reference if needed. This can for example be useful when this operation has to be passed as a function argument. For this use case there exists a pre-declared reference [constant](Constants) named [Abs](System.Abs). This is not a function itself as the name might suggest, but a constant storing an [anonymous function](Statements#anonymous-functions) reference that performs an _absolute_ operation.
