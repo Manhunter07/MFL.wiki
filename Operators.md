@@ -1,3 +1,5 @@
+> **Notice:** Although [absolute bars](Absolute bars) work similar to an operator, they are no subject of this article
+
 There are a bunch of operators available which you might know from the [C](https://en.wikipedia.org/wiki/C_(programming_language)), [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) or many other languages. While most of them work on numbers, strings and other types might only support a subset. There are unary (one operand) and binary (two operands) operators available. Unary operators are put in front of the value, while binary operators are put between values. The meaning of an operator might vary dependent on their operand count, and while some operators support both unary and binary use, some will only allow either.
 
 Below, you find a table of all operators that are counted as such (thus, are not causing any special behaviour by the compiler and would therefore fall under some kind of _language constructs_). Please note, that parenthesis, commas and dots, absolute bars and thinks like `@` and `#` are not counted as operators and therefore are not listed here.
