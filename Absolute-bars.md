@@ -37,4 +37,4 @@ Absolute bars may be used as sub-terms inside absolute bars as well:
 ```
 
 ## Use of absolute bars as function reference
-Like all [operators](Operators), language constructs like the absolute bars can be passed as a [function](Functions) reference if needed. This can for example be useful when this operation has to be passed as a function argument. For this use case there exists a pre-declared reference [constant](Constants) named [Abs](System.Abs). This is not a function itself as the name might suggest, but a constant storing an [anonymous function](Statements#anonymous-functions) reference that performs an _absolute_ operation.
+Like all [operators](Operators), language constructs like the absolute bars can be passed as a [function](Functions) reference if needed. This can for example be useful when this operation has to be passed as a function argument. For this use case there exists a pre-declared reference [constant](Constants) named [`Abs`](System.Abs). This is not a function itself as the name might suggest, but a constant storing an [anonymous function](Statements#anonymous-functions) reference that performs an _absolute_ operation.
