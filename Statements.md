@@ -1,6 +1,6 @@
 Like most other (higher) programming languages, MFL supports a small set of statements to make coding easier and faster, while still sticking with the conventions of functional coding. These include branching capabilities, anonymous in-line functions and others.
 
-It is important to note here that some statements can often not be nested and always run to the end of the expression unless terminated by a terminating token like `)`, `]`, `}` or `)`. In order to avoid problems like these and also to improve readability, it is recommended to put them all in round parenthesis. This will not affect their functionality, but will for sure avoid problems with nesting. It also allows the insertion of additional code afterwards.
+It is important to note here that some statements can often not be nested and always run to the end of the expression unless terminated by a terminating token like `)`, `]`, `}` or `)`. In order to avoid problems like these and also to improve readability, it is recommended to put them all in round [parentheses](Parentheses). This will not affect their functionality, but will for sure avoid problems with nesting. It also allows the insertion of additional code afterwards.
 
 ## Conditional branching
 > **See also:** [_Boolean evaluation_](<Boolean evaluation>)
@@ -8,7 +8,7 @@ It is important to note here that some statements can often not be nested and al
 Like in most languages, conditional branching is done with the keyword `if`, followed by an expression that's evaluated to (non-)emptyness. If the value here is not empty, it is treated as _true_. Otherwise, it is treated as _false_. Note that the value does not need to be exactly that of the [`True`](System.True) constant here, but can be anything that's not `0`, `""`, `[]` or `{}`.
 
 The condition is terminated by the keyword `then` which introduces the value that's evaluated if the condition returns a true-like value. Otherwise, the value here is not evaluated and possible exceptions are not thrown.
-The keyword `then` terminates the _true_ value and introduces the _false_ value. That goes to the end of the term, that can either be the end of the whole expression or a terminating token like a parenthesis, bracket, brace or a comma. If the condition returns a false-like value on evaluation, the false value is returned. It is however only evaluated itself if the condition is evaluated to false.
+The keyword `then` terminates the _true_ value and introduces the _false_ value. That goes to the end of the term, that can either be the end of the whole expression or a terminating token like a parentheses, bracket, brace or a comma. If the condition returns a false-like value on evaluation, the false value is returned. It is however only evaluated itself if the condition is evaluated to false.
 
 Because only one of the two return values is evaluated (either the true or the false value), this statement can and should be used for recursive function calls. This is especially important since MFL does not allow function overloading.
 `if`-`then`-`else` statements can be used anywhere in your code where direct values or function calls are possible.
