@@ -5,4 +5,7 @@ Functions are callable entities that allow code to be stored and re-used with an
 ### Parameters
 > **Main article:** [_Function parameters_](<Function parameters>)
 
+### Local helpers
+> **Main article:** [_Function helpers_](<Function helpers>)
+
 ## Call
