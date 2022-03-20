@@ -13,15 +13,18 @@ If you need information on how a declared object like a constant, variable or fu
 
 `show` only returns the local (_unqualified_) name of the object. If you need to know the qualified name of an object, use the [`resolve`](resolve) command. The source code itself is also not evaluated when `show` is invoked on a function. Constants that had been evaluated at declaration time will be printed as direct values rather than expression terms, because the compiler does not know how the value had been constructed earlier.
 
-## `Delete`
+## `delete`
 
-## `Import`
+## `import`
 > **See also:** [_Aliases_](Aliases)
 
-## `Assert`
+## `assert`
 > **See also:** [_Boolean evaluation_](<Boolean evaluation>)
 
-## `Link`
+## `eval`
+The `eval` command evaluates a string expression as code. It is followed by a string that should contain valid MFL code.
+
+## `link`
 > **See also:** [_Packages_](Packages)
 
 Once fully functional, `link` will import a package into the current namespace whose objects can later be used inside the current program or package. The syntax will be the following:
