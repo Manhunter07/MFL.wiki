@@ -37,7 +37,7 @@ a
 In many (actually, most) situations, the use of aliases is not very senseful, since there are many problems that can arise from it. This includes program crashes due to circular references between different aliases, but also other issues like the fact that once they are defined, they are permanent and cannot be undeclared or re-declared anymore.
 Aliases are package-dependent and cannot be imported, because they are no actual _objects_ but rather additional identifiers for one object.
 
-Because an alias is not a real _macro_ as known from for example [C](https://en.wikipedia.org/wiki/C_(programming_language)), only identifiers are allowed as meanings. This includes both qualified and unqualified ones, but no direct values, operators or statements for example.
+Because an alias is not a real _macro_ as known from for example [C](https://en.wikipedia.org/wiki/C_(programming_language)), only identifiers are allowed as meanings. This includes both qualified and unqualified ones and also package names, but no direct values, operators or statements for example.
 
 ## Substitutes
 As previously mentioned, there are numerous reasons as for why aliases should be avoided in most situations. In fact, there is actually only one legithimate situation when you should consider using them, and that's backward or forward compatibility. There are however, dependent on what you want to achieve, different ways of substituting them, some of which will be explained below.
