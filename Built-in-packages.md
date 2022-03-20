@@ -6,26 +6,26 @@ Although you can create and load own packages, the compiler initially links a se
 The most fundamental features and essential objects like the [`Boolean`](System.Boolean) type for example are located in the `System` package. It is linked implicitely and contains all the essential features the compiler needs to assemble the application, but also other useful [constants](Constants), functions and [types](Types).
 
 ## Other built-in packages
-### `Console`
-> **Main article:** [_Console_](Console)
+### `System.Console`
+> **Main article:** [_System.Console_](System.Console)
 
-### `Library`
-> **Main article:** [_Library_](Library)
+### `System.Library`
+> **Main article:** [_System.Library_](System.Library)
 
-### `Convert`
-> **Main article:** [_Convert_](Convert)
+### `System.Convert`
+> **Main article:** [_System.Convert_](System.Convert)
 
-### `Random`
-> **Main article:** [_Random_](Random)
+### `System.Random`
+> **Main article:** [_System.Random_](System.Random)
 
-### `DateTime`
-> **Main article:** [_DateTime_](DateTime)
+### `System.DateTime`
+> **Main article:** [_System.DateTime_](System.DateTime)
 
-### `Thread`
-> **Main article:** [_Thread_](Thread)
+### `System.Thread`
+> **Main article:** [_System.Thread_](System.Thread)
 
-### `Info`
-> **Main article:** [_Info_](Info)
+### `System.Info`
+> **Main article:** [_System.Info_](System.Info)
 
-### `File`
-> **Main article:** [_File_](File)
+### `System.File`
+> **Main article:** [_System.File_](System.File)
