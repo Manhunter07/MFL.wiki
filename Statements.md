@@ -3,15 +3,25 @@ Like most other (higher) programming languages, MFL supports a small set of stat
 It is important to note here that some statements can often not be nested and always run to the end of the expression unless terminated by a terminating token like `)`, `]`, `}` or `)`. In order to avoid problems like these and also to improve readability, it is recommended to put them all in round [parentheses](Parentheses). This will not affect their functionality, but will for sure avoid problems with nesting. It also allows the insertion of additional code afterwards.
 
 ## Conditional branching
+Like in most languages, conditional branching is eithr done by `if` or by `case` statements. They fulfill similar goals, but focus on a different use case to offer the most readable and shortest way of writing code. Below, you will find a summary of each statement with examples of how they are used.
+
+### Binary branching
 > **See also:** [_Boolean evaluation_](<Boolean evaluation>)
 
-Like in most languages, conditional branching is done with the keyword `if`, followed by an expression that's evaluated to (non-)emptyness. If the value here is not empty, it is treated as _true_. Otherwise, it is treated as _false_. Note that the value does not need to be exactly that of the [`True`](System.True) constant here, but can be anything that's not `0`, `""`, `[]` or `{}`.
+The keyword `if` notes a simple binary branch, followed by an expression that evaluates to (non-)emptyness. If the value here is not empty, it is treated as _true_. Otherwise, it is treated as _false_. Note that the value does not need to be exactly that of the [`True`](System.True) constant here, but can be anything that's not `0`, `""`, `[]` or `{}`.
 
 The condition is terminated by the keyword `then` which introduces the value that's evaluated if the condition returns a true-like value. Otherwise, the value here is not evaluated and possible exceptions are not thrown.
 The keyword `then` terminates the _true_ value and introduces the _false_ value. That goes to the end of the term, that can either be the end of the whole expression or a terminating token like a parentheses, bracket, brace or a comma. If the condition returns a false-like value on evaluation, the false value is returned. It is however only evaluated itself if the condition is evaluated to false.
 
 Because only one of the two return values is evaluated (either the true or the false value), this statement can and should be used for recursive function calls. This is especially important since MFL does not allow function overloading.
 `if`-`then`-`else` statements can be used anywhere in your code where direct values or function calls are possible.
+
+### Non-binary branching
+In many situations it is necessary to next multiple comparisons into each other's `else` section. This not requires some additional writing, but it also makes code more prone to errors and much harder to read. Because of this, many languages have included a mechanism to define so-called _jump labels_ or _case statements_ (called _switch-case_ in C languages). Those simplify the writing of multiple concatenated `if` comparisons by omitting the operator and simplifying the overall syntax. There is no explicit comparison operator, the compiler instead chooses which one to use (in MFL, this will always be the equality comparison operator `?=`).
+
+A non-binary branch is introduced by the `case` keyword, followed by a value (direct or a pre-declared identifier) which will be evaluated once. After the obligatory `of` keyword you enter a list of case branches that will be checked, and a final `else` default branch for the case that no branch was valid. This is because in MFL as a functional programming language, each statement must have a return value. Between the `case`-`of` section and the `else` branch there can be an indefinite amount (but at least one) of labels that define branches. Once once of them matches the input value, it is returned and the remaining branches are ignored.
+
+Each branch except for the `else` branch consists of a value for comparison and a `then` value that is used if the branch is taken. If not, this value will not be evaluated.
 
 ### Examples
 Here we prevent a zero division by ensuring the divisor does not equal zero:
@@ -25,6 +35,12 @@ function CheckEmpty(Value) = if Value then "Not empty" else "Empty"
 In the case of a recursive function call we want to prevent an endless stack call by ensuring we have reached the end of an input array:
 ```
 function AddAll(Values: Array, StartIndex: PosInt = 0, Offset = 0) = Get(Values, StartIndex) + if Asc(StartIndex, Length(Values) - 1) then AddAll(Values, StartIndex + 1, Offset) else Offset
+```
+We can write any `case` statement as an `if` statement, but it often makes code shorter and more readable if `case`-`of`-`else` is being used:
+```
+case x of 0 then "zero", 1 then "one", 2 then "two" else "other"
+\ ...is ideentical with... \
+if x ?= 0 then "zero" else (if x ?= 1 then "one" else (if x ?= 2 then "two" else "other"))
 ```
 
 ## Exceptional branching
