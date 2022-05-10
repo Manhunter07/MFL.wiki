@@ -1,6 +1,6 @@
 ## Declaration
 ```
-const False = 0
+const False = \built-in\
 ```
 
 ## Description
