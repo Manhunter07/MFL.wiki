@@ -41,7 +41,7 @@ Operator | Unary operation | Binary operation
 ## Arrays and records
 Operator | Unary operation | Binary operation
 ---      | ---             | ---
-`+`      | Value           | Member addition
+`+`      | Value           | Concatenation/unification/member addition
 `-`      | Member negation | Member subtraction
 `*`      |                 | Member multiplication
 `/`      |                 | Member division
