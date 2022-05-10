@@ -3,12 +3,13 @@ As one of only a very few languages, MFL supports the use of many mathematical s
 Absolute bars can be nested. Because the opening and the closing sequence looks identical, the compiler will automatically detect if a specific bar character represents an opening or a closing tag. For readabilitty reasons it is however recommended to nest such sub-terms in seperate parentheses. Like parentheses, brackets or braces, absolute bars must be closed once they are opened. Leaving an unterminated (unclosed) absolute expression will result in a compiler error.
 
 ## Operations
-Data-type         | Result
----               | ---
-[Number](Numbers) | Absolute (unsigned, positive) value
-[String](Strings) | Case-insensitive (uppercase) value
-[Array](Arrays)   | Array with absolute elements
-[Record](Records) | Record with identical field names and absolute field values
+Data-type           | Result
+---                 | ---
+[Boolean](Booleans) | [`True`](System.True)
+[Number](Numbers)   | Absolute (unsigned, positive) value
+[String](Strings)   | Case-insensitive (uppercase) value
+[Array](Arrays)     | Array with absolute elements
+[Record](Records)   | Record with identical field names and absolute field values
 
 [Null values](System.Null) and [references](References) do not support being used in absolute bars. Their use as a result of a term (or member of a term, if it is an array or a record) encapsulated in absolute bars will result in an exception.
 
