@@ -25,5 +25,5 @@ constructor Boolean(Value) = |?Value|
 ```
 
 ## See also
-* [System.LogicalNot](System.LogicalNot)
+* [System.Not](System.Not)
 * [Boolean evaluation](<Boolean evaluation>)
