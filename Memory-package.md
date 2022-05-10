@@ -28,8 +28,8 @@ Reallocates the specified memory block with a new size. Previous data stored in 
 ### `function Free(Address: Memory.Address)`
 Frees the specified memory block by deleting it and returns its previous size.
 
-### `function Read(Address: Memory.Address, Index: Memory.Address)`
+### `function Read(Address & Index: Memory.Address)`
 Returns the value stored at the speficied address and the specified index.
 
-### `function Write(Address: Memory.Address, Index: Memory.Address, Value &&: Number)`
+### `function Write(Address & Index: Memory.Address, Value &&: Number)`
 Stores the value in the specified block at the specified index. The function always returns `0`.
