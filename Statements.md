@@ -24,6 +24,7 @@ There is no explicit comparison operator, the compiler instead chooses which one
 A non-binary branch is introduced by the `case` keyword, followed by a value (direct or a pre-declared identifier) which will be evaluated once. After the obligatory `of` keyword you enter a list of case branches that will be checked, and a final `else` default branch for the case that no branch was valid. This is because in MFL as a functional programming language, each statement must have a return value. Between the `case`-`of` section and the `else` branch there can be an indefinite amount (but at least one) of labels that define branches. Once once of them matches the input value, it is returned and the remaining branches are ignored.
 
 Each branch except for the `else` branch consists of a value for comparison and a `then` value that is used if the branch is taken. If not, this value will not be evaluated.
+`case`-`of`-`else` statements can be used anywhere in your code where direct values or function calls are possible.
 
 ### Examples
 Here we prevent a zero division by ensuring the divisor does not equal zero:
