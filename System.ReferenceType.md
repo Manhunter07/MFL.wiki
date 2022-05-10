@@ -8,6 +8,7 @@ The `ReferenceType` constant in the [`System`](System) package represents the ty
 
 ## See also
 * [System.NullType](System.NullType)
+* [System.BooleanType](System.BooleanType)
 * [System.NumberType](System.NumberType)
 * [System.StringType](System.StringType)
 * [System.ArrayType](System.ArrayType)
