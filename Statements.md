@@ -17,7 +17,9 @@ Because only one of the two return values is evaluated (either the true or the f
 `if`-`then`-`else` statements can be used anywhere in your code where direct values or function calls are possible.
 
 ### Non-binary branching
-In many situations it is necessary to next multiple comparisons into each other's `else` section. This not requires some additional writing, but it also makes code more prone to errors and much harder to read. Because of this, many languages have included a mechanism to define so-called _jump labels_ or _case statements_ (called _switch-case_ in C languages). Those simplify the writing of multiple concatenated `if` comparisons by omitting the operator and simplifying the overall syntax. There is no explicit comparison operator, the compiler instead chooses which one to use (in MFL, this will always be the equality comparison operator `?=`).
+In many situations it is necessary to next multiple comparisons into each other's `else` section. This not requires some additional writing, but it also makes code more prone to errors and much harder to read. Because of this, many languages have included a mechanism to define so-called _jump labels_ or _case statements_ (called _switch-case_ in C languages). Those simplify the writing of multiple concatenated `if` comparisons by omitting the operator and simplifying the overall syntax.
+
+There is no explicit comparison operator, the compiler instead chooses which one to use. In MFL, this will always be the equality comparison operator `?=`. Thereby, you cannot use the case statement with value types that do not support equality comparison.
 
 A non-binary branch is introduced by the `case` keyword, followed by a value (direct or a pre-declared identifier) which will be evaluated once. After the obligatory `of` keyword you enter a list of case branches that will be checked, and a final `else` default branch for the case that no branch was valid. This is because in MFL as a functional programming language, each statement must have a return value. Between the `case`-`of` section and the `else` branch there can be an indefinite amount (but at least one) of labels that define branches. Once once of them matches the input value, it is returned and the remaining branches are ignored.
 
@@ -39,7 +41,7 @@ function AddAll(Values: Array, StartIndex: PosInt = 0, Offset = 0) = Get(Values,
 We can write any `case` statement as an `if` statement, but it often makes code shorter and more readable if `case`-`of`-`else` is being used:
 ```
 case x of 0 then "zero", 1 then "one", 2 then "two" else "other"
-\ ...is ideentical with... \
+\ ...is identical with... \
 if x ?= 0 then "zero" else (if x ?= 1 then "one" else (if x ?= 2 then "two" else "other"))
 ```
 
