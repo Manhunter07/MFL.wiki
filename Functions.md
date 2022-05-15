@@ -1,9 +1,20 @@
 Functions are callable entities that allow code to be stored and re-used with an indefinite amount of arguments later. In contrast to constants, they are evaluated on each call and not when they are declared. This means that they may use identifiers that do not exist at the time of declaration. This means that function calls are therefore slower than constants and variables, because the call stack must be altered and the syntax must be evaluated on every call. Unlike variables, functions cannot be overwritten; attempting to re-declare a function object will cause an exception.
 
 ## Declaration
+Functions are declared with the `function` keyword, followed by the function head, an equality sign and the function body. The function head consists of the function name and an optional list of parameters. The function body consists of an expression that is parsed at compile-time and executed at run-time.
 
 ### Parameters
 > **Main article:** [_Function parameters_](<Function parameters>)
+
+Function parameters are declared after the function name and must be placed between parentheses (those may be omitted if no parameters are to be declared). Each parameter has got an optional name, type and default value. Like arguments, they are separated by a comma.
+
+#### Parameter groups
+Multiple parameters may be howeveer _sticked_ together in order to form a _parameter group_. Those groups consist of multiple names (or placeholders) and one (optional) unified type constraint and default value. Group members are separated by an ampersand instead of a comma.
+
+The ability to use parameter groups is designed as being purely _semantic sugar_. The compiler internally resolves them as individual parameters, regardless of whether they are in a group or not.
+
+#### Parameter operations
+Parameters may contain an immediate operation like an inversion, allowing math equasion-like semantics. This makes possible function declarations like `function f(-x) = -f(-x)`. Additionally, each parameter may have [absolute bars](<Absolute bars>) around it. However, keep in mind that because the compiler cannot perform a dynamic or context-based operation when creating a function, no calls to other functions are possible. If you need to call a function uppon a parameter, you will have to to this manually in the function body.
 
 ### Local helpers
 > **Main article:** [_Function helpers_](<Function helpers>)
