@@ -6,7 +6,7 @@ Functions are declared with the `function` keyword, followed by the function hea
 ### Parameters
 > **Main article:** [_Function parameters_](<Function parameters>)
 
-Function parameters are declared after the function name and must be placed between parentheses (those may be omitted if no parameters are to be declared). Each parameter has got an optional name, type and default value. Like arguments, they are separated by a comma.
+Function parameters are declared after the function name and must be placed between parentheses (those may be omitted if no parameters are to be declared). Each parameter has got an optional name, [type](Types) and default value. Like arguments, they are separated by a comma.
 
 #### Parameter groups
 Multiple parameters may be howeveer _sticked_ together in order to form a _parameter group_. Those groups consist of multiple names (or placeholders) and one (optional) unified type constraint and default value. Group members are separated by an ampersand instead of a comma.
