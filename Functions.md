@@ -16,9 +16,13 @@ The ability to use parameter groups is designed as being purely _semantic sugar_
 #### Parameter operations
 Parameters may contain an immediate operation using one of the standard [operators](Operators) like a negation, allowing math equasion-like semantics. This makes possible function declarations like `function f(-x) = -f(-x)`. Additionally, each parameter may have [absolute bars](<Absolute bars>) around it. However, keep in mind that because the compiler cannot perform a dynamic or context-based operation when creating a function, no calls to other functions are possible. If you need to call a function uppon a parameter, you will have to to this manually in the function body.
 
+The default value of a parameter and its type constraint must support the operation. This is not being checked at compile-time, violations will cause an exception at run-time however.
+
 ### Local helpers
 > **Main article:** [_Function helpers_](<Function helpers>)
 
 ### Examples
 
 ## Call
+
+### Call by dereference
