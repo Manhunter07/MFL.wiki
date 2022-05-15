@@ -14,9 +14,11 @@ Multiple parameters may be howeveer _sticked_ together in order to form a _param
 The ability to use parameter groups is designed as being purely _semantic sugar_. The compiler internally resolves them as individual parameters, regardless of whether they are in a group or not.
 
 #### Parameter operations
-Parameters may contain an immediate operation like an inversion, allowing math equasion-like semantics. This makes possible function declarations like `function f(-x) = -f(-x)`. Additionally, each parameter may have [absolute bars](<Absolute bars>) around it. However, keep in mind that because the compiler cannot perform a dynamic or context-based operation when creating a function, no calls to other functions are possible. If you need to call a function uppon a parameter, you will have to to this manually in the function body.
+Parameters may contain an immediate operation using one of the standard [operators](Operators) like a negation, allowing math equasion-like semantics. This makes possible function declarations like `function f(-x) = -f(-x)`. Additionally, each parameter may have [absolute bars](<Absolute bars>) around it. However, keep in mind that because the compiler cannot perform a dynamic or context-based operation when creating a function, no calls to other functions are possible. If you need to call a function uppon a parameter, you will have to to this manually in the function body.
 
 ### Local helpers
 > **Main article:** [_Function helpers_](<Function helpers>)
+
+### Examples
 
 ## Call
