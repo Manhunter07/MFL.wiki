@@ -5,7 +5,9 @@ constructor Boolean(Value) = \built-in\
 ```
 
 ## Description
-The `Boolean` type in the [`System`](System) package represents the a constraint for boolean values. Allowed values are either [`False`](System.False) (represented by `0`) or [`True`](System.True) (represented by `1`). Booleans are used as for binary decision making and to display the correctness of a term.
+The `Boolean` type in the [`System`](System) package represents the a constraint for boolean values. Allowed values are either [`False`](System.False) or [`True`](System.True). Booleans are used for binary decision making as well as to display the correctness of a term.
+
+Similarly to the [`null`](System.Null) type, booleans only allow a pre-defined set of values that are represented as unresolvable constants.
 
 ### Operator compatibility
 Boolean [operators](Operators) like `~=`, `?=` or `^=` return boolean values. Anything returned by them is considered a value supported by this type. The `?` operator might return `-1` in some cases and can therefore not be used to construct the argument for a `Boolean`-typed parameter.
@@ -25,5 +27,4 @@ constructor Boolean(Value) = |?Value|
 ```
 
 ## See also
-* [System.Not](System.Not)
 * [Boolean evaluation](<Boolean evaluation>)
