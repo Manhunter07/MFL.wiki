@@ -27,4 +27,5 @@ constructor Boolean(Value) = |?Value|
 ```
 
 ## See also
+* [System.BooleanType](System.BooleanType)
 * [Boolean evaluation](<Boolean evaluation>)
