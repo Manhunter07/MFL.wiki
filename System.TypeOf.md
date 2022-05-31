@@ -4,7 +4,7 @@ function TypeOf(Value) = \built-in\
 ```
 
 ## Description
-The `TypeOf` [function](Functions) in the [`System`](System) package allows the determination of a value's data type. The result will be a positive integer (supported by [`PosInt`](System.PosInt)) between `0` and `6`. Below you find a list of possible values below.
+The `TypeOf` [function](Functions) in the [`System`](System) package allows the determination of a value's data type. The result will be a positive integer (supported by [`PosInt`](System.PosInt)) between `0` and `6`. You find a list of possible values below.
 
 Value | Type kind contant                       | Data type
 ---   | ---                                     | ---
