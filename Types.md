@@ -7,6 +7,7 @@ Values themselves are not actually typed in the sense of declared types. They ar
 
 ## Type declarations
 > **See also:** [Type constructors](<Type constructors>)
+
 Type instances are created with a type name and a type constructor. The type constructor (not to be mistaken for _constructors_ for types) may have a supported number of arguments and is used as part of the type declaration syntax.
 
 ## Constructors
