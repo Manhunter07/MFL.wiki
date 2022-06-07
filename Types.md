@@ -8,13 +8,35 @@ Values themselves are not actually typed in the sense of declared types. They ar
 ## Type declarations
 > **See also:** [Type constructors](<Type constructors>)
 
-Type instances are created with a type name and a type constructor. The type constructor (not to be mistaken for _constructors_ for types) may have a supported number of arguments and is used as part of the type declaration syntax.
+Type instances are created with a type name and a type constructor. The type constructor (not to be mistaken for _constructors_ for types) may have a supported number of arguments and is used as part of the type declaration syntax. You declare types using the `type` keyword. The type name is used for later reference. This must be followed by an equals sign and a type constructor with optional arguments. A general type declarration looks as follows:
+```
+type TypeName = typeconstructor([arg[, ...]])
+```
+
+Some type constructors require arguments, some support them and some do not allow them. Type construction arguments are defined in parentheses while named arguments are not supported here. If no arguments are to be used, parentheses may be omitted. The kind of the argument, its notation and its meaning depend on the type constructor used.
+
+### Examples
+This is how an integer type is declared:
+```
+type MyInt = integer
+```
+If your integer is supposed to be dividable by not just `1` but also `2` (thus, is considered _even_), you must declare it this way:
+```
+type MyEvenInt = integer(2)
+```
+If that even integer shall be dividable also by `3` (thus, making it integer-dividable by `1`, `2` and `3`), you would have to declare it like this:
+```
+type MySuperInt = integer(2, 3)
+```
 
 ## Constructors
 > **Main article:** _[Constructors](Constructors)_
 
 ## Converters
 > **Main article:** _[Converters](Converters)_
+
+## Parameter types
+> **See also:** [Function parameters](<Function parameters>)
 
 ## Type references
 > **Main article:** _[References](References)_
