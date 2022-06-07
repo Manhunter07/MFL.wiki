@@ -6,7 +6,7 @@ Type in MFL act more like actual _constraints_ rather than real _types_ as known
 Values themselves are not actually typed in the sense of declared types. They are instead _data-typed_.
 
 ## Type declarations
-> **See also:** [Type constructors](<Type constructors>)
+> **See also:** _[Type constructors](<Type constructors>)_
 
 Type instances are created with a type name and a type constructor. The type constructor (not to be mistaken for _constructors_ for types) may have a supported number of arguments and is used as part of the type declaration syntax. You declare types using the `type` keyword. The type name is used for later reference. This must be followed by an equals sign and a type constructor with optional arguments. A general type declarration looks as follows:
 ```
@@ -36,7 +36,7 @@ type MySuperInt = integer(2, 3)
 > **Main article:** _[Converters](Converters)_
 
 ## Parameter types
-> **See also:** [Function parameters](<Function parameters>)
+> **See also:** _[Function parameters](<Function parameters>)_
 
 ## Type references
 > **Main article:** _[References](References)_
