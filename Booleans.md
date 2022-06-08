@@ -4,11 +4,11 @@ Booleans are binary values that support two distinct states: _true_ and _false_.
 ### Unary
 Operator | Operation | Truth table
 ---      | ---       | ---
-+        |           | 
--        | NOT       | 
+`+`      |           | 
+`-`      | NOT       | 
 
 ### Binary
 Operator | Operation | Truth table
 ---      | ---       | ---
-+        | AND       | t | f
-*        | OR        | 
+`+`      | AND       | t | f
+`*`      | OR        | 
