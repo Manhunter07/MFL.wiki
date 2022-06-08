@@ -10,5 +10,7 @@ Operator | Operation | Truth table
 ### Binary
 Operator | Operation | Truth table
 ---      | ---       | ---
-`+`      | AND       | t | f
+`+`      | AND       | t   | f
+         |           | --- | ---
+         |           | 0   | 1
 `*`      | OR        | 
