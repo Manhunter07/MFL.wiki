@@ -11,6 +11,6 @@ Operator | Operation | Truth table
 Operator | Operation | Truth table
 ---      | ---       | ---
 `+`      | AND       | t   | f
-         |           | --- | ---
-         |           | 0   | 1
+d         |           | --- | ---
+d         |           | 0   | 1
 `*`      | OR        | 
