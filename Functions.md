@@ -1,4 +1,4 @@
-Functions are callable entities that allow code to be stored and re-used with an indefinite amount of arguments later. In contrast to constants, they are evaluated on each call and not when they are declared. This means that they may use identifiers that do not exist at the time of declaration. This means that function calls are therefore slower than constants and variables, because the call stack must be altered and the syntax must be evaluated on every call. Unlike variables, functions cannot be overwritten; attempting to re-declare a function object will cause an exception.
+Functions are callable entities that allow code to be stored and re-used with an indefinite amount of arguments later. In contrast to [constants](Constants), they are evaluated on each call and not when they are declared. This means that they may use identifiers that do not exist at the time of declaration. This means that function calls are therefore slower than constants and variables, because the call stack must be altered and the syntax must be evaluated on every call. Unlike variables, functions cannot be overwritten; attempting to re-declare a function object will cause an exception.
 
 ## Declaration
 Functions are declared with the `function` keyword, followed by the function head, an equality sign and the function body. The function head consists of the function name and an optional list of parameters. The function body consists of an expression that is parsed at compile-time and executed at run-time.
@@ -14,14 +14,24 @@ Multiple parameters may be howeveer _sticked_ together in order to form a _param
 The ability to use parameter groups is designed as being purely _semantic sugar_. The compiler internally resolves them as individual parameters, regardless of whether they are in a group or not.
 
 #### Parameter operations
-Parameters may contain an immediate operation using one of the standard [operators](Operators) like a negation, allowing math equasion-like semantics. This makes possible function declarations like `function f(-x) = -f(-x)`. Additionally, each parameter may have [absolute bars](<Absolute bars>) around it. However, keep in mind that because the compiler cannot perform a dynamic or context-based operation when creating a function, no calls to other functions are possible. If you need to call a function uppon a parameter, you will have to to this manually in the function body.
+Parameters may contain an immediate operation using one of the standard [operators](Operators) like a negation, allowing math equasion-like semantics. This makes possible function declarations like `function f(-x) = -f(-x)`. Additionally, each parameter may have [absolute bars](<Absolute bars>) around it. However, keep in mind that because the compiler cannot perform a dynamic or context-based operation when creating a function, no calls to other functions are possible. If you need to call a function uppon a parameter, you will have to do this manually in the function body.
 
 The default value of a parameter and its type constraint must support the operation. This is not being checked at compile-time, violations will cause an exception at run-time however.
 
 ### Local helpers
 > **Main article:** [_Function helpers_](<Function helpers>)
 
+There are cases when it is handy to use magic objects inside a function rather than to manually declare them or use unnamed constants. Since MFL is a functional language, functions are supposed to build the core focus of the language and shall be as convenient to use as possible. For this case, there are a hand full of pre-declared entities which are exclusively for the use inside such functions. Those are only accessible from inside functions and cannot be used anywhere else (including in other declarations like constants). This includes the `Self` constant, the `Params` record and the `Args` array.
+
 ### Examples
+This way we can return the name of a function without explicitely mentioning it in the code:
+```
+function MyName = NameOf(Self) \returns "MyName"\
+```
+For var-arg functions we can determine the amount of arguments passed:
+```
+function GetCount(Arg &&) = Length(Args)
+```
 
 ## Call
 
