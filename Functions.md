@@ -24,14 +24,6 @@ The default value of a parameter and its type constraint must support the operat
 There are cases when it is handy to use magic objects inside a function rather than to manually declare them or use unnamed constants. Since MFL is a functional language, functions are supposed to build the core focus of the language and shall be as convenient to use as possible. For this case, there are a hand full of pre-declared entities which are exclusively for the use inside such functions. Those are only accessible from inside functions and cannot be used anywhere else (including in other declarations like constants). This includes the `Self` constant, the `Params` record and the `Args` array.
 
 ### Examples
-This way we can return the name of a function without explicitely mentioning it in the code:
-```
-function MyName = NameOf(Self) \returns "MyName"\
-```
-For var-arg functions we can determine the amount of arguments passed:
-```
-function GetCount(Arg &&) = Length(Args)
-```
 
 ## Call
 
