@@ -27,7 +27,7 @@ If we now transform this into an algorithm, we will eventually get something lik
 if X ?= 0 then 0 else (if X ?= 1 then 1 else (Fibonacci(X - 2) + Fibonacci(X - 1)))
 ```
 
-Or, if we wish to follow a more general approach for `X` ∈ {0, 1} we can write it this way:
+Or, if we wish to follow a more general approach for `X` ∈ {`0`, `1`} we can write it this way:
 ```
 if (X ?= 0) * (X ?= 1) then X else Fibonacci(X - 2) + Fibonacci(X - 1)
 ```
