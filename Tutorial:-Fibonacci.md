@@ -14,11 +14,11 @@ function Fibonacci(X: PosInt)
 ### Function body
 Now comes the more difficult part: The implementation of the function's body. In order to create a proper and organized semantic for the Fibonacci algorithm, we have to set up a result table for different `X` input arguments and their corresponding function results:
 
-`X` | `Fibonacci(X)`
---- | ---
-  0 | 0
-  1 | 1
-≥ 2 | Fibonacci(X - 2) + Fibonacci(X - 1)
+`X`   | `Fibonacci(X)`
+---   | ---
+  `0` | `0`
+  `1` | `1`
+≥ `2` | `Fibonacci(X - 2) + Fibonacci(X - 1)`
 
 As you can see, `Fibonacci(X)` results in `X` for `0` ≤ `X` ≤ `1` and in `Fibonacci(X - 2) + Fibonacci(X - 1)` for any `X` ≥ `2`. The latter is called a _recursion_ in which we call our function over from inside itself. This is the usual procedure with which we solve such problems in _functional_ programming, similarly to loops in _imperative_ languages.
 
