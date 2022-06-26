@@ -14,7 +14,7 @@ function Fibonacci(X: PosInt)
 ### Function body
 Now comes the more difficult part: The implementation of the function's body. In order to create a proper and organized semantic for the Fibonacci algorithm, we have to set up a result table for different `X` input arguments and their corresponding function results:
 
-`X`   | `Fibonacci(X)`
+X     | Fibonacci(X)
 ---   | ---
   `0` | `0`
   `1` | `1`
