@@ -52,5 +52,5 @@ function Fibonacci(X: PosInt) = case X of 0 then 0, 1 then 1 else Fibonacci(X - 
 
 As you can see, this is the shortest way possible of writing our Fibonacci code without the help of external functions.
 
-### Conclusion
+## Conclusion
 In this tutorial we have discussed different approaches on how to implement a _Fibonacci_ function in MFL. These are however mostly sample cases that should not be used to reproduce a more efficient (built-in) functionality like `Systen.Fib`. It nontheless should display very clearly how language features like conditional branches can be used in any possible way, including a recursive function to solve a math problem.
