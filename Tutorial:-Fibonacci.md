@@ -4,7 +4,7 @@ MFL has a built-in [_Fibonacci_ function](System.Fib) that is pretty fast and re
 > **See also:** [_Functions#declaration_](Functions#declaration)
 
 ### Function header
-At first, what we need to do is to start declaring a _Fibonacci_ function. Theoretically, we can name it anything we want. In practise however, it is useful to name it either `Fibonacci` or commonly abbreviated `Fib`. In this tutorial, we will pick the name `Fibonacci` to avoid confusions with `System.Fib`. As parameter we declare `X` to be a [`positive integer`](System.PosInt).
+At first, what we need to do is to start declaring a _Fibonacci_ function. Theoretically, we can name it anything we want. In practise however, it is useful to name it either `Fibonacci` or commonly abbreviated `Fib`. In this tutorial, we will pick the name `Fibonacci` to avoid confusions with `System.Fib`. As parameter we declare `X` to be a [positive integer](System.PosInt).
 
 So far, our declaration therefore looks as follows:
 ```
