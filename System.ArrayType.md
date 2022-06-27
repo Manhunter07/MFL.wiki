@@ -1,6 +1,6 @@
 ## Declaration
 ```
-const ArrayType = 4
+const ArrayType = 5
 ```
 
 ## Description
