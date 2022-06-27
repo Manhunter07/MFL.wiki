@@ -6,7 +6,7 @@ const StringType = 4
 ## Description
 The `StringType` constant in the [`System`](System) package represents the type code for character [strings](Strings) of any length. It is returned when retrieving the type of such any string value using the [`TypeOf`](System.TypeOf) function.
 
-Other than the name might suggest, it is not a type but a constant. If you want to restrict function parameters to accept strings only, use [`System.String`](System.String) instead.
+Other than the name might suggest, it is not a type but a constant. If you want to restrict function parameters to accept strings only, use [`System.String`](System.String) or the `string` [type constructor](<Type constructors>) instead.
 
 ## See also
 * [System.NullType](System.NullType)
