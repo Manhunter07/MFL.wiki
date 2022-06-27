@@ -4,12 +4,12 @@ Each command begins with a designated keyword, just like [statements](Statements
 ## `resolve`
 > **See also:** [_Identifiers#Qualified identifiers_](Identifiers#qualified-identifiers)
 
-The `resolve` command resolves an identifier and prints the qualified name into the application output stream. Note, that this is not the same as returning a [string](<Values and data types#String>) and or using [`Console.Write`](Console.Write).
+The `resolve` command resolves an identifier and prints the qualified name into the application output stream. Note, that this is not the same as returning a [string](<Values and data types#String>) and or using [`System.Console.Write`](System.Console.Write).
 
 ## `show`
 > **See also:** [_Exporters_](Exporters)
 
-If you need information on how a declared object like a constant, variable or function looks like, you can retrieve its source code by using the `show` command. Note, that this is not the same as returning a [string](<Values and data types#String>) and or using [`Console.Write`](Console.Write). This works for both custom and built-in objects. Built-in [constants](Constants) that use values that cannot be written in source code are not evaluated (thus, values like [`Inf`](System.Inf) will always return the name of the constant). [Functions](Functions) that do not have a syntax tree cannot have their body printed and therefore receive a placeholder comment where the body would usually appear. This is due to the fact that they are built into the compiler and not evaluated themselves. Instead, the compiler directs any calls to their call handler.
+If you need information on how a declared object like a constant, variable or function looks like, you can retrieve its source code by using the `show` command. Note, that this is not the same as returning a [string](<Values and data types#String>) and or using [`System.Console.Write`](System.Console.Write). This works for both custom and built-in objects. Built-in [constants](Constants) that use values that cannot be written in source code are not evaluated (thus, values like [`Inf`](System.Inf) will always return the name of the constant). [Functions](Functions) that do not have a syntax tree cannot have their body printed and therefore receive a placeholder comment where the body would usually appear. This is due to the fact that they are built into the compiler and not evaluated themselves. Instead, the compiler directs any calls to their call handler.
 
 `show` only returns the local (_unqualified_) name of the object. If you need to know the qualified name of an object, use the [`resolve`](resolve) command. The source code itself is also not evaluated when `show` is invoked on a function. Constants that had been evaluated at declaration time will be printed as direct values rather than expression terms, because the compiler does not know how the value had been constructed earlier.
 
