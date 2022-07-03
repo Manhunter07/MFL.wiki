@@ -4,7 +4,7 @@ const NumberType = 3
 ```
 
 ## Description
-The `NumberType` constant in the [`System`](System) package represents the type code for real [numbers](Numbers) and decimal/hex integers. It is returned when retrieving the type of any numeric value using the [`TypeOf`](System.TypeOf) function.
+The `NumberType` [constant](Constants) in the [`System`](System) package represents the type code for real [numbers](Numbers) and decimal/hex integers. It is returned when retrieving the type of any numeric value using the [`TypeOf`](System.TypeOf) function.
 
 Other than the name might suggest, it is not a type but a constant. If you want to restrict function parameters to accept numbers only, use [`System.Number`](System.Number) instead.
 
