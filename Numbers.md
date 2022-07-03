@@ -8,7 +8,7 @@ Type     | Supported values
 [`Number`](System.Number)     | All numbers
 [`Positive`](System.Positive) | All positive numbers (including `0` and [`Inf`](System.Inf))
 [`Negative`](System.Negative) | All negative numbers (including `0` and `-Inf`)
-[`Integer`](System.Integer)   | All integer numbers (including `0`)
+[`Integer`](System.Integer)   | All integer numbers
 [`PosInt`](System.PosInt)     | Positive integer numbers (including `0`)
 [`NegInt`](System.NegInt)     | Negative integer numbers (including `0`)
 
