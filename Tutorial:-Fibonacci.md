@@ -43,7 +43,7 @@ function Fibonacci(X: PosInt) = if (X ?= 0) * (X ?= 1) then X else Fibonacci(X -
 ```
 
 ### Using `case` instead of `if`
-> **See also:** [_Statements#non-binary-branching_](Statements#non-binary-branching)
+> **See also:** [_Statements#Non-binary-branching_](Statements#Non-binary-branching)
 
 So far, we have been constructing the algorithm by using either one or two `if` statements. But there is also one other alternative without: Using the (specialized, but shorter and slightly faster) way with a `case` statement. With it, we are able to write the same logics with even less code, while maintaining better readability:
 ```
