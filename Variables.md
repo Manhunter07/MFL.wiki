@@ -6,6 +6,18 @@ Variables are, similarly to [constants](Constants), named placeholders for value
 ### Initialization
 By default, variables will be initialized with the value provided by them. If a variable is declared without an explicit value after the equality sign, the compiler initializes it with an empty default-value for a data type. If nothing is specified, this is the _null type_, resulting in the variable being initialized with [`Null`](System.Null). Otherwise, dependent on the `InitialType` [setting](Options), the value will be either `0`, `""`, `[]` or `{}`.
 
+As an example, we can declare a variable with an initial value of an empty array this way:
+```
+opt InitialType = StringType
+var NewString
+
+NewString \returns ""\
+```
+This behaviour is equivalent to an explicit declaration like:
+```
+var NewString = New(@String) \resulting in ""\
+```
+
 ## Usability
 
 
