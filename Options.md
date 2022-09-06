@@ -1,4 +1,4 @@
-Options define the compiler's behaviour in certain ways. They can be defined at runtime using the special `opt` command. Each option has an initial value and can be changed to a individual set of alternative values. Option names are no evaluable identifiers to be used in standard code and can therefore not be accessed from outside `opt` commands.
+Options define the compiler's behaviour in certain ways. They can be defined at runtime using the special [`opt`](Commands#opt) command. Each option has an initial value and can be changed to a individual set of alternative values. Option names are no evaluable identifiers to be used in standard code and can therefore not be accessed from outside `opt` commands.
 
 The generic syntax for these statements goes as follows:
 ```
