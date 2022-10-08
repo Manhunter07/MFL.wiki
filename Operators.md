@@ -10,7 +10,7 @@ Below, you find a table of all operators that are counted as such (thus, are not
 Operator | Unary operation   | Binary operation
 ---      | ---               | ---
 `+`      | Value             | AND concatenation
-`-`      | Logical inversion | 
+`-`      | Logical inversion | AND-NOT concatenation
 `*`      |                   | OR concatenation
 `?`      | Signus            | Logical comparison
 `?=`     |                   | Logical equality
