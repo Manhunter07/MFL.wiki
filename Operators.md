@@ -35,6 +35,9 @@ Operator | Unary operation | Binary operation
 ---      | ---             | ---
 `+`      | Value           | Concatenation
 `-`      | Case inversion  | 
+`*`      |                 | Duplication
+`/`      |                 | Substring count
+`%`      |                 | Format
 `?`      |                 | Comparison
 `~=`     |                 | Text case-insensitive equality
 `?=`     |                 | Object equality
