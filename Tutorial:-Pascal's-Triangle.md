@@ -1,0 +1,2 @@
+[_Pascal's Triangle_](<https://en.wikipedia.org/wiki/Pascal's triangle>) is one of the most significant number sequences in all of math. Among other things, it defines the _binominal coefficients_, used as exponents for the _binominal formulas_.
+In this tutorial, we will build a function that determines the n'th sequence of the _Pascal's Triangle_ using [_recursion_](<https://en.wikipedia.org/wiki/Recursion (computer science)>).
