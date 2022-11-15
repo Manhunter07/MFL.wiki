@@ -11,7 +11,7 @@ If you need a type that only accepts either positive or negative numbers, consid
 If you need a type that only accepts integers, consider using either the `integer`, the `rangeint` or the `sizeint` [type constructor](Type constructors).
 
 ### Operator compatibility
-When used uppon numeric operands, the [operators](Operators) `+`, `-`, `/`, `%`, and `^` return numeric values. Anything returned by them is considered a value supported by this type. The `?` regardless of its operand types returns values from within `-1` to `1` and can therefore be used to construct the argument for a `Number`-typed parameter.
+When used uppon numeric operands, the [operators](Operators) `+`, `-`, `/`, `%`, and `^` return numeric values. Anything returned by them is considered a value supported by this type. The `?` regardless of its operand types returns values from within `-1` to `1` and can therefore safely be used to construct the argument for a `Number`-typed parameter.
 
 ## See also
 * [System.NumberType](System.NumberType)
