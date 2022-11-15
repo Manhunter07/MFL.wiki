@@ -8,7 +8,6 @@ Type                          | Supported values
 [`Number`](System.Number)     | All numbers (including [`Inf`](System.Inf) and [`NaN`](System.NaN))
 [`Positive`](System.Positive) | All positive numbers (including `0`, `Inf` and `NaN`)
 [`Negative`](System.Negative) | All negative numbers (including `0`, `-Inf` and `NaN`)
-[`Integer`](System.Integer)   | All integer numbers
 [`PosInt`](System.PosInt)     | Positive integer numbers (including `0`)
 [`NegInt`](System.NegInt)     | Negative integer numbers (including `0`)
 
