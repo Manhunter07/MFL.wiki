@@ -33,5 +33,6 @@ Please pick one of the pages below to learn more about the language:
 
 The following tutorials on the language are available:
 * [Hello World](<Tutorial%3A Hello World>)
-* [Quicksort](<Tutorial%3A Quicksort>)
 * [Fibonacci](<Tutorial%3A Fibonacci>)
+* [Pascal's Triangle](<Tutorial%3A Pascal's Triangle>)
+* [Quicksort](<Tutorial%3A Quicksort>)
