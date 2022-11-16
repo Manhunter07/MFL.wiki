@@ -5,7 +5,7 @@ constructor Boolean(Value) = \built-in\
 ```
 
 ## Description
-The `Boolean` type in the [`System`](System) package represents the a constraint for boolean values. Allowed values are either [`False`](System.False) or [`True`](System.True). Booleans are used for binary decision making as well as to display the correctness of a term.
+The `Boolean` type in the [`System`](System) package represents the a constraint for [booleans](Booleans) values. Allowed values are either [`False`](System.False) or [`True`](System.True). Booleans are used for binary decision making as well as to display the correctness of a term.
 
 Similarly to the [`null`](System.Null) value type, booleans only allow a pre-defined set of values that are represented as unresolvable constants.
 
