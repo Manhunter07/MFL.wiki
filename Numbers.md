@@ -1,7 +1,7 @@
 Numbers are numeric integer or real values that support arithmetic operations.
 
 ## Types
-There are different numeric [Types](Types) available to be used as type constraints for function parameters or for different purposes:
+There are different numeric [types](Types) available to be used as type constraints for function parameters or for different purposes:
 
 Type                          | Supported values
 ---                           | ---
