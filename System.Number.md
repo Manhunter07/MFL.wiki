@@ -15,4 +15,3 @@ When used uppon numeric operands, the [operators](Operators) `+`, `-`, `/`, `%`,
 
 ## See also
 * [System.NumberType](System.NumberType)
-* [Numbers](Numbers)
