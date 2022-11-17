@@ -27,15 +27,23 @@ Operator | Operation
 ---      | ---
 `?`      | Signus
 
-The _signus_ of a reference is `0` for unassigned references or `1` otherwise.
+The _signus_ of a reference is `0` for unassigned references (`Nil`) or `1` otherwise.
 
 ### Binary
 Operator | Operation
 ---      | ---
 `?`      | Comparison
 
+#### Comparison
+First operand | Second operand | Result
+---           | ---            | ---
+`Nil`         | `Nil`          | `0`
+`Nil`         | Not `Nil`      | `1`
+Not `Nil`     | `Nil`          | `-1`
+Not `Nil`     | Not `Nil`      | `0`
+
 The _comparison_ of two references returns the comparison result of their _signuses_.
-This is `0` for two identical operands, `-1` if only the first operand is unassigned or `1` if only the second operand is unassigned.
+This is `0` for two identical operands, `-1` if only the first operand is unassigned (`Nil`) or `1` if only the second operand is unassigned.
 
 ## See also
 * [System.ReferenceType](System.RefereceType)
