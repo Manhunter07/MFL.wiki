@@ -20,19 +20,19 @@ Operator | Operation
 #### _AND_
 First operand | Second operand | Result
 ---           | ---            | ---
-False         | False          | False
-False         | True           | False
-True          | False          | False
-True          | True           | True
+`False`       | `False`        | `False`
+`False`       | `True`         | `False`
+`True`        | `False`        | `False`
+`True`        | `True`         | `True`
 
 _AND_ (`+`) returns `True` if both operands are `True`, otherwise `False`.
 
 #### _OR_
 First operand | Second operand | Result
 ---           | ---            | ---
-False         | False          | False
-False         | True           | True
-True          | False          | True
-True          | True           | True
+`False`       | `False`        | `False`
+`False`       | `True`         | `True`
+`True`        | `False`        | `True`
+`True`        | `True`         | `True`
 
 _OR_ (`*`) returns `True` if either operand is `True`, otherwise `False`.
