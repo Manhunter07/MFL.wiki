@@ -17,7 +17,7 @@ Syntactically, references are created in three different ways:
   func |S|: String ret -S
   func X, N: Number = 1 ret X ^ N
   ```
-* References to anonymous types are created using the `@` symbol in front of a type constructor:
+* References to anonymous types are created using the `@` symbol in front of a [type constructor](Type constructors):
   ```
   @string
   @enum(Null, True)
