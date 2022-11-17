@@ -40,7 +40,7 @@ The _signus_ of a reference is `0` for unassigned references (`Nil`) or `1` othe
 Operator | Operation
 ---      | ---
 `?`      | [Comparison](#Comparison)
-`?=`     | Equality comparison
+`?=`     | Equality
 
 #### Comparison
 First operand | Second operand | Result
