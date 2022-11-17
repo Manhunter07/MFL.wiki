@@ -14,7 +14,7 @@ Syntactically, references are created in three different ways:
 * References to anonymous functions are created using the `func`-`ret` [statement](<Statements>):
   ```
   func A, B ret A + B
-  func |S|: String ret -S
+  func |S|: string(256) ret -S
   func X, N: Number = 1 ret X ^ N
   ```
 * References to anonymous types are created using the `@` symbol in front of a [type constructor](<Type constructors>):
