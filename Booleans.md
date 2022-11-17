@@ -7,17 +7,19 @@ Booleans are binary values that support two distinct states: _true_ (representd 
 Operator | Operation
 ---      | ---
 `+`      | 
-`-`      | Not
+`-`      | Negation (_NOT_)
 
-_NOT_ inverts the operand and returns `True` for `False` and `False` for `True`.
+The positive prefix operator (`+`) does not perform any operation.
+
+A [_negation_](https://en.wikipedia.org/wiki/Negation) (`-`), also known as _logical NOT_, inverts the operand and returns `True` for `False` and `False` for `True`.
 
 ### Binary
 Operator | Operation
 ---      | ---
-`+`      | [And](#And)
-`*`      | [Or](#Or)
+`+`      | [Conjunction (_AND_)](<#Conjunction>)
+`*`      | [Disjunction (_OR_)](#Disjunction)
 
-#### _And_
+#### Conjunction
 First operand | Second operand | Result
 ---           | ---            | ---
 `False`       | `False`        | `False`
@@ -25,9 +27,9 @@ First operand | Second operand | Result
 `True`        | `False`        | `False`
 `True`        | `True`         | `True`
 
-_AND_ (`+`) returns `True` if both operands are `True`, otherwise `False`.
+A [_conjunction_](<https://en.wikipedia.org/wiki/Logical conjunction>) (`+`), also known as _logical AND_, returns `True` if both operands are `True`, otherwise `False`.
 
-#### _Or_
+#### Disjunction
 First operand | Second operand | Result
 ---           | ---            | ---
 `False`       | `False`        | `False`
@@ -35,4 +37,7 @@ First operand | Second operand | Result
 `True`        | `False`        | `True`
 `True`        | `True`         | `True`
 
-_OR_ (`*`) returns `True` if either operand is `True`, otherwise `False`.
+A [_disjuncion_](<https://en.wikipedia.org/wiki/Logical disjunction>) (`*`), also known as _logical OR_, returns `True` if either operand is `True`, otherwise `False`.
+
+## See also
+* [System.BooleanType](System.BooleanType)
