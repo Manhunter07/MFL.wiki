@@ -18,6 +18,7 @@ Operator | Operation
 ---      | ---
 `+`      | [Conjunction (_AND_)](<#Conjunction>)
 `*`      | [Disjunction (_OR_)](#Disjunction)
+`?=`     | Equality
 
 #### Conjunction
 First operand | Second operand | Result
