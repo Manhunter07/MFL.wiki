@@ -10,7 +10,7 @@ Syntactically, references are created in two different ways:
   @System.TypeOf
   @RoundRange
   ```
-* References to anonymous functions are created using the `func`-`ret` statement:
+* References to anonymous functions are created using the `func`-`ret` [statement](<Statements>):
   ```
   func A, B ret A + B
   func |S|: String ret -S
