@@ -8,7 +8,7 @@ The `TypeOf` [function](Functions) in the [`System`](System) package allows the 
 
 Value | Type kind contant                       | Data type
 ---   | ---                                     | ---
-`0`   | [`NullType`](System.NullType)           | [Null](System.Null)
+`0`   | [`NullType`](System.NullType)           | [Null](System.Null) values
 `1`   | [`ReferenceType`](System.ReferenceType) | [Reference](References)
 `2`   | [`BooleanType`](System.BooleanType)     | [Boolean](Booleans)
 `3`   | [`NumberType`](System.NumberType)       | [Number](Numbers)
