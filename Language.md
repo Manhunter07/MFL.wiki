@@ -18,5 +18,5 @@ MFL is a functional programming language that supports a variety of things, incl
 * The reason I made this language functional was because I initially did not know how I could implement loops and blocks properly.
 * MFL's first and back-then only data type was the 32 bit Integer which eventually was dropped in favour of floats. Strings, arrays, records, booleans and references only came later.
 * There might be still some functions in the system package from when the language had no support for structures, `if`-`then`-`else` statements or other later features.
-* I implemented a Delphi-like number format including the `$` prefix for hexals. But I since the `%` is an operator already and because it was completely pointless to waste it for binaries, I refuse to implement it as a number prfix.
+* I implemented a Delphi-like number format including the `$` prefix for hexals. But since the `%` is an operator already and because it was completely pointless to waste it for binaries, I refuse to implement it as a number prfix.
 * I know I could easily improve the compiler's performance through the use of pointers, but who am I to drop the most intersting challange here...
