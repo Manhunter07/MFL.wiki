@@ -50,7 +50,7 @@ Not `Nil`     | `Nil`          | `1`
 Not `Nil`     | Not `Nil`      | `0`
 
 The _comparison_ of two references returns the comparison result of their _signuses_.
-This is `0` for two identical operands, `-1` if only the first operand is unassigned (`Nil`) or `1` if only the second operand is unassigned.
+This is `0` for two identical operands, `-1` if only the first operand is unassigned (`Nil`) or `1` if only the second operand is unassigned (`Nil`).
 
 ## See also
 * [System.ReferenceType](System.RefereceType)
