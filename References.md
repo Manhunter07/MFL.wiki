@@ -2,6 +2,23 @@ References are pointer values that address either a [variable](Variables), [func
 
 Unassignd references are represented by the special value of [`Nil`](System.Nil). Such cannot be de-referenced: de-referencing an unassigned reference causes an exception.
 
+## Creating a reference
+Syntactically, references are created in two different ways:
+* References to declared (named) addressable objects (like variables) are created using the `@` symbol in front of the identifier:
+  ```
+  @MyVar
+  @System.TypeOf
+  @RoundRange
+  ```
+* References to anonymous functions are created using the `func`-`ret` statement:
+  ```
+  func A, B ret A + B
+  func |S|: String ret -S
+  func X, N: Number = 1 ret X ^ N
+  ```
+
+In addition to that, there exist a few special function that return references, like [`ConstructorOf`](System.ConstructorOf) that returns a reference to the constructor of a given type, passed by reference.
+
 ## Operators
 > **See also:** [_Operators#References_](Operators#References)
 
