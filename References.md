@@ -24,7 +24,7 @@ Syntactically, references are created in three different ways:
   @record(X, Y, Z)
   ```
 
-In addition to that, there exist a few special function that return references, like [`ConstructorOf`](System.ConstructorOf) that returns a reference to the constructor of a given type, passed by reference.
+In addition to that, there exist a few special functions that return references, like [`ConstructorOf`](System.ConstructorOf) that returns a reference to the constructor of a given type, passed by reference.
 
 ## Operators
 > **See also:** [_Operators#References_](Operators#References)
