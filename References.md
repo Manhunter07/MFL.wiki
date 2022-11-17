@@ -3,7 +3,7 @@ References are pointer values that address either a [variable](Variables), [func
 Unassignd references are represented by the special value of [`Nil`](System.Nil). Such cannot be de-referenced: de-referencing an unassigned reference causes an exception.
 
 ## Operators
-> See also: [_Operators#References_](Operators#References)
+> **See also:** [_Operators#References_](Operators#References)
 
 ### Unary
 Operator | Operation
