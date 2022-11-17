@@ -16,5 +16,5 @@ MFL is a functional programming language that supports a variety of things, incl
 ## Trivia
 * This language is called _MFL_ which originally meant _My Functional Language_. This was because I did not know how to name it and also, because with _FML_ it has a nice anagram everyone should understand.
 * The reason I made this language functional was because I initially did not know how I could implement loops and blocks properly.
-* MFL's first and back-then only data type was the 32 bit Integer. Strings, arrays, records, booleans and references only came later.
+* MFL's first and back-then only data type was the 32 bit Integer which eventually was dropped in favour of floats. Strings, arrays, records, booleans and references only came later.
 * There might be still some functions in the system package from when the language had no support for structures, `if`-`then`-`else` statements or other later features.
