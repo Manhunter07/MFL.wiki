@@ -7,17 +7,17 @@ Booleans are binary values that support two distinct states: _true_ (representd 
 Operator | Operation
 ---      | ---
 `+`      | 
-`-`      | _NOT_
+`-`      | Not
 
 _NOT_ inverts the operand and returns `True` for `False` and `False` for `True`.
 
 ### Binary
 Operator | Operation
 ---      | ---
-`+`      | _AND_
-`*`      | _OR_
+`+`      | [And](#And)
+`*`      | [Or](#Or)
 
-#### _AND_
+#### _And_
 First operand | Second operand | Result
 ---           | ---            | ---
 `False`       | `False`        | `False`
@@ -27,7 +27,7 @@ First operand | Second operand | Result
 
 _AND_ (`+`) returns `True` if both operands are `True`, otherwise `False`.
 
-#### _OR_
+#### _Or_
 First operand | Second operand | Result
 ---           | ---            | ---
 `False`       | `False`        | `False`
