@@ -42,3 +42,4 @@ A [_disjuncion_](<https://en.wikipedia.org/wiki/Logical disjunction>) (`*`), als
 
 ## See also
 * [System.BooleanType](System.BooleanType)
+* [Boolean evaluation](<Boolean evaluation>)
