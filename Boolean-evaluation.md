@@ -8,7 +8,7 @@ The reason that _truthy_ and _falsy_ values exist is simple: In duck-typed langu
 _Truthyness_ describes the state of being interpreted as an assigned, non-empty and true-like value. Generally speaking, **values are considered to be _truthy_ if they are not explicitely defined as _falsy_**. This means that unlike a _falsy_ value which is explicitely defined for each data type, _truthy_ values are simply considered to be any values other than these. This includes `True`, but also non-[`Nil`](System.Nil) [references](References), non-zero [numbers](Numbers) and non-empty [strings](Strings) and other structures.
 
 ## _Falsyness_
-_Falsyness_ describes the state of being interpreted as an assigned, empty or false-like value. Unlike the set of _truthy_ values, the set of _falsy_ ones can be clearly defined and is finite. The following values are treated as _falsy_ by the compiler during evaluation.
+_Falsyness_ describes the state of being interpreted as an unassigned, empty or false-like value. Unlike the set of _truthy_ values, the set of _falsy_ ones can be clearly defined and is finite. The following values are treated as _falsy_ by the compiler during evaluation.
 
 Data type                  | _Falsy_ value(s) | Description
 ---                        | ---              | ---
