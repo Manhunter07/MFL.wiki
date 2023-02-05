@@ -11,7 +11,7 @@ MFL is a functional programming language that supports a variety of things, incl
   * You can declare and specialize or generalize types through inheritance, including an OOP-like type system.
 * ...duck-typed (structurally-, but weakly-typed):
   * In most cases, types act only as constraints and have no own identity.
-  * Constructors exist, but may return anything supported by their type. There is indication which constructor had been used to create a value.
+  * Constructors exist, but may return anything supported by their type. There is no indication which constructor had been used to create a value.
 
 ## Trivia
 * This language is called _MFL_ which originally meant _My Functional Language_. This was because I did not know how to name it and also, because with _FML_ it has a nice anagram everyone should understand.
