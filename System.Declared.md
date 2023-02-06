@@ -11,3 +11,4 @@ The function does not work with parameter names. If used inside a function, [con
 function Foo1(Arg) = Declared("Arg") \returns False\
 function Foo2(Arg) = Has(Params, "Arg") \returns True\
 ```
+For this reason you cannot use `Declared(...)` on function helpers like `Params`, `Args` and `Caller`.
