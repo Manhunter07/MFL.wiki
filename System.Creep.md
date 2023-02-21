@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function Creep(Value: array, ) = \built-in\
+function Creep(Value: array, Length, Creeper: function) = \built-in\
 ```
 
 ## Description
