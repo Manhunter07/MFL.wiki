@@ -24,3 +24,6 @@ Name               | Type                                        | Supported val
 `ExceptionManager` | [References](Reference)                     | Type with constructor or function, with zero or one argument, or variable             | [`Nil`](System.Nil)
 
 Remember to only override these options when really needed. It is often enough to simply alter a function or existing code. Use `opt` statements with caution!
+
+## Retrieving values of options at runtime
+The built-in function [`Option`](System.Option) returns the value of any option at runtime. The option's name must be passed as argument and the function will return the value of that option as specified above.
