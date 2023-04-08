@@ -37,7 +37,7 @@ function CheckEmpty(Value) = if Value then "Not empty" else "Empty"
 ```
 In the case of a recursive function call we want to prevent an endless stack call by ensuring we have reached the end of an input array:
 ```
-function AddAll(Values: Array, StartIndex: PosInt = 0, Offset = 0) = Get(Values, StartIndex) + if Asc(StartIndex, Length(Values) - 1) then AddAll(Values, StartIndex + 1, Offset) else Offset
+function AddAll(Values: array, StartIndex: PosInt = 0, Offset = 0) = Get(Values, StartIndex) + if Asc(StartIndex, Length(Values) - 1) then AddAll(Values, StartIndex + 1, Offset) else Offset
 ```
 We can write any `case` statement as an `if` statement, but it often makes code shorter and more readable if `case`-`of`-`else` is being used:
 ```
@@ -74,7 +74,7 @@ Min(spread Values)
 ```
 Argument spreading also works for function reference calls:
 ```
-function Call(F: Ref, Args: Array) = #F(spread Args)
+function Call(F: Ref, Args: array) = #F(spread Args)
 ```
 Additionally, we can concatenate arrays or use functions on them, as we would in other ocasions:
 ```
