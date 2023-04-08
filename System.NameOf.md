@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function NameOf(Obj): Identifier = \built-in\
+function NameOf(Obj): System.Identifier = \built-in\
 ```
 
 ## Description
