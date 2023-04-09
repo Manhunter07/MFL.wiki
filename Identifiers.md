@@ -19,3 +19,7 @@ Invalid identifiers are for example: `0_Sample`, `Sam ple`, `Sam-ple`\*, `Sämpl
 Qualified identifiers are identifiers that include the whole scope path they are declared in. This usually includes the package name and the object name for global identifiers. Function parameters and function-local pseudo objects do not have a qualified identifier and can therefore not be explicitely addressed if re-declared.
 
 Qualified identifiers including the package and object name contain both, separated by a single dot (`.`). Examples for qualified identifiers are: `System.Sin`, `System.Info.Get`, `System.Thread.ID` or `MyPackage.MyObject`. For most packages, a qualified identifier is required to get access to an object. An exception to this is the System package, for example. This means, that in the case of `System`, you can simply write `Sin` which will evaluate to `System.Sin` if there has not been declared an object with that name in any nearer scope.
+
+## See also
+* [System.Identifier](System.Identifier)
+* [System.QualifiedIdent](System.QualifiedIdent)
