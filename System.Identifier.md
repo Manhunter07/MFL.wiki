@@ -1,6 +1,6 @@
 ## Declaration
 ```
-type Identifier = custom(func Value ret \built-in\)
+type Identifier = custom(func Value: string ret \built-in\)
 ```
 
 ## Description
