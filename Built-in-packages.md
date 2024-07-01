@@ -8,24 +8,32 @@ The most fundamental features and essential objects like the [`Boolean`](System.
 ## Other built-in packages
 ### `System.Console`
 > **Main article:** [_System.Console_](System.Console)
+This package offers access to the system console in console apps, like functions for buffered [reading](System.Console.Read) and [writing](System.Console.Write) within the console window.
+Only available if the program is compiled as a [console application](https://docwiki.embarcadero.com/RADStudio/Athens/en/Console_Applications).
 
 ### `System.Library`
 > **Main article:** [_System.Library_](System.Library)
 
 ### `System.Convert`
 > **Main article:** [_System.Convert_](System.Convert)
+This package offers conversion routines between the data types, like an explicit [`ToString`](System.Convert.ToString) function that tries to convert a given value to its [string](Strings) representation.
 
 ### `System.Random`
 > **Main article:** [_System.Random_](System.Random)
+This package offers access to randomization functions, like a [`Randomize`](System.Random.Randomize) function to randomize the seed in an application.
 
 ### `System.DateTime`
 > **Main article:** [_System.DateTime_](System.DateTime)
+This package offers data types and supporting routines to work with dates and times, like a [`DateTime`](System.DateTime.DateTime) type.
 
 ### `System.Thread`
 > **Main article:** [_System.Thread_](System.Thread)
+This package offers basic threading capabilities, like getting information on the current thread or executing asynchronous tasks.
 
 ### `System.Info`
 > **Main article:** [_System.Info_](System.Info)
+This package offers run-time information on declared objects like types. These include routines to get declared names or other information at run-time.
 
 ### `System.File`
 > **Main article:** [_System.File_](System.File)
+This package offers routines for working with files, like loading a file into memory or saving a file on the drive.
