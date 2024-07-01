@@ -34,6 +34,16 @@ This package offers data types and supporting routines to work with dates and ti
 
 This package offers basic threading capabilities, like getting information on the current thread or executing asynchronous tasks.
 
+### `System.RegEx`
+> **Main article:** [_System.RegEx_](System.RegEx)
+
+This package offers routines that help dealing with regular expressions.
+
+### `System.JSON`
+> **Main article:** [_System.JSON](System.JSON)
+
+This package offers routines that add JSON support to an application, like converting a JSON string to a [record](Records).
+
 ### `System.Info`
 > **Main article:** [_System.Info_](System.Info)
 
@@ -43,3 +53,8 @@ This package offers run-time information on declared objects like types. These i
 > **Main article:** [_System.File_](System.File)
 
 This package offers routines for working with files, like loading a file into memory or saving a file on the drive.
+
+### `System.CStr`
+> **Main article:** [_System.CStr_](System.CStr)
+
+This package offers a C-style string type and routines that support C-formatted strings implemented as memory pointers.
