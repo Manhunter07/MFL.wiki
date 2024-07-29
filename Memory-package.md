@@ -7,29 +7,56 @@ Although still functional, this package has not been worked on nor optimized to 
 ## Members
 The memory package is a stateful package containing the following objects:
 
-### `const Nil = 0`
+### `Nil`
+```
+const Nil = 0
+```
 Represents an empty offset (namely, `0`) for empty, invalid or unassigned addresses.
 
-### `type Address = rangeint(Memory.Nil, System.Inf)`
+### `Address`
+```
+type Address = rangeint(Memory.Nil, System.Inf)
+```
 Supports any integer value that can be a valid memory address. This ranges from `Memory.Nil` (see above) to `System.Inf`.
 
-### `type Size = rangeint(Memory.Nil, System.Inf)`
+### `Size `
+```
+type Size = rangeint(Memory.Nil, System.Inf)
+```
 Supports any integer value that can represent a valid range size. This can be anything between `0` and `System.Inf`.
 
-### `function Clear`
+### `Clear`
+```
+function Clear = \built-in\
+```
 Returns the allocated size (see `Memory.Size` below) of the memory and frees all blocks afterwards.
 
-### `function Alloc(Size: Memory.Size)`
+### `Alloc`
+```
+function Alloc(Size: Memory.Size) = \built-in\
+```
 Allocates a new memory block with a specified size and returns its address.
 
-### `function Realloc(Address: Memory.Address, Size: Memory.Size)`
+### `Realloc`
+```
+function Realloc(Address: Memory.Address, Size: Memory.Size) = \built-in\
+```
 Reallocates the specified memory block with a new size. Previous data stored in that block will be reset to `0`. The function always returns `0`.
 
-### `function Free(Address: Memory.Address)`
+### `Free`
+```
+function Free(Address: Memory.Address) = \built-in\
+```
 Frees the specified memory block by deleting it and returns its previous size.
 
-### `function Read(Address & Index: Memory.Address)`
+### `Read`
+```
+function Read(Address & Index: Memory.Address) = \built-in\
+```
 Returns the value stored at the speficied address and the specified index.
 
-### `function Write(Address & Index: Memory.Address, Value &&: Number)`
+### `Write`
+```
+function Write(Address & Index: Memory.Address, Value &&: Number) = \built-in\
+```
 Stores the value in the specified block at the specified index. The function always returns `0`.
