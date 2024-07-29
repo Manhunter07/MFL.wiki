@@ -7,13 +7,13 @@ Although still functional, this package has not been worked on nor optimized to 
 ## Members
 The memory package is a stateful package containing the following objects:
 
-### `const Nil`
+### `const Nil = 0`
 Represents an empty offset (namely, `0`) for empty, invalid or unassigned addresses.
 
-### `type Address`
+### `type Address = rangeint(Memory.Nil, System.Inf)`
 Supports any integer value that can be a valid memory address. This ranges from `Memory.Nil` (see above) to `System.Inf`.
 
-### `type Size`
+### `type Size = rangeint(Memory.Nil, System.Inf)`
 Supports any integer value that can represent a valid range size. This can be anything between `0` and `System.Inf`.
 
 ### `function Clear`
