@@ -92,5 +92,4 @@ Operator | Description
 ---      | ---
 `?<`     | Less than
 `?>`     | Greater than
-`?:`     | Is
 `/=`     | Not equal
