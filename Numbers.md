@@ -11,5 +11,9 @@ Type                          | Supported values
 [`PosInt`](System.PosInt)     | Positive integer numbers (including `0`)
 [`NegInt`](System.NegInt)     | Negative integer numbers (including `0`)
 
+## Operators
+### Type check
+Like any other data type, numbers support the type compatibility check operator (`?:`). It returns [`True`](System.True) on [`Number`](System.Number), but also any other type that supports the respected value(s).
+
 ## Type constructors
 Additionally, there are a number of [type constructors](<Type constructors>) available for more specific constraints. These type constructors support only numeric types:
