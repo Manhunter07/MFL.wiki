@@ -14,6 +14,7 @@ Operator | Unary operation   | Binary operation
 `*`      |                   | OR concatenation
 `?`      | Signus            | Logical comparison
 `?=`     |                   | Logical equality
+`?:`     |                   | Type compatibility
 
 ## Numbers
 Operator | Unary operation | Binary operation
@@ -27,8 +28,8 @@ Operator | Unary operation | Binary operation
 `~`      | Rounding        | 
 `?`      | Signus          | Comparison
 `~=`     |                 | Rounded equality
-`?=`     |                 | Binary equality
-`^=`     |                 | Arithmetic equality
+`?=`     |                 | Arithmetic equality
+`?:`     |                 | Type compatibility
 
 ## Strings
 Operator | Unary operation | Binary operation
@@ -40,8 +41,8 @@ Operator | Unary operation | Binary operation
 `%`      |                 | Format
 `?`      |                 | Comparison
 `~=`     |                 | Text case-insensitive equality
-`?=`     |                 | Object equality
-`^=`     |                 | Text equality
+`?=`     |                 | Text equality
+`?:`     |                 | Type compatibility
 
 ## Arrays and records
 Operator | Unary operation | Binary operation
@@ -55,12 +56,14 @@ Operator | Unary operation | Binary operation
 `~`      | Member rounding | 
 `?`      | Member signus   | Member comparison
 `~=`     |                 | Member rounded/case-insensitive equality
-`?=`     |                 | Object equality
-`^=`     |                 | Member equality
+`?=`     |                 | Member equality
+`?:`     |                 | Type compatibility
 
 Member operations are operations which are invoked on each member. In binary operations, they are invoked with the corresponding counterpart of the other operand. This is either the element with the same index for arrays or the field with the name of same for records.
 
 If a member is only found in the first operand, no operation is performed and the result will simply contain that value. If a member is only found in the second operand, the operation will be invoked unarily, and will fail if unsupported.
+
+Each value type supports a type compatibility operator. It checks if a type passed by reference as second operand supports the value passed as first operand. It returns a boolean value and requires two operands: a value of any type and a reference to a declared or an anonymous type.
 
 ## Precedences
 Different operators may vary in their precedence, too. This is the kind of _importance_ an operator has for the evaluation of an expression. The higher its precedence, the earlier it is invoked. If a chain of operands all shares the same operator or different operators with the same precedence, the expression is evaluated _from left to right_ meaning that it starts with the first operand and uses that result as first operand for the next operation, and so on.
@@ -75,7 +78,7 @@ Top        | `~` `?`
 High       | `^`
 Medium     | `*` `/` `%`
 Low        | `+` `-`
-Bottom     | `~=` `?=` `^=`
+Bottom     | `~=` `?=` `^=` `?:`
 
 ## Null values
 > **See also:** [_System.Null_](System.Null)
