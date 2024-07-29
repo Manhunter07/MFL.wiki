@@ -41,7 +41,7 @@ First operand | Second operand | Result
 A [_disjuncion_](<https://en.wikipedia.org/wiki/Logical disjunction>) (`*`), also known as _logical OR_, returns `True` if either operand is `True`, otherwise `False`.
 
 #### Type check
-Like any other data type, booleans support the type compatibility check operator (`?:`). It returns true on the [`Boolean`](System.Boolean) type, but also any other type that supports the respected value(s).
+Like any other data type, booleans support the type compatibility check operator (`?:`). It returns [`True`](System.True) on the [`Boolean`](System.Boolean) type, but also any other type that supports the respected value(s).
 
 ## See also
 * [System.BooleanType](System.BooleanType)
