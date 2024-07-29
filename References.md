@@ -53,5 +53,8 @@ Not `Nil`     | Not `Nil`      | `0`
 The _comparison_ (`?`) of two references returns the comparison result of their _signuses_.
 This is `0` for two identical operands, `-1` if only the first operand is unassigned (`Nil`) or `1` if only the second operand is unassigned (`Nil`).
 
+#### Type check
+Like any other data type, references support the type compatibility check operator (`?:`). It returns [`True`](System.True) on supported reference types, but also any other type that supports the respected value(s).
+
 ## See also
 * [System.ReferenceType](System.RefereceType)
