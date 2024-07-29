@@ -78,7 +78,7 @@ Top        | `~` `?`
 High       | `^`
 Medium     | `*` `/` `%`
 Low        | `+` `-`
-Bottom     | `~=` `?=` `^=` `?:`
+Bottom     | `~=` `?=` `?:`
 
 ## Null values
 > **See also:** [_System.Null_](System.Null)
