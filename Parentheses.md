@@ -10,21 +10,21 @@ Parentheses are essentially used for in three scenarios:
 
 # Examples
 The following example shows how parentheses can be used to overwrite pre-defined operator precedences:
-ˋˋˋ
+```
 2 * 13.8 + 9 \returns 36.6\
 2 * (13.8 + 9) \returns 45.6\
-ˋˋˋ
+```
 
 Parenthesis are used to pass comma-separated arguments to a function, for example:
-ˋˋˋ
+```
 Sin(23.9)
 Max(-4. Pi, 1.9, 0.3)
 Map(Mapper = @Length, Value = ["James", "Michael", "Lara"])
-ˋˋˋ
+```
 
 Additionally, you can use them to evaluate an expression as an access key, like in these examples:
-ˋˋˋ
+```
 {f1 = 31.4, ("f2") = 19.7, ("f" + System.Convert.ToString(3)) = 60.3}
 [5, 9, 3.2, -6].(0 + 2)
 {Name = "Tom", Age = 56}.("Name").(Length("Tom") - 1)
-ˋˋˋ
+```
