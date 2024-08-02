@@ -54,7 +54,7 @@ Operator | Unary operation | Binary operation                              | Res
 `%`      |                 | Member modulo                                 | Array _or_ record
 `^`      |                 | Member exponentiation                         | Array _or_ record
 `~`      | Member rounding |                                               | Array _or_ record
-`?`      | Member signus   | Member comparison                             | Number
+`?`      | Member signus   | Member comparison                             | Number (unary), array _or_ record (binary)
 `~=`     |                 | Member rounded/case-insensitive equality      | Boolean
 `?=`     |                 | Member equality                               | Boolean
 `?:`     |                 | Type compatibility                            | Boolean
@@ -83,7 +83,7 @@ Bottom     | `~=` `?=` `?:`
 ## Null values
 > **See also:** [_System.Null_](System.Null)
 
-The `Null` constant (and all objects that have `Null` as value) are not compatible with any operators (unary or binary). Using an operator uppon them will cause an exception, since they do not represent any data type from MFL, but are placeholders for empty values. It is therefore important that functions should not return `Null` unless they are intended to stand alone.
+The `Null` constant (and all objects that have `Null` as value) are not compatible with any operators (unary or binary) except for the type check operator (ˋ?:ˋ). Using a different operator uppon them will cause an exception, since they do not represent any data type from MFL, but are placeholders for empty values. It is therefore important that functions should not return `Null` unless they are intended to stand alone.
 
 ## Considerations
 These operators are not implemented, yet, but are considered for future implementation.
