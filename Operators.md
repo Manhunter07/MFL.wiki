@@ -7,57 +7,57 @@ Below, you find a table of all operators that are counted as such (thus, are not
 ## Booleans
 > **See also:** [_Booleans#operators_](Booleans#operators)
 
-Operator | Unary operation   | Binary operation
----      | ---               | ---
-`+`      | Value             | AND concatenation
-`-`      | Logical inversion | AND-NOT concatenation
-`*`      |                   | OR concatenation
-`?`      | Signus            | Logical comparison
-`?=`     |                   | Logical equality
-`?:`     |                   | Type compatibility
+Operator | Unary operation   | Binary operation      | Result type
+---      | ---               | ---                   | ---
+`+`      | Value             | AND concatenation     | Boolean
+`-`      | Logical inversion | AND-NOT concatenation | Boolean
+`*`      |                   | OR concatenation      | Boolean
+`?`      | Signus            | Logical comparison    | Number
+`?=`     |                   | Logical equality      | Boolean
+`?:`     |                   | Type compatibility    | Boolean
 
 ## Numbers
-Operator | Unary operation | Binary operation
----      | ---             | ---
-`+`      | Value           | Addition
-`-`      | Negation        | Subtraction
-`*`      |                 | Multiplication
-`/`      |                 | Division
-`%`      |                 | Modulo
-`^`      |                 | Exponentiation
-`~`      | Rounding        | 
-`?`      | Signus          | Comparison
-`~=`     |                 | Rounded equality
-`?=`     |                 | Arithmetic equality
-`?:`     |                 | Type compatibility
+Operator | Unary operation | Binary operation    | Result type
+---      | ---             | ---                 | ---
+`+`      | Value           | Addition            | Number
+`-`      | Negation        | Subtraction         | Number
+`*`      |                 | Multiplication      | Number
+`/`      |                 | Division            | Number
+`%`      |                 | Modulo              | Number
+`^`      |                 | Exponentiation      | Number
+`~`      | Rounding        |                     | Number
+`?`      | Signus          | Comparison          | Number
+`~=`     |                 | Rounded equality    | Boolean
+`?=`     |                 | Arithmetic equality | Boolean
+`?:`     |                 | Type compatibility  | Boolean
 
 ## Strings
-Operator | Unary operation | Binary operation
----      | ---             | ---
-`+`      | Value           | Concatenation
-`-`      | Case inversion  | 
-`*`      |                 | Duplication
-`/`      |                 | Substring count
-`%`      |                 | Format
-`?`      |                 | Comparison
-`~=`     |                 | Text case-insensitive equality
-`?=`     |                 | Text equality
-`?:`     |                 | Type compatibility
+Operator | Unary operation | Binary operation               | Result type
+---      | ---             | ---                            | ---
+`+`      | Value           | Concatenation                  | String
+`-`      | Case inversion  |                                | String
+`*`      |                 | Duplication                    | String
+`/`      |                 | Substring count                | Number
+`%`      |                 | Format                         | String
+`?`      |                 | Comparison                     | Number
+`~=`     |                 | Text case-insensitive equality | Boolean
+`?=`     |                 | Text equality                  | Boolean
+`?:`     |                 | Type compatibility             | Boolean
 
 ## Arrays and records
-Operator | Unary operation | Binary operation
----      | ---             | ---
-`+`      | Value           | Concatenation / unification / member addition
-`-`      | Member negation | Member subtraction
-`*`      |                 | Member multiplication
-`/`      |                 | Member division
-`%`      |                 | Member modulo
-`^`      |                 | Member exponentiation
-`~`      | Member rounding | 
-`?`      | Member signus   | Member comparison
-`~=`     |                 | Member rounded/case-insensitive equality
-`?=`     |                 | Member equality
-`?:`     |                 | Type compatibility
+Operator | Unary operation | Binary operation                              | Result type
+---      | ---             | ---                                           | ---
+`+`      | Value           | Concatenation / unification / member addition | Array _or_ record
+`-`      | Member negation | Member subtraction                            | Array _or_ record
+`*`      |                 | Member multiplication                         | Array _or_ record
+`/`      |                 | Member division                               | Array _or_ record
+`%`      |                 | Member modulo                                 | Array _or_ record
+`^`      |                 | Member exponentiation                         | Array _or_ record
+`~`      | Member rounding |                                               | Array _or_ record
+`?`      | Member signus   | Member comparison                             | Number
+`~=`     |                 | Member rounded/case-insensitive equality      | Boolean
+`?=`     |                 | Member equality                               | Boolean
+`?:`     |                 | Type compatibility                            | Boolean
 
 Member operations are operations which are invoked on each member. In binary operations, they are invoked with the corresponding counterpart of the other operand. This is either the element with the same index for arrays or the field with the name of same for records.
 
