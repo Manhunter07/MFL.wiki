@@ -1,7 +1,7 @@
 Functions are callable entities that allow code to be stored and re-used with an indefinite amount of arguments later. In contrast to [constants](Constants), they are evaluated on each call and not when they are declared. This means that they may use identifiers that do not exist at the time of declaration. This means that function calls are therefore slower than constants and variables, because the call stack must be altered and the syntax must be evaluated on every call. Unlike variables, functions cannot be overwritten; attempting to re-declare a function object will cause an exception.
 
 ## Declaration
-Functions are declared with the `function` keyword, followed by the function head, an equality sign and the function body. The function head consists of the function name and an optional list of parameters. The function body consists of an expression that is parsed at compile-time and executed at run-time.
+Functions are declared with the `function` keyword, followed by the function head, an equality sign and the function body. The function head consists of the function name and an optional list of parameters. The function body consists of an expression that is parsed at compile-time and executed at run-time. Constants can be declared [_locally_](<Local declarations>).
 
 ### Parameters
 > **Main article:** [_Function parameters_](<Function parameters>)
