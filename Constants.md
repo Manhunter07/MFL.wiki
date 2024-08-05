@@ -9,7 +9,7 @@ Since constants cannot be overwritten, they require an initial value that they k
 ```
 const DaysPerYear = 4 * 30 + 7 * 31 + 28
 ```
-Of course, constants  may be of any data-type, including [numbers](Numbers), [records](Records), references, [strings](Strings) and [arrays](Arrays). They may also use other contants (not themselves, obviously), variables or functions in their definitions.
+Of course, constants  may be of any data-type, including [numbers](Numbers), [records](Records), references, [strings](Strings) and [arrays](Arrays). They may also use other contants (not themselves, obviously), variables or functions in their definitions. Constants can be declared [_locally_](<Local declarations>).
 
 ## Usability
 Constants can be used anywhere within their scope using their unique identifier. In contrast to functions, constants' values are evaluated once at the time of declaration and stay the same. This applies even when their value is built from [variables](Variables) or functions that may have different values already at the time the constant is used for the first time. In the following code, the constant will therefore always return `"Initial"`, even though it had been declared using a variable that changed its value later on:
