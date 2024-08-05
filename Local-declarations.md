@@ -14,7 +14,7 @@ local type Day = enum(spread Days)
 ```
 
 # Remarks
-When trying to access a _local_ identifier from outside, a run-time error occurs. The [`Declared` function](System.Declared) returns true on local identifiers. To check if an identifier is _local_, use the [ˋIsLocalˋ function](System.IsLocal).
+When trying to access a _local_ identifier from outside, a run-time error occurs. [`Declared`](System.Declared) returns true on local identifiers. To check if an identifier is _local_, use [`IsLocal`](System.IsLocal).
 
 # Constructors and converters
 A constructor inherits the both name and visibility from its referred type. If a type is declared as _local_, both its constructor and converter routines (if present) are _local_, too. You cannot therefore declare a _local_ constructor or converter for a non-_local_ type and vice versa.
