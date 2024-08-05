@@ -10,10 +10,10 @@ Values themselves are not actually typed in the sense of declared types. They ar
 
 Type instances are created with a type name and a type constructor. The type constructor (not to be mistaken for _constructors_ for types) may have a supported number of arguments and is used as part of the type declaration syntax. You declare types using the `type` keyword. The type name is used for later reference. This must be followed by an equals sign and a type constructor with optional arguments. A general type declarration looks as follows:
 ```
-type TypeName = typeconstructor([arg[, ...]])
+[local] type TypeName = typeconstructor([arg[, ...]])
 ```
 
-Some type constructors require arguments, some support them and some do not allow them. Type construction arguments are defined in parentheses while named arguments are not supported here. If no arguments are to be used, parentheses may be omitted. The kind of the argument, its notation and its meaning depend on the type constructor used.
+Some type constructors require arguments, some support them and some do not allow them. Type construction arguments are defined in parentheses while named arguments are not supported here. If no arguments are to be used, parentheses may be omitted. The kind of the argument, its notation and its meaning depend on the type constructor used. Constants can be declared [_locally_](<Local declarations>).
 
 ### Examples
 This is how an integer type is declared:
