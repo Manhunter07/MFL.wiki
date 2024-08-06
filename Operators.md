@@ -4,6 +4,15 @@ There are a bunch of operators available which you might know from the [C](https
 
 Below, you find a table of all operators that are counted as such (thus, are not causing any special behaviour by the compiler and would therefore fall under some kind of _language constructs_). Please note, that [parentheses](Parentheses), commas and dots, absolute bars and thinks like `@` and `#` are not counted as operators and therefore are not listed here.
 
+## References
+> **See also:** [_References#operators_](References#operators)
+
+Operator | Unary operation   | Binary operation   | Result type
+---      | ---               | ---                | ---
+`?`      |                   | Comparison         | Number
+`?=`     |                   | Equality           | Boolean
+`?:`     |                   | Type compatibility | Boolean
+
 ## Booleans
 > **See also:** [_Booleans#operators_](Booleans#operators)
 
