@@ -9,19 +9,19 @@ If the function is a constructor or a converter, `Self` returns a reference to t
 
 ### `VarArg`
 ```
-const VarArg: System.Boolean = \built-in\
+const VarArg = \built-in\
 ```
 Equals [`True`](System.True) if the current function is [variadic](https://en.wikipedia.org/wiki/Variadic_function), otherwise [`False`](System.False).
 
 ### `IsConstructor`
 ```
-const IsConstructor: System.Boolean = \built-in\
+const IsConstructor = \built-in\
 ```
 Equals `True` if the current function is a constructor for a type, otherwise `False`.
 
 ### `IsConverter`
 ```
-const IsConverter: System.Boolean = \built-in\
+const IsConverter = \built-in\
 ```
 Equals `True` if the current function is a converter for a type, otherwise `False`.
 
