@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function ConstructorOf(Obj: type) = \built-in\
+function ConstructorOf(T: type) = \built-in\
 ```
 
 ## Description
