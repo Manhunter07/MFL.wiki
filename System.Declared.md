@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function Declared(Name: System.String) = \built-in\
+function Declared(Name: System.String): Boolean = \built-in\
 ```
 
 ## Description
