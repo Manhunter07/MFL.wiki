@@ -3,31 +3,31 @@ Function helpers are special pre-defined objects that are only available when de
 ## Helpers
 ### `Self`
 ```
-function Self = \built-in\
+function Self: function = \built-in\
 ```
 If the function is a constructor or a converter, `Self` returns a reference to the type. Otherwise, it returns a reference to the function.
 
 ### `VarArg`
 ```
-const VarArg = \built-in\
+const VarArg: System.Boolean = \built-in\
 ```
 Equals [`True`](System.True) if the current function is [variadic](https://en.wikipedia.org/wiki/Variadic_function), otherwise [`False`](System.False).
 
 ### `IsConstructor`
 ```
-const IsConstructor= \built-in\
+const IsConstructor: System.Boolean = \built-in\
 ```
 Equals `True` if the current function is a constructor for a type, otherwise `False`.
 
 ### `IsConverter`
 ```
-const IsConverter= \built-in\
+const IsConverter: System.Boolean = \built-in\
 ```
 Equals `True` if the current function is a converter for a type, otherwise `False`.
 
 ### `Params`
 ```
-const Params = \built-in\
+const Params: array = \built-in\
 ```
 Equals an [array](Arrays) value of [records](Records) consisting of the following fields:
 * `Name`: Parameter identifier
@@ -35,15 +35,15 @@ Equals an [array](Arrays) value of [records](Records) consisting of the followin
 * `T`: Parameter type
 * `Default`: Fallback value
 
-### `Params`
+### `Args`
 ```
-function Args = \built-in\
+function Args: record = \built-in\
 ```
 Returns a record with a field for each call argument. The field identifiers are the parameter name whereas the field values are their values. Any defined or fallback argument are listed, including all vararg parameters.
 
 ### `Caller`
 ```
-function Caller = \built-in\
+function Caller: function = \built-in\
 ```
 Returns a reference to the function that called this function, if available. If the function would be called from the bare program or package, `Caller` returns [`Nil`](System.Nil).
 
