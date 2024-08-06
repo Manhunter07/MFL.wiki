@@ -17,5 +17,6 @@ For this reason you cannot use `Declared(...)` on function helpers like `Params`
 `Declared` checks if an object has been globally-declared. It cannot check if that object has a certain member. Thereby, the identifier passed as Parameter has to be either just the object name, or the package and the object names split by a dot (`.`). Anything in front of the last dot will be treated as the qualified package name.
 If you want to check if an object has a member with a certain name you must use the [`Has`](System.Has) function:
 ```
-if Declared("Pt") + Has(Pt, "X") then "Yes" else "No" \Returns "Yes" if there is an object "Pt" with a member "X" and "No" otherwise\
+\Returns "Yes" if there is an object "Pt" with a member "X" and "No" otherwise\
+if Declared("Pt") + Has(Pt, "X") then "Yes" else "No"
 ```
