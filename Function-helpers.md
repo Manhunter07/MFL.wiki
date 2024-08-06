@@ -1,28 +1,31 @@
-## `Self`
+Function helpers are special pre-defined objects that are only available when declaring a [function](Functions), including special function types like constructors and destructors.
+
+## Helpers
+### `Self`
 ```
 function Self = \built-in\
 ```
 If the function is a constructor or a converter, `Self` returns a reference to the type. Otherwise, it returns a reference to the function.
 
-## `VarArg`
+### `VarArg`
 ```
 const VarArg = \built-in\
 ```
 Equals [`True`](System.True) if the current function is [variadic](https://en.wikipedia.org/wiki/Variadic_function), otherwise [`False`](System.False).
 
-## `IsConstructor`
+### `IsConstructor`
 ```
 const IsConstructor= \built-in\
 ```
 Equals `True` if the current function is a constructor for a type, otherwise `False`.
 
-## `IsConverter`
+### `IsConverter`
 ```
 const IsConverter= \built-in\
 ```
 Equals `True` if the current function is a converter for a type, otherwise `False`.
 
-## `Params`
+### `Params`
 ```
 const Params = \built-in\
 ```
@@ -32,13 +35,13 @@ Equals an [array](Arrays) value of [records](Records) consisting of the followin
 * `T`: Parameter type
 * `Default`: Fallback value
 
-## `Params`
+### `Params`
 ```
 function Args = \built-in\
 ```
 Returns a record with a field for each call argument. The field identifiers are the parameter name whereas the field values are their values. Any defined or fallback argument are listed, including all vararg parameters.
 
-## `Caller`
+### `Caller`
 ```
 function Caller = \built-in\
 ```
