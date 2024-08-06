@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function Length(Value: System.Struct) = \built-in\
+function Length(Value: System.Struct): System.PosInt = \built-in\
 ```
 
 ## Description
