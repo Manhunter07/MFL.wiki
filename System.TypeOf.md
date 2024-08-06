@@ -15,3 +15,6 @@ Value | Type kind contant                       | Data type
 `4`   | [`StringType`](System.StringType)       | [String](Strings)
 `5`   | [`ArrayType`](System.ArrayType)         | [Array](Arrays)
 `6`   | [`RecordType`](System.RecordType)       | [Record](Records)
+
+## See also
+* [System.NameOf](System.NameOf)
