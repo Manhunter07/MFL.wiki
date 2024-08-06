@@ -22,3 +22,4 @@ ConstructorOf(@PersonName) \returns a reference to the constructor above\
 
 ## See also
 * [System.ConverterOf](System.ConverterOf)
+* [System.NameOf](System.NameOf)
