@@ -8,3 +8,8 @@ The `NameOf` [function](Functions) in the [`System`](System) package allows the 
 
 ### Anonymous functions
 References to [anonymous functions](Statements#anonymous-functions) (those constructed by the `func`-`ret` statement are supported, but return an empty string (`""`). They will however not raise an [exception](Exceptions) or behave differently. This also poses the easiest way of finding out if a function passed as an argument for example is a named (declared) or an unnamed (anonymous) one.
+
+## See also
+* [System.NameOf](System.NameOf)
+* [System.ConstructorOf](System.ConstructorOf)
+* [System.ConverterOf](System.ConverterOf)
