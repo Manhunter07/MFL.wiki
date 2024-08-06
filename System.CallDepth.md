@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function CallDepth = \built-in\
+function CallDepth: integer = \built-in\
 ```
 
 ## Description
