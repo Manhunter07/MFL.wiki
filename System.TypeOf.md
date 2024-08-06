@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function TypeOf(Value) = \built-in\
+function TypeOf(Value): System.TypeKind = \built-in\
 ```
 
 ## Description
