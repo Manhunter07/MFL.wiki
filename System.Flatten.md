@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function Flatten(Value: System.Struct) = \built-in\
+function Flatten(Value: System.Struct): System.Struct = \built-in\
 ```
 
 ## Description
