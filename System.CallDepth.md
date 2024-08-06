@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function CallDepth: integer = \built-in\
+function CallDepth: System.PosInt = \built-in\
 ```
 
 ## Description
