@@ -4,7 +4,7 @@ function Map(Values: System.Struct, Mapper: function): System.Struct = \built-in
 ```
 
 ## Description
-The `Map` [function](Functions) in the [`System`](System) package maps an existing structure ([array](Arrays) or [record](Records)) to a new structure.
+The `Map` [function](Functions) in the [`System`](System) package maps an existing [structure](System.Struct) ([array](Arrays) or [record](Records)) to a new structure.
 
 The third parameter is a function with one parameter. When the function is called, `System.Length(Values)` iterations are done through the structure and each element/field is passed as argument to `Mapper`. The mapper function shall return a value that replaces the individual element or field for the function result.
 
