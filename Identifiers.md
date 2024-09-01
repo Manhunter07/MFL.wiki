@@ -26,7 +26,7 @@ Qualified identifiers including the package and object name contain both, separa
 In many situations, identifiers can contain dynamic parts or be even replaced by strings. For example, a qualified identifier may contain a string constant like these:
 ```
 System."Thread".Current
-System.("Thr" + "eat").Current
+System.("Thr" + "ead").Current
 ```
 To be a valid identifier, these dynamic values must evaluate to a string value.
 
