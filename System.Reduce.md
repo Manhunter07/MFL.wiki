@@ -6,7 +6,7 @@ function Reduce(Values: System.Struct, Reducer: function, Initial = System.Null)
 ## Description
 The `Reduce` [function](Functions) in the [`System`](System) package reduces an existing [structure](System.Struct) ([array](Arrays) or [record](Records)) to a single value.
 
-The second parameter is a function with one parameter. When the function is called, `System.Length(Values)` iterations are done through the structure and the accumulator plus value for each element/field is passed as argument to `Reducer`. The reducer function shall return a value that replaces the whole structure that is then either passed to the next iteration or returned as function result.
+The second parameter is a function with two parameters. When the function is called, `System.Length(Values)` iterations are done through the structure and the accumulator plus value for each element/field is passed as argument to `Reducer`. The reducer function shall return a value that replaces the whole structure that is then either passed to the next iteration or returned as function result.
 
 ## Remarks
 * The function result is the result from the final call of `Reducer`.
