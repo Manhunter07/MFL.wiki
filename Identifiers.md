@@ -6,7 +6,7 @@ When declaring an object, its identifier(s) must follow the restrictions put upp
 
 Identifiers may start with an uppercase or lowercase letter from `A` to `Z` (`a` to `z` respectively) or an underline, and may contain the same set of characters plus the addition of digits from `0` to `9`.
 
-Spaces, operators, comments or any other special characters, including language-specific letters like the German _umlauts_ (`Ä`, `Ö`, `Ü`) or _eszett_ (`ß`) are not possible. They are, however, possible inside string literals which pose no restrictions on characters whatsoever.
+Spaces, operators, comments or any other special characters, including language-specific letters like the German _umlauts_ (`Ä`, `Ö`, `Ü`) or _eszett_ (`ß`) are not possible. They are, however, possible inside [Strings](string) literals which pose no restrictions on characters whatsoever.
 
 ### Examples
 Some valid identifiers in MFL could be: `sample`, `SamPle`, `SAMPLE`, `Sample_0`, `_sam_ple` or `_0_Sample`.
@@ -22,11 +22,13 @@ Qualified identifiers including the package and object name contain both, separa
 
 ## Dynamic (string) identifiers
 > **See also:** [Dynamic identifiers](<Dynamic identifiers>)
+
 In many situations, identifiers can contain dynamic parts or be even replaced by strings. For example, a qualified identifier may contain a string constant like these:
 ```
 System."Thread".Current
 System.("Thr" + "eat").Current
 ```
+To be a valid identifier, these dynamic values must evaluate to a string value.
 
 ## See also
 * [System.Identifier](System.Identifier)
