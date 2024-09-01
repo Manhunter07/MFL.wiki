@@ -20,6 +20,14 @@ Qualified identifiers are identifiers that include the whole scope path they are
 
 Qualified identifiers including the package and object name contain both, separated by a single dot (`.`). Examples for qualified identifiers are: `System.Sin`, `System.Info.Get`, `System.Thread.ID` or `MyPackage.MyObject`. For most packages, a qualified identifier is required to get access to an object. An exception to this is the System package, for example. This means, that in the case of `System`, you can simply write `Sin` which will evaluate to `System.Sin` if there has not been declared an object with that name in any nearer scope.
 
+## Dynamic (string) identifiers
+> **See also:** [Dynamic identifiers](<Dynamic identifiers>)
+In many situations, identifiers can contain dynamic parts or be even replaced by strings. For example, a qualified identifier may contain a string constant like these:
+```
+System."Thread".Current
+System.("Thr" + "eat").Current
+```
+
 ## See also
 * [System.Identifier](System.Identifier)
 * [System.QualifiedIdent](System.QualifiedIdent)
