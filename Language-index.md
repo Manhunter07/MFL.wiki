@@ -18,6 +18,7 @@ Please pick one of the pages below to learn more about the language:
   * [Arrays](Arrays)
   * [Records](Records)
 * [Identifiers](Identifiers)
+  * [Dynamic identifiers](<Dynamic identifiers>)
 * Objects
   * [Constants](Constants)
   * [Variables](Variables)
