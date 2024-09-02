@@ -1,4 +1,4 @@
-Dynamic [identifiers](Identifiers) are a distinct language feature that allow the access of members or declarations within a namespace by a dynamic value. That value is evaluated at runtime and must be a string. Leading and trailing spaces are not ignored. This allows the declaration and access of for example [record](Records) fields containing spaces or other unsupported identifier characters.
+Dynamic [identifiers](Identifiers) are a distinct language feature that allow the access of members or declarations within a namespace by a dynamic value. That value is evaluated at runtime and must be a string. Leading and trailing spaces are ignored for qualified but not ignored for unqualified identifiers. This allows the declaration and access of for example [record](Records) fields containing spaces or other unsupported identifier characters.
 
 ## String identifiers
 The easiest and most simple kind of dynamic identifiers are _string identifiers_. They consist of a single [string](Strings) literal instead of a plain identifier and are evaluated at compile-time, thus actually not behaving "dynamically". The following two identifiers are identical:
