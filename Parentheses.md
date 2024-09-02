@@ -3,12 +3,12 @@ Parentheses are essentially used for in three scenarios:
 2. To pass ordered or named arguments to a [function](Functions) as [parameters](<Function parameters>), or to pass type arguments to a [type constructor](<Type constructors>)
 3. To tell the compiler to evaluate an expression in places where an identifier would usually stand, like in field names of [record](Records) notations or in [identifiers](Identifiers)
 
-# Remarks
+## Remarks
 * All opened parentheses must be closed by the end of the sub expression
 * A closing parenthesis must be preceeded by an opening parenthesis
 * Overlapping parentheses or crossovers by parentheses and other similar constructs like brackets or braces are not allowed
 
-# Examples
+## Examples
 The following example shows how parentheses can be used to overwrite pre-defined operator precedences:
 ```
 2 * 13.8 + 9 \returns 36.6\
