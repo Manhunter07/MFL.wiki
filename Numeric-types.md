@@ -21,7 +21,7 @@ Type                          | Supported values
 
 
 ## Type constructors
-Additionally, there are a number of [type constructors](Type constructors) available for more specific constraints. The following type constructors support only numeric types.
+Additionally, there are a number of [type constructors](<Type constructors>) available for more specific constraints. The following type constructors support only numeric types.
 Type constructor                               | Supported values
 ---                                            | ---
 `integer`                                      | Any integer numbers (with no fractional part)
