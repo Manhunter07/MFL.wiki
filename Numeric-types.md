@@ -21,9 +21,11 @@ Type                          | Supported values
 
 
 ## Type constructors
-Additionally, there are a number of [type constructors](Type constructors) available for more specific constraints. These type constructors support only numeric types:
-* `integer`: Any integer numbers (with no fractional part)
-* `integer(DivisorList...)`: Integers that are dividable by the given divisors
-* `rangeint(MinValue, MaxValue)`: Integers that are within the range of `MinValue` and `MaxValue`
-* `rangeint(MinValue, MaxValue, DivisorList...)`: A combination of `integer` and `range` where the values must be integers both within the range of `MinValue` and `MaxValue`, and dividable by the given divisors
-* `sizeint(Signed, ByteSize)`: Signed or unsigned integers that fit within the value range of `ByteSize`
+Additionally, there are a number of [type constructors](Type constructors) available for more specific constraints. The following type constructors support only numeric types.
+Type constructor                               | Supported values
+---                                            | ---
+`integer`                                      | Any integer numbers (with no fractional part)
+`integer(DivisorList...)`                      | Integers that are dividable by the given divisors
+`rangeint(MinValue, MaxValue)`                 | Integers that are within the range of `MinValue` and `MaxValue`
+`rangeint(MinValue, MaxValue, DivisorList...)` | A combination of `integer` and `range` where the values must be integers both within the range of `MinValue` and `MaxValue`, and dividable by the given divisors
+`sizeint(Signed, ByteSize)`                    | Signed or unsigned integers that fit within the value range of `ByteSize`
