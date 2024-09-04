@@ -21,6 +21,3 @@ There are different numeric [types](Types) available to be used as type constrai
 ## Operators
 ### Type check
 Like any other data type, numbers support the type compatibility check operator (`?:`). It returns [`True`](System.True) on `Number`, but also any other type that supports the respected value(s).
-
-## Type constructors
-Additionally, there are a number of type constructors available for more specific constraints. These type constructors support only numeric types:
