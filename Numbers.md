@@ -14,27 +14,13 @@ Decimals use the standard numeric notation, common in most programming languages
 Hexadecimals are numbers to the base 16. Like most common languges, MFL supports their notation using a special indicator. They are prepended by a dollar sign (`$`), similar to Pascal. Hexadecimals in MFL follow the same syntax and limitations as those in Pascal, including **not** supporting fractional parts or the scientific notation. They contain a number of digits from `0` to `9` and from `a` to `f`. Char casing is ignored, but the convention recommends the use of lowercase numbers. Just like normal decimal numbers, hexadecimals are internally stored as floating-point numbers with no special treatment. To convert an integer number back to its hexadecimal [string](Strings) representation, use the [`Hex`](System.Hex) function from the `System` package.
 
 ## Types
-There are different numeric [types](Types) available to be used as type constraints for function parameters or for different purposes:
+> **See also:** [_Numeric types_](<Numeric types>)
 
-Type                          | Supported values
----                           | ---
-[`Number`](System.Number)     | All numbers (including [`Inf`](System.Inf) and [`NaN`](System.NaN))
-[`Positive`](System.Positive) | All positive numbers (including `0`, `Inf` and `NaN`)
-[`Negative`](System.Negative) | All negative numbers (including `0`, `-Inf` and `NaN`)
-[`PosInt`](System.PosInt)     | Positive integer numbers (including `0`)
-[`NegInt`](System.NegInt)     | Negative integer numbers (including `0`)
-[`Int8`](System.Int8)         | Integer numbers between `-128` and `127`
-[`Int16`](System.Int16)       | Integer numbers between `-32768` and `32767`
-[`Int32`](System.Int32)       | Integer numbers between `-2147483648` and `2147483647`
-[`Int64`](System.Int64)       | Integer numbers between `-9223372036854775808` and `9223372036854775807`
-[`UInt8`](System.UInt8)       | Positive integer numbers between `0` and `255`
-[`UInt16`](System.UInt16)     | Positive integer numbers between `0` and `65535`
-[`UInt32`](System.UInt32)     | Positive integer numbers between `0` and `4294967295`
-[`UInt64`](System.UInt64)     | Positive integer numbers between `0` and `18446744073709551615`
+There are different numeric [types](Types) available to be used as type constraints for function parameters or for different purposes. The most generic one is [`Number`](System.Number), supporting any numeric values including the special values of [`NaN`](System.NaN) and [`Inf`](System.Inf). There are also different numneric [type constructors](<Type constructors>) available, including `integer`, `rangeint` and `sizeint`. Other more generic type constructors like `range` or `enum` can be used with numeric arguments, too.
 
 ## Operators
 ### Type check
-Like any other data type, numbers support the type compatibility check operator (`?:`). It returns [`True`](System.True) on [`Number`](System.Number), but also any other type that supports the respected value(s).
+Like any other data type, numbers support the type compatibility check operator (`?:`). It returns [`True`](System.True) on `Number`, but also any other type that supports the respected value(s).
 
 ## Type constructors
 Additionally, there are a number of [type constructors](<Type constructors>) available for more specific constraints. These type constructors support only numeric types:
