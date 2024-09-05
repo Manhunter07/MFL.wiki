@@ -4,7 +4,7 @@ function Length(Value: System.Struct): System.PosInt = \built-in\
 ```
 
 ## Description
-The `Length` [function](Functions) in the [`System`](System) package allows a memory-abstract size determination of a value. It retruns the member count of an value passed uppon the `Value` [parameter](<Function parameters>). The parameter accepts any value supported by the [`Struct`](System.Struct) type. This includes [Strings](Strings), [Arrays](Arrays) or [Records](Records). The function returns a positive (`0` or greater) numeric [integer](System.Integer) value (supported by [`System.PosInt`](System.PosInt)).
+The `Length` [function](Functions) in the [`System`](System) package allows a memory-abstract size determination of a value. It retruns the member count of an value passed uppon the `Value` [parameter](<Function parameters>). The parameter accepts any value supported by the [`Struct`](System.Struct) type. This includes [Strings](Strings), [Arrays](Arrays) or [Records](Records). The function returns a positive (`0` or greater) numeric integer value (supported by [`System.PosInt`](System.PosInt)).
 
 The following values will be returned for the different input data-types:
 * For strings, this function will return the character count
