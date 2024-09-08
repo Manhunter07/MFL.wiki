@@ -27,6 +27,8 @@ Please pick one of the pages below to learn more about the language:
     * [Function helpers](<Function helpers>)
   * [Types](Types)
     * [Type constructors](<Type constructors>)
+    * [Constructors](Constructors)
+    * [Converters](Converters)
 * [Attributes](Attributes)
 * [Aliases](Aliases)
 * [Comments](Comments)
