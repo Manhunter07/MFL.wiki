@@ -1,4 +1,4 @@
-> **See also:** [_Type constructors#Strings_](<Type constructors#Strings>)
+> **See also:** [_Type constructors#string_](<Type constructors#string>)
 
 Strings are concatenated (ordered lists of) characters. All strings are Unicode-encoded and run on platform-default multi-byte chars. Strings can have any length and support all printable and non-printable characters. They are internally represented as [https://en.wikipedia.org/wiki/Null-terminated_string](null-terminated) [UTF-16](https://en.wikipedia.org/wiki/UTF-16) character string. Like [numbers](Numbers) or [references](References), strings belong to the group of core data types and can be directly written in source code.
 
