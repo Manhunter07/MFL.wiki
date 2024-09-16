@@ -20,3 +20,6 @@ If you want to check if an object has a member with a certain name you must use 
 \Returns "Yes" if there is an object "Pt" with a member "X" and "No" otherwise\
 if Declared("Pt") + Has(Pt, "X") then "Yes" else "No"
 ```
+
+## See also
+* [System.Assigned](System.Assigned)
