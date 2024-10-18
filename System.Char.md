@@ -1,6 +1,7 @@
 ## Declaration
 ```
 type Char = string(1)
+constructor Char(Code: PosInt) = \built-in\
 ```
 
 ## Description
