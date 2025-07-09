@@ -1,6 +1,6 @@
 ## Declaration
 ```
-type BUID = array(11)
+type GUID = array(11)
 constructor GUID(D1: System.UInt32, D2 & D3: System.UInt16, D4: System.UInt64) = \built-in\
 converter GUID(Value: any(string, sizeint(False, 128), array(16))) = \built-in\
 ```
