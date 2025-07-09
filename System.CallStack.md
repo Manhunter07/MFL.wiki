@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function CallStack: System.PosInt = \built-in\
+function CallStack: array = \built-in\
 ```
 
 ## Description
