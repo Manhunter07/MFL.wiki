@@ -20,4 +20,5 @@ Length(Flatten([122, "Foo", ["Bar","Boom"], 4.5]) \returns 5\
 Please keep in mind that because of abstraction, there is no way to determine the memory consumed by a value in MFL.
 
 ## See also
-* [System.Flatten](System.Flatten)
+* [System.Keys](System.Keys)
+* [System.Values](System.Values)
