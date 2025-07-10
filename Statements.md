@@ -31,7 +31,7 @@ Here we prevent a zero division by ensuring the divisor does not equal zero:
 ```
 1 / if V then V else 0.01
 ```
-In this example we want to return a string with either `"Empty"` or `"Not empty"`, depending on whether or not the `Value` parameter is an empty value:
+In this example we want to return a [string](Strings) with either `"Empty"` or `"Not empty"`, depending on whether or not the `Value` parameter is an empty value:
 ```
 function CheckEmpty(Value) = if Value then "Not empty" else "Empty"
 ```
@@ -65,7 +65,9 @@ function Sqr(X) = try X ^ 2 except Error("Argument must support exponentiation")
 ```
 
 ## Argument spreading
-You can spread an array of values uppon function parameters and use them as arguments. Use the `spread` keyword for that, followed by a value. The spreaded value must be an array. Only one array can be spread per argument, but you can either concat arrays or spread arrays for different arguments. This is especially useful for (built-in) vararg functions, but can be used in any function available.
+You can spread an array or a record of values uppon function parameters and use them as arguments. Use the `spread` keyword for that, followed by a value. The spreaded value must be an array. Only one non-empty array or record can be spread per argument, but you can either concat arrays, join records or spread arrays/records for different arguments. This is especially useful for vararg functions, but can be used in any function available.
+
+Note that since strings are evaluable as arrays, a string is a valid argument for speading as well. Spreading a string over function parameters results in each character being assigned to one argument. Thereby, `spread ["a", "b"]` can be written as `spread "ab"`, equally resulting in two single-character arguments.
 
 ### Examples
 We can call a function with an array of arguments:
@@ -88,6 +90,11 @@ The last example would be equal to:
 ```
 Max(spread [0.016] + Values1 + Values2 + [Pi, 4.5])
 ```
+Just like in any other situation, strings can be treated as an _array of single-character strings_ and thus support being used for spreading:
+```
+Asc(spread "ABCabc")
+```
+This will return `True`, because all strings have the same length (`1`) while their numeric representation goes up.
 
 ## Anonymous functions
 > **See also:** [_Functions_](Functions) and [_Function parameters_](<Function parameters>)
