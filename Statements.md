@@ -92,7 +92,7 @@ Max(spread [0.016] + Values1 + Values2 + [Pi, 4.5])
 ```
 Just like in any other situation, strings can be treated as an _array of single-character strings_ and thus support being used for spreading:
 ```
-Asc(spread "ABCabc")
+Asc(spread "abc")
 ```
 This will return `True`, because all strings have the same length (`1`) while their numeric representation goes up.
 
