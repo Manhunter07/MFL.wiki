@@ -7,7 +7,7 @@ String literals are static (unnamed) string constants. They are enclosed by doub
 
 ### Special characters
 * Double-quote characters can be inserted by an escape sequence using two double quotes after one another: `""`. A string consisting of only a double quote would therefore require four contiguous double-quote characters in code (`""""`).
-* Non-printable characters cannot be notated in string literals, they require an expression to be inserted. They can be added by concatenation and using the [`Char`](System.Char) constructor: `"This is a " + Char(13, 10) + "line break."`.
+* Non-printable characters cannot be notated in string literals, they require an expression to be inserted. They can be added by concatenation and using the [`Char`](System.Char) constructor: `"This is a " + Char(13) + Char(10) + "line break."`.
 
 ## Operators
 > **See also:** [_Operators#Strings_](Operators#Strings)
