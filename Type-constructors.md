@@ -52,12 +52,12 @@ string([MinLength, MaxLength])
 
 ### Array
 ```
-array([Dimension1[, ...]])
+array([DimensionSize1[[: DimensionType1], ...]])
 ```
 
 ### Record
 ```
-string([FieldName1[, ...]])
+string([FieldName1[[: FieldType1], ...]])
 ```
 
 ### Object
