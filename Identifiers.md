@@ -37,7 +37,7 @@ Name conflicts can occur, especially with overlapping namespaces or duplicate de
 * Members are ignored for resolving. This means that as soon as an identifier has been found in a package or locally, it is chosen, regardless of whether or not it contains a member with the specified name.
 * Local namespace is searched first before any packages. This means that only if an identifier is not declared in the local namespace, linked packages are searched.
 
-To see which object is chosen for an identifier, you can use the `show` command.
+To see which object is chosen for an identifier, you can use the `resolve` [command](Commands).
 
 ## See also
 * [System.Identifier](System.Identifier)
