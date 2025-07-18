@@ -57,7 +57,7 @@ array([DimensionSize1[[: DimensionType1], ...]])
 
 ### Record
 ```
-string([FieldName1[[: FieldType1], ...]])
+record([FieldName1[[: FieldType1], ...]])
 ```
 
 ### Object
