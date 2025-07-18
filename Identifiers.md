@@ -33,9 +33,9 @@ To be a valid identifier, these dynamic values must evaluate to a string value.
 ## Name conflicts
 Name conflicts can occur, especially with overlapping namespaces or duplicate declarations. This applies to both qualified and unqualified identifiers. When resolving an identifier, there are pre-defined rules to determine which part of the name stands for which namespace and to determine which declaration to chose in case of a name conflict. The rules to resolve a name are as follows:
 * Packages are searched for an identifier bottom-up. This means that the later a package had been linked, the higher its priority is.
-* Namespaces are searched for an identifier inside-out. This means that the inner a nested declaration is, the higher its priority is. For example, a function parameter always has priority over a declared constant or variable.
+* Namespaces are searched for an identifier inside-out. This means that the inner a nested declaration is, the higher its priority is. For example, a function parameter always has priority over a declared constant or variable from within the function body.
 * Members are ignored for resolving. This means that as soon as an identifier has been found in a package or locally, it is chosen, regardless of whether or not it contains a member with the specified name.
-* Local namespace is searched first before any packages. This means, that only if an identifier is not declared in the local namespace, linked packages are searched.
+* Local namespace is searched first before any packages. This means that only if an identifier is not declared in the local namespace, linked packages are searched.
 
 To see which object is chosen for an identifier, you can use the `show` command.
 
