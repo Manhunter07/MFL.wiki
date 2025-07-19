@@ -14,6 +14,9 @@ The option name must be one of these pre-defined compiler option names:
 * **`ImplicitStdPackages`**: Defines whether standard packages should be linked implicitely or not when manually linked using the `link` command. The system package is not affected by this because it cannot be linked manually.
 * **`ExceptionManager`**: Defines an object (variable, [function](Functions) or [type](Types) with [constructor](Constructors)) that handles any [exceptions](Exceptions) the compiler or the program may throw. If it refers to a variable, the exception message will be written into it as a string. If it refers to a function, it will be called. If it refers to a type it will be instantiated, using its constructor (if declared, otherwise an exception is thrown). If the function or type's constructor accepts one or more arguments, the compiler initiates this call with the exception message as a string argument. Otherwise, the call is done without arguments. If the function or constructor demands more than one argument at least, an exception is thrown.
 
+In addition, packages allow an additional option:
+* **`Implicit`**: Defines whether or not a declared package is linked implicitly. If `True`, the package is implicit, otherwise it is explicit.
+
 Custom option names are not supported and any other names will cause an exception. Each option supports a strictly-defined set of values or value types it can have. Unsupported values can cause exceptions.
 
 Name                  | Type                        | Supported values                                                                      | Default
@@ -25,7 +28,8 @@ Name                  | Type                        | Supported values          
 `PackagePaths`        | `string` array              | Array with strings of any length                                                      | `[]`
 `PackageFileExt`      | `string`                    | String of any length, should start with a dot (`"."`)                                 | `".mfl"`
 `ImplicitStdPackages` | `Boolean`                   | `True` or `False`                                                                     | `False`
-`ExceptionManager`    | [References](Reference)     | Type with constructor or function, with zero or one argument, or variable             | [`Nil`](System.Nil)
+`ExceptionManager`    | [References](Reference)     | Type with constructor or function, with zero or one argument, or variable             | [`Nil`]
+`Implicit`            | `Boolean`                   | `True` or `False`                                                                     | `False`
 
 Remember to only override these options when really needed. It is often enough to simply alter a function or existing code. Use `opt` statements with caution!
 
