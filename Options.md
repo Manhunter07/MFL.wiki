@@ -28,7 +28,7 @@ Name                  | Type                        | Supported values          
 `PackagePaths`        | `string` array              | Array with strings of any length                                                      | `[]`
 `PackageFileExt`      | `string`                    | String of any length, should start with a dot (`"."`)                                 | `".mfl"`
 `ImplicitStdPackages` | `Boolean`                   | `True` or `False`                                                                     | `False`
-`ExceptionManager`    | [References](Reference)     | Type with constructor or function, with zero or one argument, or variable             | [`Nil`]
+`ExceptionManager`    | [References](Reference)     | Type with constructor or function, with zero or one argument, or variable             | [`Nil`](System.Nil)
 `Implicit`            | `Boolean`                   | `True` or `False`                                                                     | `False`
 
 Remember to only override these options when really needed. It is often enough to simply alter a function or existing code. Use `opt` statements with caution!
