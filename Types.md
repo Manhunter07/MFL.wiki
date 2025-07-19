@@ -6,6 +6,19 @@ Type in MFL act more like actual _constraints_ rather than real _types_ as known
 
 Values themselves are not actually typed in the sense of declared types. They are instead _data-typed_.
 
+If no type is specified, no type check is performed. This is the equivalent of `any` with no type arguments. There exists **no requirement for typing** anywhere in the language. It is mostly just there as an easy way to avoid passing unsupported values to functions.
+
+## Type groups
+All types can be categorized into one (or, rarely some) of six distinct or partially-distincr groups:
+* _Sets_ of _supported or unsupported other types_ (ie. `any` or `none` types)
+* _Sets_ or _ranges_ of _supported values_ (ie. `enum` or `range` types)
+* _Numeric_ types (ie. `integer` or `rangeint` types)
+* _Structured_ types (ie. `string` or `array` types)
+* _Field_ types (ie. `record` or `object` types), a subset of _structured_ types
+* _Reference_ types
+
+Some types (ie. `rangeint`-declarations) combine multiple of these categories in one type.
+
 ## Type declarations
 > **See also:** _[Type constructors](<Type constructors>)_
 
