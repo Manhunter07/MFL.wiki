@@ -41,4 +41,5 @@ The following tutorials on the language are available:
 * [Hello World](<Tutorial%3A Hello World>)
 * [Fibonacci](<Tutorial%3A Fibonacci>)
 * [Pascal's Triangle](<Tutorial%3A Pascal's Triangle>)
+* [Vocabulary Trainer](<Tutorial%3A Vocabulary Trainer>)
 * [Quicksort](<Tutorial%3A Quicksort>)
