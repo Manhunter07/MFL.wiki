@@ -30,9 +30,9 @@ Equals `True` if the current function is a converter for a type, otherwise `Fals
 const Params: array = \built-in\
 ```
 Equals an [array](Arrays) value of [records](Records) consisting of the following fields:
-* `Name`: Parameter identifier
-* `VarArg`: Vararg flag
-* `T`: Parameter type
+* `Name: string`: Parameter identifier
+* `VarArg: Boolean`: Vararg flag
+* `T: type`: Parameter type
 * `Default`: Fallback value
 
 ### `Args`
