@@ -13,7 +13,7 @@ german.txt
 italian.txt
 ```
 
-For in-app memory, all we need to do is to create an [array](Arrays) of items for each language. An item in this context consists of two strings: One for the source and one for the target language. Thus, this language-specific record array structure should be sufficient for our needs:
+For in-app memory, all we need to do is to create an [array](Arrays) of items for each language. An item in this context consists of two strings: One for the source and one for the target language. Thus, this language-specific [record](Records) array structure should be sufficient for our needs:
 ```
 [{ source = "tree", target = "Baum"}, { source = "lay", target = "liegen"}, ...]
 ```
