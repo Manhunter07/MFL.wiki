@@ -16,12 +16,27 @@ italian.txt
 
 For in-app memory, all we need to do is to create an [array](Arrays) of items for each language. An item in this context consists of two strings: One for the source and one for the target language. Thus, this language-specific [record](Records) array structure should be sufficient for our needs:
 ```
-[{ source = "tree", target = "Baum"}, { source = "lay", target = "liegen"}, ...]
+[{ Source = "tree", Target = "Baum"}, { Source = "lay", Target = "liegen"}, ...]
 ```
 
 ### Requirements
 Let us reinterate our goal in detail and identify what packages will be required to realize it.
 * Since we want to work with user input from and program output to the console, we need the [`System.Console`](System.Console) package. It offers a hand full of standard console I/O routines that we can use to work with the terminal.
-* Since we want to save and load our vocabulary lists to and from files, we need at least basic file access. The easiest way to achieve this are the functions from the `System.File` package.
+* Since we want to save and load our vocabulary lists to and from files, we need at least basic file access. The easiest way to achieve this are the functions from the [`System.File`](System.File) package.
 
-All the rest that we need will be either done by ourself, or we will be using built-in functions from the `System` package.
+All the rest that we need will be either done by ourself, or we will be using built-in functions from the [`System`](System) package.
+
+## Implementation
+### Linking the required packages
+As a first prerequisite, let us link all required packages. We can do this anywhere in the code, but it's conventional to do this in the beginning:
+```
+link System.Console, System.File
+```
+
+### Creating types for our data model
+Secondly, another step that might save us time and headache later would be to declare some types for our vocabulary data to be stored in:
+```
+type Entry = record(Source: string, Target: string)
+type Dictionary = array(0: Entry)
+type Library = record() \we will use keys as language
+```
