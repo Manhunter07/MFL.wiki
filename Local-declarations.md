@@ -1,5 +1,6 @@
 For the exclusive use within a file, an object can be marked as _local_. This applies to:
 * [Constants](Constants)
+* [Variables](Variables)
 * [Functions](Functions)
 * [Types](Types)
 
