@@ -2,7 +2,7 @@ Type in MFL act more like actual _constraints_ rather than real _types_ as known
 * Constraining values passed as [function](Functions) arguments
 * Constraining values stored in [records](Records) or [arrays](Arrays) passed as function arguments
 * Being passed or stored as references
-* Instantiating types via constructors
+* Instantiating instances via constructors
 
 Values themselves are not actually typed in the sense of declared types. They are instead _data-typed_.
 
