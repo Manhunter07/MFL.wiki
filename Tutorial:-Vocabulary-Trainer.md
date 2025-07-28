@@ -26,7 +26,7 @@ Let us reinterate our goal in detail and identify what packages will be required
 
 All the rest that we need will be either done by ourself, or we will be using built-in functions from the [`System`](System) package.
 
-## Implementation
+## Preparation
 ### Linking the required packages
 As a first prerequisite, let us link all required packages. We can do this anywhere in the code, but it's conventional to do this in the beginning:
 ```
@@ -39,4 +39,22 @@ Secondly, another step that might save us time and headache later would be to de
 type Entry = record(Source: string, Target: string)
 type Dictionary = array(0: Entry)
 type Library = record() \we will use keys as language
+```
+
+## Implementation
+As we are done with the ground work, let's do what we came here for: Actual programming.
+
+### Loading/saving dictionaries
+The first thing we need to implement is the most essential one: We need to write functions for loading and saving dictionaries. As earlier described, each dictionary is stored in a separate `*.txt` file. The name of the file is what we take as name for the language (ie. `german.txt` is the dictionary for German). This has its limitations as some languages names are hard to store as file names and later as record keys, but for our tutorial, this is the way to go. The content is a list of key-value pairs, separated by an equal-sign (`=`).
+
+#### Function for loading
+```
+function LoadDict(Language: string): Dictionary =
+function LoadLib: Library =
+```
+
+#### Function for saving
+```
+function SaveDict(Dict: Dictionary): Boolean =
+function SaveLib(Lib: Library): Boolean =
 ```
