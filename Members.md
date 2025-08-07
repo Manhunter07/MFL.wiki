@@ -39,6 +39,13 @@ Keys(Rec) \returns ["Name", "Age", "Hobbies"]\
 Values(Rec) \returns ["Michael", 46, ["Football", "Hiking"]]\
 ```
 
+In order to check if a value contains a member by key, there are exists the [`Has`](System.Has) function:
+```
+const Shapes = {Triangle = 3, Rectangle = 4}
+Has(Shapes, "Triangle") \returns True\
+Has(Shapes, "Pentagon") \returns False\
+```
+
 ## Keys
 ### Indices
 Indices are numeric integer keys consistently starting at `0` and ascending upwards to `Length(Value) - 1`. As strings and arrays are ordered, this means that all possible keys are known once the member count of a value is known.
