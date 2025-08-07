@@ -1,4 +1,4 @@
-Dynamic [identifiers](Identifiers) are a distinct language feature that allow the access of members or declarations within a namespace by a dynamic value. That value is evaluated at runtime and must be a string. Leading and trailing spaces are ignored for qualified but not ignored for unqualified identifiers. This allows the declaration and access of for example [record](Records) fields containing spaces or other unsupported identifier characters.
+Dynamic [identifiers](Identifiers) are a distinct language feature that allow the access of [members](Members) or declarations within a namespace by a dynamic value. That value is evaluated at runtime and must be a string. Leading and trailing spaces are ignored for qualified but not ignored for unqualified identifiers. This allows the declaration and access of for example [record](Records) fields containing spaces or other unsupported identifier characters.
 
 ## String identifiers
 The easiest and most simple kind of dynamic identifiers are _string identifiers_. They consist of a single [string](Strings) literal instead of a plain identifier and are evaluated at compile-time, thus actually not behaving "dynamically". The following two identifiers are identical:
@@ -9,7 +9,7 @@ System."Char"
 They both link [`System.Char`](System.Char).
 
 ## Dynamic identifiers
-Real _dynamic_ identifiers are evaluated at runtime, allowing for identifiers to be unknown at compilation. It also also allows for identifiers with spaces and other unsupported characters in record fields:
+Real _dynamic_ identifiers are evaluated at runtime, allowing for identifiers to be unknown at compilation. It also allows for identifiers with spaces and other unsupported characters in record fields:
 ```
 const Bruce = {("Second name") = "Willis"}
 Bruce.("Second name") \returns: "Willis"
@@ -19,3 +19,4 @@ As seen here, dynamic identifiers use [parentheses](Parentheses) to distinguish 
 {("This is %g field for %s" % ([1] + Flatten([[["fun"]]]))) = 0.514}
 \returns: {"This is 1 field for fun" = 0.514}\
 ```
+Non-string keys are not allowed for records and will result in an exception on declaration. They can only be used as [array](Arrays) or [string](String) indices.
