@@ -45,7 +45,7 @@ Returns a record with a field for each call argument. The field identifiers are 
 ```
 function Caller: function = \built-in\
 ```
-Returns a reference to the function that called this function, if available. If the function would be called from the bare program or package, `Caller` returns [`Nil`](System.Nil).
+Returns a reference to the function that called this function, if available. If the function would be called from the bare program or package, `Caller` returns [`Nil`](System.Nil). Otherwise, the result is identical to the last element from the result of the [`CallStack`](System.CallStack) function.
 
 ## Examples
 This way we can return the name of a function without explicitely mentioning it in the code (using [`System.NameOf`](System.NameOf)):
