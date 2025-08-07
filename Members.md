@@ -26,15 +26,13 @@ Length([1, [2.0, 2.5], 3]) \returns 3\
 Length({Name = "Peter", Children = [{Name = "Boby"}, {Name = "Leyla"}]}) \returns 2\
 ```
 
-You can also get a value's member keys and values as an array using the [`Keys`](System.Keys) and [`Values`](System.Values) functions:
+You can also get a value's member keys and values as an array using the [`Keys`](System.Keys) (for strings, arrays and records) and [`Values`](System.Values) (for records) functions:
 ```
 const Str = "How are you?"
 Keys(Str) \returns [0, 1 ... 10, 11]\
-Values(Str) \returns ["H", "o" ... "u", "?"]\
 
 const Arr = [3.1, 99.4, 1.6, 27]
 Keys(Arr) \returns [0, 1, 2, 3]\
-Values(Arr) \returns [3.1, 99.4, 1.6, 27]\
 
 const Rec = {Name = "Michael", Age = 46, Hobbies = ["Football", "Hiking"]}
 Keys(Rec) \returns ["Name", "Age", "Hobbies"]\
