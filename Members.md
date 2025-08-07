@@ -46,4 +46,4 @@ Values(Rec) \returns ["Michael", 46, ["Football", "Hiking"]]\
 Indices are numeric integer keys consistently starting at `0` and ascending upwards to `Length(Value) - 1`. As strings and arrays are ordered, this means that all possible keys are known once the member count of a value is known.
 
 ### Identifiers
-Identifiers are case-insensitive string keys that support only valid identifier characters. Invalid characters can be injected via [dynamic identifiers](<Dynamic identifiers), but they should not because it makes the accessing of members coding- and processing-intensive. Identifiers are matched case-insensitively and could be hashed on ocasion, leaving rare potential for false matches.
+Identifiers are case-insensitive string keys that support only valid identifier characters. Invalid characters can be injected via [dynamic identifiers](<Dynamic identifiers>), but they should not because it makes the accessing of members coding- and processing-intensive. Identifiers are matched case-insensitively and could be hashed on ocasion, leaving rare potential for false matches.
