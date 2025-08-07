@@ -7,7 +7,7 @@ Spreadable values are those that support spreading. This usually includes all st
 
 When an array is spreaded in a function call, its elements define each of the arguments passed to the parameters ordered by their index. The array length must be at least the amount of required and at most the amount of supported arguments. Just like in a regular function call, too many or too few arguments passed raise an exception.
 
-When a record is used for spreading, its fields are used to construct named arguments for the function call. This means that its fields names must be identical to the parameter names of the function, otherwise an exception is raised. As records are unordered and their field names case-insenstivie, the declaration order if the fields and the character-casing is ignored.
+When a record is used for spreading, its fields are used to construct named arguments for the function call. This means that its fields names must be identical to the parameter names of the function, otherwise an exception is raised. As records are unordered and their field names case-insenstivie, the declaration order if their fields and the keys' character-casing are ignored.
 
 ## Example
 ```
@@ -17,3 +17,6 @@ Add(spread [3, 9]) \returns 12\
 Add(spread {A = "Hello", B = "World"}) \returns "Hello World"\
 Add(spread "Hi") \returns "Hi"\
 ```
+
+## See also
+* [Function helpers](<Function helpers>)
