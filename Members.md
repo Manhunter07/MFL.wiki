@@ -39,11 +39,15 @@ Keys(Rec) \returns ["Name", "Age", "Hobbies"]\
 Values(Rec) \returns ["Michael", 46, ["Football", "Hiking"]]\
 ```
 
-In order to check if a value contains a member by key, there are exists the [`Has`](System.Has) function:
+In order to check if a value contains a member, there are the [`Has`](System.Has) (for keys) and [`Contains`](System.Contains) (for values) functions:
 ```
 const Shapes = {Triangle = 3, Rectangle = 4}
+
 Has(Shapes, "Triangle") \returns True\
 Has(Shapes, "Pentagon") \returns False\
+
+Contains(Shapes, 4) \returns True\
+Contains(Shapes, 1) \returns False\
 ```
 
 ## Keys
