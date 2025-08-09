@@ -1,7 +1,7 @@
 Parentheses are essentially used for in three scenarios:
 1. To group a sub expression inside larger expression that the compiler is to be evaluated before its preceeding and succeeding [operators](Operators) (in other words, to make sure that a certain sub term is evaluated before another one, as known from math terms)
 2. To pass ordered or named arguments to a [function](Functions) as [parameters](<Function parameters>), or to pass type arguments to a [type constructor](<Type constructors>)
-3. To tell the compiler to evaluate an expression in places where an identifier would usually stand, like in field names of [record](Records) notations or in [identifiers](Identifiers)
+3. To tell the compiler to evaluate an expression in places where an identifier would usually stand, like in field names of [record](Records) notations or in [member](Members) keys
 
 ## Remarks
 * All opened parentheses must be closed by the end of the sub expression
