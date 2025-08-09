@@ -1,6 +1,6 @@
 ## Declaration
 ```
-function Has(Value: System.Struct, Key): System.Boolean = \built-in\
+function Has(Value: System.Struct, Member): System.Boolean = \built-in\
 ```
 
 ## Description
