@@ -21,5 +21,9 @@ If you want to check if an object has a member with a certain name you must use 
 if Declared("Pt") + Has(Pt, "X") then "Yes" else "No"
 ```
 
+## Remarks
+* Checks performed by `Declared` treat the `Name` parameter case-insensitively
+* Identifiers passed to `Name` must not be empty
+
 ## See also
 * [System.Assigned](System.Assigned)
