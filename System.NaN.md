@@ -8,8 +8,8 @@ The `NaN` [constant](Constants) in the [`System`](System) package represents the
 
 ## Remarks
 * `NaN` does not count as a _falsy_ value for numbers
-* Invoking operators like `?` or comparisons on `NaN` may cause an undefined behaviour
-* Invoking operators like `+` or `-` on `NaN` will result in `NaN`
+* Invoking some operators like `?` or comparisons on `NaN` may cause an undefined behaviour
+* Invoking some operators like `+` or `-` on `NaN` will result in `NaN`
 
 ## See also
 * [System.Inf](System.Inf)
