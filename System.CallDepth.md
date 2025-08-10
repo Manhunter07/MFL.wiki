@@ -8,6 +8,7 @@ The `CallDepth` [function](Functions) in the [`System`](System) package returns 
 
 ## Remarks
 * The result of this function is identical to the expression `Length(CallStack)`
+* `CallDepth` does not count the call to itself for its result value
 * You may use the `Caller` [function helper](<Function helpers>) to get the caller function (or [`Nil`](System.Nil)) of the current function
 
 ## See also
