@@ -10,6 +10,7 @@ The `NaN` [constant](Constants) in the [`System`](System) package represents the
 * `NaN` does not count as a _falsy_ value for numbers
 * Invoking some operators like `?` or comparisons on `NaN` may cause an undefined behaviour
 * Invoking some operators like `+` or `-` on `NaN` will result in `NaN`
+* Invoking some operators with `NaN` as both operators may cause an undefined behaviour
 
 ## See also
 * [System.Inf](System.Inf)
