@@ -6,6 +6,7 @@ const NullType = 0
 ## Description
 The `NullType` [constant](Constants) in the [`System`](System) package represents the type code for null values, represented by the [`Null`](System.Null) constant. It is returned when retrieving the type of this constant using the [`TypeOf`](System.TypeOf) function.
 
+## Remarks
 Other than the name might suggest, it is not a type but a constant.
 
 ## See also
