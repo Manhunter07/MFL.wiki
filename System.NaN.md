@@ -4,7 +4,12 @@ const NaN = \built-in\
 ```
 
 ## Description
-The `NaN` [constant](Constants) in the [`System`](System) package represents the _NaN_ (_not-a-number_) value of a numeric expression.
+The `NaN` [constant](Constants) in the [`System`](System) package represents the _NaN_ (_not-a-number_) value of a numeric expression. It is the arithmetic operation performed on a [number](Numbers).
+
+## Remarks
+* `NaN` does not count as a _falsy_ value for numbers
+* Invoking operators like `?` or comparisons on `NaN` may cause an undefined behaviour
+* Invoking operators like `+` or `-` on `NaN` will result in `NaN`
 
 ## See also
 * [System.Inf](System.Inf)
