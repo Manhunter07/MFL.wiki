@@ -6,7 +6,7 @@ Aliases are synonymes for [identifiers](Identifiers) used for both declaration a
 * [Function](Functions) and [inline](Inlines) names in declaration headers and terms
 * [Type](Types) names in declarations and terms, including [constructors](Types#Constructors) and [converters](Types#Converters))
 * [Attribute](Attributes) names in declarations (attributes are not available elsewhere)
-* [Record](Records) field names in notations (not in member calls)
+* [Record](Records) field names in notations (not in [member](Members) calls)
 * Alias names and meanings
 
 Please keep in mind that alias resolvings may cause an infinite loop if the alias resolves to another alias. No background check is done!
