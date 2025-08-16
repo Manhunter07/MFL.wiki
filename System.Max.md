@@ -8,7 +8,7 @@ The `Max` [function](Functions) in the [`System`](System) returns the highest of
 
 ## Remarks
 * The function uses the _greater-than_ [operator](Operators) (`?>`) for comparison
-* If the function encounters incomparable value types as arguments, an exception is raised
+* If the function encounters incomparable value types for arguments, an exception is raised
 * If the function encounters values that do not support _greater-than_ comparisons, an exception is raised
 * This function accepts any amount of arguments
 
