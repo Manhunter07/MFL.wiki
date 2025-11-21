@@ -10,7 +10,7 @@ The second parameter is a function with one parameter. When the function is call
 
 ## Remarks
 * The result's data type depends on the input and is identical to that of the argument passed as `Values` parameter.
-* If the length of `Values` is zero, `Mapper` is never called and an empty array (`[]`) or record (`{}`) is returned.
+* If the length of `Values` is `0`, `Mapper` is never called and an empty array (`[]`) or record (`{}`) is returned.
 * If `Filter` demands more or less arguments than `1`, an exception is raised.
 
 ## See also
