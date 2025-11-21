@@ -11,7 +11,7 @@ The second parameter is a function with two parameters. When the function is cal
 ## Remarks
 * The function result is the result from the final call of `Reducer`.
 * `Reducer` is called with the accumulator (or `Initial` parameter in the first run) as first and with the current element/field value as second argument. 
-* If the length of `Values` is zero, `Reducer` is never called and `Initial` is returned.
+* If the length of `Values` is `0`, `Reducer` is never called and `Initial` is returned.
 * If `Reducer` demands more or less arguments than `2`, an exception is raised.
 
 ## See also
