@@ -17,8 +17,8 @@ The following example shows how parentheses can be used to overwrite pre-defined
 
 Parenthesis are used to pass comma-separated arguments to a function, for example:
 ```
-Sin(23.9)
-Max(-4. Pi, 1.9, 0.3)
+System.Math.Sin(23.9)
+Max(-4. System.Math.Pi, 1.9, 0.3)
 Map(Mapper = @Length, Value = ["James", "Michael", "Lara"])
 ```
 
