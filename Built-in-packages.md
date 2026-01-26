@@ -54,7 +54,7 @@ This package offers run-time information on declared objects like types. These i
 
 This package offers routines for working with files, like loading a file into memory or saving a file on the drive.
 
-### `System.CStr`
-> **Main article:** [_System.CStr_](System.CStr)
+### `System.Message`
+> **Main article:** [_System.Message_](System.Message)
 
-This package offers a C-style string type and routines that support C-formatted strings implemented as memory pointers.
+This package offers simple messaging capabilities between objects within a running instance.
