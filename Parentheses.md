@@ -19,7 +19,7 @@ Parenthesis are used to pass comma-separated arguments to a function, for exampl
 ```
 System.Math.Sin(23.9)
 Max(-4, System.Math.Pi, 1.9, 0.3)
-Map(Mapper = @Length, Value = ["James", "Michael", "Lara"])
+Map(Mapper = @Length, Values = ["James", "Michael", "Lara"])
 ```
 
 Additionally, you can use them to evaluate an expression as an access key, like in these examples:
