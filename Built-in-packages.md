@@ -15,6 +15,11 @@ Only available if the program is compiled as a [console application](https://doc
 ### `System.Library`
 > **Main article:** [_System.Library_](System.Library)
 
+### `System.Math`
+> **Main article:** [_System.Math_](System.Math)
+
+This package offers mathematical routines for calculation and data analysis.
+
 ### `System.Convert`
 > **Main article:** [_System.Convert_](System.Convert)
 
