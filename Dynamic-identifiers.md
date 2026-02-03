@@ -6,7 +6,7 @@ The easiest and most simple kind of dynamic identifiers are _string identifiers_
 System.Char
 System."Char"
 ```
-They both link [`System.Char`](System.Char). Such constructs are only available in standard expressions and not for type arguments or [function parameters](<Function parameters).
+They both link [`System.Char`](System.Char). Such constructs are only available in standard expressions and not for type arguments or [function parameters](<Function parameters>).
 
 ## Dynamic identifiers
 Real _dynamic_ identifiers are evaluated at runtime, allowing for identifiers to be unknown at compilation. It also allows for identifiers with spaces and other unsupported characters in record fields:
