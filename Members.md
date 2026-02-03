@@ -18,17 +18,17 @@ Record    | [Non-qualified identifier](System.Identifier) string | Any value
 To get a value's member, separate the parent value and the member key with a dot. The dot is to be followed either by a direct value (representing the index or the identifier), or by an expression surrounded by [parentheses](Parentheses). If the key is a string (as for records), any quotation marks can be ommitted unless you need to insert whitespaces and other breaking characters. Keep in mind that index counting for strings and arrays always starts at 0.
 ```
 const Title = "Fruits"
-const Names = ["Banana", "Apple", "Grape"].
+const Names = ["Banana", "Apple", "Grape"]
 const Weights = {Banana = 100, Apple = 112, Grape = {WithSeed = 9.1, WithoutSeed = 3.4}}
 
 Title.2 \returns "u"\
 Names.0 \returns "Banana"\
 Weights.Apple \returns 112\
-Weights.Grape.WithSeed \returns 3.4\
+Weights.Grape.WithSeed \returns 9.1\
 
 Title.(Find(Title, "u") + 1) \returns "i"\
 Names.(Length(Names) - 1).1 \returns "r"\
-Weights.(Keys(Filter(Weights.Grape, func Member ret Has(Member, "WithoutSeed"))).0).WithoutSeed \returns 3.4\
+Weights.(Keys(Filter(Weights, func Member ret (if TypeOf(Member) ?= RecordType then Has(Member, "WithoutSeed") else False))).0).WithoutSeed \returns 3.4\
 ```
 
 ### Member-specific functions
