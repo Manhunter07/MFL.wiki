@@ -1,4 +1,4 @@
-Function helpers are special pre-defined objects that are only available when declaring a [function](Functions), including special function types like constructors and destructors.
+Function helpers are special pre-defined objects that are only available when declaring a [function](Functions), including special function types like [constructors](Constructors) and [converters](Converters).
 
 ## Helpers
 ### `Self`
