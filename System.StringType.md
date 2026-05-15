@@ -4,7 +4,7 @@ const StringType = 4
 ```
 
 ## Description
-The `StringType` [constant](Constants) in the [`System`](System) package represents the type code for character [strings](Strings) of any length. It is returned when retrieving the type of such any string value using the [`TypeOf`](System.TypeOf) function.
+The `StringType` [constant](Constants) in the [`System`](System) package represents the type code for character [strings](Strings) of any length. It is returned when retrieving the type of such any string value using the [`TypeOf`](System.TypeOf) function and can be passed as arguments for [`TypeKind`](System.TypeKind)-typed parameters.
 
 ## Remarks
 Other than the name might suggest, it is not a type but a constant. If you want to restrict function parameters to accept strings only, use the `string` [type constructor](<Type constructors>) instead.
