@@ -6,7 +6,7 @@ function TypeOf(Value): System.TypeKind = \built-in\
 ## Description
 The `TypeOf` [function](Functions) in the [`System`](System) package allows the determination of a value's data type. The result will be a [positive integer](System.PosInt) value between `0` and `6`, supported by [`TypeKind`](System.TypeKind). You find a list of possible return values below.
 
-## Type kinds
+### Type kinds
 This function returns one of seven value-type kinds declared as constants in the `System` unit.
 
 Value | Type kind contant                       | Data type
