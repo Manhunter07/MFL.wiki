@@ -15,9 +15,10 @@ Once this is done, we can use and put it into another array, together with the n
 var Numbers = [-Reverse(Digits), 0, Digits]
 ```
 This will result in a `Numbers` variable defining an array that contains three elements:
-* The newly-generated sub-array `[-9, -8, -7, -6, -5, -4, -3, -2, -1]` using the [`Reverse`](System.Reverse) function
+* The newly-generated sub-array `[-9, -8, ... -2, -1]` using the [`Reverse`](System.Reverse) function
 * The number `0`
-* A reference to the already-existing pre-declared array `Digits` with the values `[1, 2, 3, 4, 5, 6, 7, 8, 9]`
+* A reference to the already-existing pre-declared array `Digits` with the values `[1, 2, ... 8, 9]`
+
 This array is called _partly multi-dimensional_, because it can be accessed using more than one index after another:
 ```
 Numbers.0.3 \returns 4\
