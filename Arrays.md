@@ -5,6 +5,9 @@ Arrays are lists of enumerated values containing of an indefinite number of sub-
 ## Notation
 An array defined using brackets (`[` and `]`) surrounding its values. No values written between the brackets (`[]`) notates an empty array. Arrays can contain any type of elements, including nested arrays. Values are segregated using commas (`,`) that are placed between each pair of elements. The first element must not be preceded and the last element must not be succeeded by a comma, so it is sometimes necessary to adjust commas when copying or pasting around elements.
 
+## Members
+As mentioned above, members can be of any type. This includes arrays, but also other types of values including [null](System.Null)-values, [references](References), [numbers](Numbers), strings and [records](Records). If an array contains other arrays, it is often referred to as either _fully_ or _partly multi-dimensional_. Members are ordered and accessed by index using a dot (`.`) as indicator, like for example `MyArray.0` to access the first element of `MyArray`. If an array is multi-dimensional, its nested array elements can be accessed directly, too, using multiple concatenated dot-index notations (ie. `MyArray.1.4`). If the index is an expression, it should be enclosed with [parentheses](Parentheses) (ie. `MyArray.(i)` or `MyArray.(Length(MyArray)-1)`).
+
 ## Examples
 An array of numbers from `1` to `9` can be declared using a simple bracket notation:
 ```
@@ -30,4 +33,4 @@ var Numbers = Flatten(Numbers)
 The `Numbers` variable has now been overwritten with a one-dimensional representation of itself, where all nested arrays inside the outer array have been dissolved and their values inserted into the first dimension: `[-9, -8, ... -1, 0, 1, ... 8, 9]`.
 
 ## Operators
-> **See also:** [_Operators#Strings_](Operators#Strings)
+> **See also:** [_Operators#Arrays_](Operators#Arrays)
