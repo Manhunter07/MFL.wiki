@@ -36,7 +36,7 @@ Operator | Right operand  | Operation
 `?`      | String         | Comparison
 `~=`     | String         | Text case-insensitive equality
 `?=`     | String         | Text equality
-`?:`     | Type name      | [Type compatibility](<#Type check>)
+`?:`     | Type name      | [Type compatibility](<#Type-check>)
 
 #### Format
 Placeholder | Supported values | Description
