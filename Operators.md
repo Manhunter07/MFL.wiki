@@ -74,6 +74,11 @@ If a member is only found in the first operand, no operation is performed and th
 
 Each value type supports a type compatibility operator. It checks if a type passed by reference as second operand supports the value passed as first operand. It returns a boolean value and requires two operands: a value of any type and a reference to a declared or an anonymous type.
 
+## Null values
+> **See also:** [_System.Null_](System.Null)
+
+The `Null` constant (and all objects that have `Null` as value) are not compatible with any operators (unary or binary) except for the type check operator (`?:`). Using a different operator uppon them will cause an exception, since they do not represent any data type from MFL, but are placeholders for empty values. It is therefore important that functions should not return `Null` unless they are intended to stand alone.
+
 ## Precedences
 Different operators may vary in their precedence, too. This is the kind of _importance_ an operator has for the evaluation of an expression. The higher its precedence, the earlier it is invoked. If a chain of operands all shares the same operator or different operators with the same precedence, the expression is evaluated _from left to right_ meaning that it starts with the first operand and uses that result as first operand for the next operation, and so on.
 
@@ -88,11 +93,6 @@ High       | `^`
 Medium     | `*` `/` `%`
 Low        | `+` `-`
 Bottom     | `~=` `?=` `?:`
-
-## Null values
-> **See also:** [_System.Null_](System.Null)
-
-The `Null` constant (and all objects that have `Null` as value) are not compatible with any operators (unary or binary) except for the type check operator (`?:`). Using a different operator uppon them will cause an exception, since they do not represent any data type from MFL, but are placeholders for empty values. It is therefore important that functions should not return `Null` unless they are intended to stand alone.
 
 ## Considerations
 These operators are not implemented, yet, but are considered for future implementation.
