@@ -11,3 +11,47 @@ String literals are static (unnamed) string constants. They are enclosed by doub
 
 ## Operators
 > **See also:** [_Operators#Strings_](Operators#Strings)
+
+
+## Operators
+> **See also:** [_Operators#Booleans_](Operators#Booleans)
+
+### Unary
+Operator | Operation
+---      | ---
+`+`      | 
+`-`      | Case inversion
+
+The positive prefix operator (`+`) does not perform any operation.
+
+A _[case](https://en.wikipedia.org/wiki/Letter_case) conversion_ (`-`) inverts the letter cases of all upper- and lower-case lette characters within the string. Characters within the range of `A` to `Z` will become their respective counterpart in the range of `a` to `z` and vice versa. Other characters are not be modified. Invoking this operation twice on any string reverts itself and returns the original string value.
+
+### Binary
+Operator | Right operand  | Operation
+---      | ---            | ---
+`+`      | String         | [Concatenation](https://en.wikipedia.org/wiki/Concatenation)
+`*`      | Integer number | Duplication
+`/`      | String         | Substring count
+`%`      | Array          | [Format](#Format)
+`?`      | String         | Comparison
+`~=`     | String         | Text case-insensitive equality
+`?=`     | String         | Text equality
+`?:`     | Type name      | [Type compatibility](<#Type check>)
+
+#### Format
+Placeholder | Supported values | Description
+---         | ---              | ---
+`%d`        | Integer numbers  | Signed decimal integer number
+`%u`        | Integer numbers  | Unsigned decimal integer number
+`%e`        | Numbers          | _Scientifically_-notated number (using the _e_ notation)
+`%f`        | Numbers          | _Fixedly_-notated number (using a static fraction digit count)
+`%g`        | Numbers          | _Generally_-notated number (using the shortest possible format out of _scientific_ and _fixed_)
+`%n`        | Numbers          | Number (with thousand-separators)
+`%m`        | Numbers          | Money (using the current locale's currency format)
+`%s`        | Strings          | String of any length
+`%x`        | Integer numbers  | Hexadecimal integer number
+
+A _format string_ is a string containing a selection of more or less standardized placeholders that are replaced by their actual values once the format operation (using the `%` operator) is invoked. You find a list of supported format placeholders in the table above. Their supported input type has to match the array element type in the second operand and their order have to match unless you overwrite the search index.
+
+#### Type check
+Like any other data type, strings support the type compatibility check operator (`?:`). It returns `True` on string types that support the character count and `False` on any other kinds of type.
