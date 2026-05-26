@@ -23,16 +23,16 @@ The positive prefix operator (`+`) does not perform any operation.
 A _[case](https://en.wikipedia.org/wiki/Letter_case) conversion_ (`-`) inverts the letter cases of all upper- and lower-case lette characters within the string. Characters within the range of `A` to `Z` will become their respective counterpart in the range of `a` to `z` and vice versa. Other characters are not be modified. Invoking this operation twice on any string reverts itself and returns the original string value.
 
 ### Binary
-Operator | Right operand  | Operation
----      | ---            | ---
-`+`      | String         | [Concatenation](https://en.wikipedia.org/wiki/Concatenation)
-`*`      | Integer number | Duplication
-`/`      | String         | Substring count
-`%`      | Array          | [Format](<Format strings>)
-`?`      | String         | Comparison
-`~=`     | String         | Text case-insensitive equality
-`?=`     | String         | Text equality
-`?:`     | Type name      | [Type compatibility](<#Type-check>)
+Operator | Right operand           | Operation
+---      | ---                     | ---
+`+`      | String                  | [Concatenation](https://en.wikipedia.org/wiki/Concatenation)
+`*`      | Integer number          | Duplication
+`/`      | String                  | Substring count
+`%`      | Number, string or array | [Format](<Format strings>)
+`?`      | String                  | Comparison
+`~=`     | String                  | Text case-insensitive equality
+`?=`     | String                  | Text equality
+`?:`     | Type name               | [Type compatibility](<#Type-check>)
 
 #### Type check
 Like any other data type, strings support the type compatibility check operator (`?:`). It returns `True` on string types that support the character count and `False` on any other kinds of type.
