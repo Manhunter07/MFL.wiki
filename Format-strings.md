@@ -15,7 +15,7 @@ The general pattern of a format placeholder is:
 * If `{WIDTH}` is set, `-` tells the program to justify the argument left- instead of right-handedly in case `{WIDTH}` is bigger than the length of the formatted argument
 * `{PRECISION}` stands for the amount of fractional digits in formatted number arguments
 * `{MAXLENGTH}` stands for the maximum character count in formatted string arguments after which any further text is truncated
-* `{LETTER}` stands for one of the format-indicating [letters](Letters)
+* `{LETTER}` stands for one of the format-indicating [letters](#Letters)
 
 ## Letters
 Each placeholder has a distinct letter it is marked with. This letter decides about the input value-type, but also about how it is formatted as part of the resulting new string.
