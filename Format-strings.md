@@ -33,7 +33,7 @@ Letter | Supported values | Description
 `x`    | Integer numbers  | Hexadecimal integer number
 
 ## Escaping `%` characters
-In order to print the percent sign (`%`) to the formatted string instead of formatting an argument from the format argument list, place two percent signs after another, with no spaces in between. This will result in a single percent sign for the formatted result string.
+In order to print the percent sign (`%`) to the formatted string instead of formatting an argument from the format argument list, place two percent signs after another, with no spaces in between: `%%`. This will result in a single percent sign for the formatted result string.
 
 # Examples
 ```
