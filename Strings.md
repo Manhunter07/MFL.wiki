@@ -12,10 +12,6 @@ String literals are static (unnamed) string constants. They are enclosed by doub
 ## Operators
 > **See also:** [_Operators#Strings_](Operators#Strings)
 
-
-## Operators
-> **See also:** [_Operators#Booleans_](Operators#Booleans)
-
 ### Unary
 Operator | Operation
 ---      | ---
