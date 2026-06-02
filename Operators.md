@@ -26,6 +26,8 @@ Operator | Unary operation   | Binary operation      | Result type
 `?:`     |                   | Type compatibility    | Boolean
 
 ## Numbers
+> **See also:** [_Numbers#operators_](Numbers#operators)
+
 Operator | Unary operation | Binary operation    | Result type
 ---      | ---             | ---                 | ---
 `+`      | Value           | Addition            | Number
@@ -41,6 +43,8 @@ Operator | Unary operation | Binary operation    | Result type
 `?:`     |                 | Type compatibility  | Boolean
 
 ## Strings
+> **See also:** [_Numbers#operators_](Numbers#operators)
+
 Operator | Unary operation | Binary operation               | Result type
 ---      | ---             | ---                            | ---
 `+`      | Value           | Concatenation                  | String
@@ -54,6 +58,8 @@ Operator | Unary operation | Binary operation               | Result type
 `?:`     |                 | Type compatibility             | Boolean
 
 ## Arrays and records
+> **See also:** [_Arrays#operators_](Arrays#operators) and [_Records#operators_](Records#operators)
+
 Operator | Unary operation | Binary operation                              | Result type
 ---      | ---             | ---                                           | ---
 `+`      | Value           | Concatenation / unification / member addition | Array _or_ record
