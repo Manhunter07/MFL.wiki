@@ -19,4 +19,4 @@ As seen here, dynamic identifiers use [parentheses](Parentheses) to distinguish 
 {("This is %g field for %s" % ([1] + Flatten([[["fun"]]]))) = 0.514}
 \returns: {"This is 1 field for fun" = 0.514}\
 ```
-Non-string keys are not allowed for records and will result in an exception on declaration. They can only be used as [array](Arrays) or [string](String) indices.
+Non-string keys are not allowed for records and will result in an exception on declaration. They can only be used as [array](Arrays) or [string](Strings) indices.
