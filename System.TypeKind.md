@@ -4,7 +4,7 @@ type TypeKind = enum(System.NullType, System.ReferenceType, System.BooleanType, 
 ```
 
 ## Description
-The `TypeKind` enumeration type in the [`System`](System) package represents the a numeric constraint for any value-data types. Allowed values are all type-kind constants declared in the `System` package or their [`positive integer`](System.PosInt) values. To get the numeric data type of a value, pass it to the [`TypeOf`](System.TypeOf) function. It returns one of seven type-kind constants supported by this type (see [here](System.TypeOf#type-kinds) for a complete list).
+The `TypeKind` enumeration type in the [`System`](System) package represents the a numeric constraint for any value-data types. Allowed values are all type-kind constants declared in the `System` package or their [positive integer](System.PosInt) values. To get the numeric data type of a value, pass it to the [`TypeOf`](System.TypeOf) function. It returns one of seven type-kind constants supported by this type (see [here](System.TypeOf#type-kinds) for a complete list).
 
 ## See also
 * [System.NullType](System.NullType)
