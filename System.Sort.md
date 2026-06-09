@@ -19,5 +19,6 @@ Because the function uses the [Quicksort](https://en.wikipedia.org/wiki/Quicksor
 * If `Sorter` demands more or less arguments than `2`, an exception is raised.
 
 ## See also
+* [System.Reverse](System.Reverse)
 * [System.Min](System.Min)
 * [System.Max](System.Max)
