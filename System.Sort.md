@@ -15,6 +15,7 @@ Because the function uses the [Quicksort](https://en.wikipedia.org/wiki/Quicksor
 
 ## Remarks
 * If the length of `Values` is `0`, `Sorter` is never called and an empty array (`[]`) or record (`{}`) is returned.
+* If the length of `Values` is `1`, `Sorter` is never called and the input array is returned without modifications.
 * If `Sorter` demands more or less arguments than `2`, an exception is raised.
 
 ## See also
