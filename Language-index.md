@@ -25,6 +25,7 @@ Please pick one of the pages below to learn more about the language:
   * [Functions](Functions)
     * [Function parameters](<Function parameters>)
     * [Function helpers](<Function helpers>)
+    * [Function calls](<Function calls>)
   * [Types](Types)
     * [Type constructors](<Type constructors>)
     * [Constructors](Constructors)
