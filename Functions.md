@@ -24,6 +24,8 @@ The default value of a parameter and its type constraint must support the operat
 There are cases when it is handy to use magic objects inside a function rather than to manually declare them or use unnamed constants. Since MFL is a functional language, functions are supposed to build the core focus of the language and shall be as convenient to use as possible. For this case, there are a hand full of pre-declared entities which are exclusively for the use inside such functions. Those are only accessible from inside functions and cannot be used anywhere else (including in other declarations like constants). This includes the `Self` constant, the `Params` [record](Records) and the `Args` [array](Arrays).
 
 ## Calling
+> **Main article:** [_Function calls_](<Function calls>)
+
 When a function has been declared, calling a function is done by its identifier, similar as with any other declared object. If one or more argument(s) shall be passed to the call, they can be passed separated by commas within parentheses. If a function does not require arguments for call, parentheses are optional.
 ```
 Error
