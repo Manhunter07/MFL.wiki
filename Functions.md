@@ -3,6 +3,11 @@ Functions are callable entities that allow code to be stored and re-used with an
 ## Declaration
 Functions are declared with the `function` keyword, followed by the function head, an equality sign and the function body. The function head consists of the function name and an optional list of parameters. The function body consists of an expression that is parsed at compile-time and executed at run-time. Constants can be declared [_locally_](<Local declarations>).
 
+The basic pattern for function declarations goes as follows:
+```
+function FunctionName [([Parameter1[, Parameter2[, ...]]])] = FunctionBody
+```
+
 ### Parameters
 > **Main article:** [_Function parameters_](<Function parameters>)
 
@@ -26,30 +31,4 @@ There are cases when it is handy to use magic objects inside a function rather t
 ## Calling
 > **Main article:** [_Function calls_](<Function calls>)
 
-When a function has been declared, calling a function is done by its identifier, similar as with any other declared object. If one or more argument(s) shall be passed to the call, they can be passed separated by commas within parentheses. If a function does not require arguments for call, parentheses are optional.
-```
-Error
-Error()
-Error("Failed")
-Sin(1)
-Cos(4 * (Pi + 0.2))
-Index("c", "Lorem ipsum dolor sit amet, consetetur sadipscing elitr")
-```
-You can explicitely name arguments as well, allowing to leave out non-trailing optional arguments or to change their order. After a named argument there cannot follow any ordered arguments. Named arguments cannot be passed to variable argument parameters.
-```
-function Foo(A, B = 5, C) = \...\
-
-Foo(1, 2, 3) \Calls Foo with A=1, B=2, C=3\
-Foo(1, C = 6) \Calls Foo with A=1, B=5, C=6\
-Foo(C = 6, A = 4) \Calls Foo with A=4, B=5, C=6\
-```
-Functions can be called anywhere where dynamic values are allowed. This includes other function bodies, the body of the same function (_recursion_), parameter fallback values of other functions or initial values of variables for example.
-
-### Spreading arguments to multiple parameters
-> **Main article:** [_Spreading_](<Spreading>)
-
-You can spread structured values uppon multiple parameters when calling a function. This is called _spreading_ and allows the passing of an undefined amount of arguments to a function. Supported values are records and arrays. Strings can be spreaded, too, but are implicitely converted to an array of characters and their characters then passed as arguments.
-
-Spreading arrays uppon function parameters defines the arguments by their corresponding array index, whereas when spreading a record, the field names are used as target parameter names and their values as arguments. If the length of an array is below the minimum or above the maxumum argument count of the function, an exception is raised. The same goes for the case of the record field names not matching the parameter names.
-
-### Calling by dereference
+A function can be called anywhere where dynamic expressions are possible. To call a function, write its name into the expression. If the function shall be called with one or more arguments, append them between parentheses separated by commas. If you do not wish to pass arguments or if the function does not allow any, parentheses are optional and can be omitted.
