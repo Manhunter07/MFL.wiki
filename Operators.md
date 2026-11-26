@@ -90,7 +90,7 @@ Different operators may vary in their precedence, too. This is the kind of _impo
 
 Precedences do not change dependent on the amount of operators. An operator will therefore always have the same precedence, independently from whether you use it unarily or binarily.
 
-Below, you find a list of all precedences and the operators that have them. _Ultra_ means that it is the first to be evaluated inside an expression, _low_ means it is the last.
+Below, you find a list of all precedences and the operators that have them. _Top_ means that it is the first to be evaluated inside an expression, _bottom_ means it is the last. The table is ordered sequencially.
 
 Precedence | Operators
 ---        | ---
